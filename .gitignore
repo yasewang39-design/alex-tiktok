@@ -1,0 +1,59 @@
+# Local secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*token*
+*secret*
+
+# Local/private state
+.learnings/
+output/
+*.log
+*.tmp
+*.bak
+*.cache
+
+# Python and Node caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+node_modules/
+
+# Retained local tools: keep only their documentation in this repo
+capacity/*
+!capacity/README.md
+
+# Shared runtimes and binaries: keep only the software README
+software/*
+!software/README.md
+
+# Legacy local short-video workspace and historical assets
+/短视频/
+
+# Shared business data and exports stay local unless explicitly approved
+_shared/data/
+
+# Browser profiles and automation artifacts
+chrome-profiles/
+*.har
+*.webm
+*.mp4
+*.mov
+*.avi
+
+# Common generated media and archives
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+*.wav
+*.mp3
+*.png
+*.jpg
+*.jpeg
+*.webp
