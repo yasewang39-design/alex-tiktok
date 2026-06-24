@@ -8,3 +8,5 @@ data/exports/production_runs/*
 !data/exports/production_runs/.gitkeep
 !data/exports/production_runs/sample-desk-organizer-001/
 !data/exports/production_runs/sample-desk-organizer-001/**
+!data/exports/production_runs/sample-desk-organizer-002/
+!data/exports/production_runs/sample-desk-organizer-002/**

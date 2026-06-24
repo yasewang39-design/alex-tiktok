@@ -1,45 +1,89 @@
 from __future__ import annotations
 
+import csv
 import json
 import subprocess
 import sys
 import tempfile
 import unittest
 from pathlib import Path
+from typing import Any
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = PROJECT_ROOT / "scripts" / "generate_production_run.py"
 SAMPLE_INPUT = PROJECT_ROOT / "data" / "raw" / "product_inputs" / "sample-desk-organizer.json"
 
+REVIEW_STATUSES = {"draft", "usable", "needs_edit", "reject"}
+RECOMMENDED_SOURCES = {
+    "real_shot",
+    "ai_trial",
+    "ai_background_with_real_product",
+    "ai_generated_ok",
+    "stock_or_broll_ok",
+}
+FALLBACK_SOURCES = {
+    "real_shot",
+    "product_photo_overlay",
+    "simplify_action",
+    "skip_shot",
+    "stock_or_broll",
+    "none",
+}
+PRODUCT_FIDELITY_LEVELS = {"none", "low", "medium", "high", "exact"}
+RISK_LEVELS = {"low", "medium", "high"}
+FALLBACK_DECISIONS = {
+    "keep_ai",
+    "regenerate_ai",
+    "use_real_shot",
+    "use_product_photo_overlay",
+    "simplify_or_cut",
+}
+
 
 class GenerateProductionRunTests(unittest.TestCase):
+    def generate_run(self, output_root: Path, run_id: str = "unit-test-run") -> Path:
+        result = subprocess.run(
+            [
+                sys.executable,
+                str(SCRIPT),
+                "--input",
+                str(SAMPLE_INPUT),
+                "--output-root",
+                str(output_root),
+                "--run-id",
+                run_id,
+            ],
+            text=True,
+            capture_output=True,
+            check=False,
+        )
+        self.assertEqual(result.returncode, 0, result.stderr)
+        return output_root / run_id
+
     def test_sample_input_generates_expected_files(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:
-            output_root = Path(temp_dir)
-            result = subprocess.run(
-                [
-                    sys.executable,
-                    str(SCRIPT),
-                    "--input",
-                    str(SAMPLE_INPUT),
-                    "--output-root",
-                    str(output_root),
-                    "--run-id",
-                    "unit-test-run",
-                ],
-                text=True,
-                capture_output=True,
-                check=False,
-            )
-
-            self.assertEqual(result.returncode, 0, result.stderr)
-            run_dir = output_root / "unit-test-run"
+            run_dir = self.generate_run(Path(temp_dir))
             expected_files = [
                 "README.md",
                 "production_run.json",
                 "run_manifest.json",
                 "brief.md",
+                "creative_angles.json",
+                "creative_angles.md",
+                "hooks.json",
+                "hooks.md",
+                "ugc_scripts.json",
+                "ugc_scripts.md",
+                "storyboard.json",
+                "storyboard.md",
+                "ai_video_prompts.json",
+                "ai_video_prompts.md",
+                "real_shot_list.json",
+                "real_shot_list.md",
+                "hybrid_edit_plan.json",
+                "hybrid_edit_plan.md",
+                "human_review_sheet.csv",
                 "input/product_input.json",
                 "assets/source/.gitkeep",
                 "work/.gitkeep",
@@ -55,6 +99,162 @@ class GenerateProductionRunTests(unittest.TestCase):
             self.assertEqual(run["status"], "draft")
             self.assertEqual(run["product"]["id"], "sample-desk-organizer")
             self.assertIn("No external API is called.", run["non_goals"])
+
+    def test_production_run_contains_core_structures(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            run_dir = self.generate_run(Path(temp_dir))
+            run = json.loads((run_dir / "production_run.json").read_text(encoding="utf-8"))
+
+            for key in (
+                "creative_angles",
+                "hooks",
+                "ugc_scripts",
+                "storyboard",
+                "ai_video_prompts",
+                "ai_trial_review_checklist",
+                "real_shot_list",
+                "hybrid_edit_plan",
+                "review_items",
+            ):
+                self.assertIn(key, run)
+                self.assertTrue(run[key], key)
+
+            self.assertGreaterEqual(len(run["creative_angles"]), 3)
+            hooks_by_angle: dict[str, int] = {}
+            for hook in run["hooks"]:
+                hooks_by_angle[hook["angle_id"]] = hooks_by_angle.get(hook["angle_id"], 0) + 1
+            for angle in run["creative_angles"]:
+                self.assertGreaterEqual(hooks_by_angle.get(angle["angle_id"], 0), 5)
+
+            durations = {script["duration_seconds"] for script in run["ugc_scripts"]}
+            self.assertTrue({15, 30}.issubset(durations))
+
+    def test_review_status_and_source_strategy_enums_are_valid(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            run_dir = self.generate_run(Path(temp_dir))
+            run = json.loads((run_dir / "production_run.json").read_text(encoding="utf-8"))
+
+            statuses: list[str] = []
+
+            def walk(value: Any) -> None:
+                if isinstance(value, dict):
+                    if "review_status" in value:
+                        statuses.append(value["review_status"])
+                    for child in value.values():
+                        walk(child)
+                elif isinstance(value, list):
+                    for child in value:
+                        walk(child)
+
+            walk(run)
+            self.assertTrue(statuses)
+            self.assertTrue(set(statuses).issubset(REVIEW_STATUSES))
+
+            recommended_sources = set()
+            for shot in run["storyboard"]:
+                strategy = shot["source_strategy"]
+                recommended_sources.add(strategy["recommended_source"])
+                self.assertIn(strategy["recommended_source"], RECOMMENDED_SOURCES)
+                self.assertIn(strategy["fallback_source"], FALLBACK_SOURCES)
+                self.assertIn(strategy["product_fidelity_required"], PRODUCT_FIDELITY_LEVELS)
+                self.assertIn(strategy["deformation_risk"], RISK_LEVELS)
+                self.assertIn(strategy["product_fact_risk"], RISK_LEVELS)
+                self.assertIn(strategy["trust_risk"], RISK_LEVELS)
+                self.assertIn(strategy["review_status"], REVIEW_STATUSES)
+
+            self.assertIn("ai_background_with_real_product", recommended_sources)
+
+    def test_high_deformation_risk_has_real_fallback_or_explanation(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            run_dir = self.generate_run(Path(temp_dir))
+            run = json.loads((run_dir / "production_run.json").read_text(encoding="utf-8"))
+
+            for shot in run["storyboard"]:
+                strategy = shot["source_strategy"]
+                if strategy["deformation_risk"] != "high":
+                    continue
+                has_real_coverage = (
+                    strategy["recommended_source"] == "real_shot"
+                    or strategy["fallback_source"] == "real_shot"
+                    or "real" in strategy["source_decision_reason"].lower()
+                )
+                self.assertTrue(has_real_coverage, shot["shot_id"])
+
+    def test_ai_prompts_trace_to_storyboard_and_include_fidelity_constraints(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            run_dir = self.generate_run(Path(temp_dir))
+            run = json.loads((run_dir / "production_run.json").read_text(encoding="utf-8"))
+            shot_ids = {shot["shot_id"] for shot in run["storyboard"]}
+
+            for prompt in run["ai_video_prompts"]:
+                self.assertIn(prompt["shot_id"], shot_ids)
+                self.assertIn(prompt["recommended_source"], {"ai_trial", "ai_generated_ok", "ai_background_with_real_product"})
+                self.assertIn("product_fidelity_warning", prompt)
+                self.assertTrue(prompt["do_not_change_shape"])
+                self.assertTrue(prompt["do_not_change_connectors_or_parts"])
+                self.assertTrue(prompt["do_not_invent_brand_or_claims"])
+                self.assertTrue(prompt["human_review_required"])
+                reference_assets = prompt["reference_assets"]
+                self.assertIn("required_product_reference", reference_assets)
+                self.assertIn("preferred_reference_views", reference_assets)
+                self.assertIn("reference_notes", reference_assets)
+                self.assertIn("product_overlay_allowed", reference_assets)
+
+    def test_real_shot_list_covers_required_categories(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            run_dir = self.generate_run(Path(temp_dir))
+            run = json.loads((run_dir / "production_run.json").read_text(encoding="utf-8"))
+            real_items = run["real_shot_list"]
+            covered = {(item["shot_id"], item["real_shot_role"]) for item in real_items}
+            roles = {item["real_shot_role"] for item in real_items}
+            self.assertTrue({"primary_real_shot", "fallback_real_shot", "high_risk_verification_shot"}.issubset(roles))
+
+            for shot in run["storyboard"]:
+                strategy = shot["source_strategy"]
+                if strategy["recommended_source"] == "real_shot":
+                    self.assertIn((shot["shot_id"], "primary_real_shot"), covered)
+                if strategy["fallback_source"] == "real_shot":
+                    self.assertIn((shot["shot_id"], "fallback_real_shot"), covered)
+                if strategy["deformation_risk"] == "high":
+                    self.assertIn((shot["shot_id"], "high_risk_verification_shot"), covered)
+
+    def test_human_review_sheet_is_excel_friendly_and_has_product_fidelity_fields(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            run_dir = self.generate_run(Path(temp_dir))
+            csv_path = run_dir / "human_review_sheet.csv"
+            with csv_path.open("r", encoding="utf-8-sig", newline="") as handle:
+                reader = csv.DictReader(handle)
+                rows = list(reader)
+
+            self.assertTrue(rows)
+            required_fields = {
+                "item_type",
+                "item_id",
+                "parent_id",
+                "review_status",
+                "recommended_source",
+                "fallback_source",
+                "ai_trial_allowed",
+                "product_fidelity_required",
+                "deformation_risk",
+                "product_fact_risk",
+                "trust_risk",
+                "product_shape_ok",
+                "product_parts_ok",
+                "product_color_ok",
+                "product_material_ok",
+                "product_motion_ok",
+                "claim_safe",
+                "ai_trial_passed",
+                "fallback_needed",
+                "reference_assets_ready",
+                "fallback_decision",
+            }
+            self.assertTrue(required_fields.issubset(set(reader.fieldnames or [])))
+            for row in rows:
+                self.assertIn(row["review_status"], REVIEW_STATUSES)
+                if row["fallback_decision"]:
+                    self.assertIn(row["fallback_decision"], FALLBACK_DECISIONS)
 
     def test_invalid_input_returns_error(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:

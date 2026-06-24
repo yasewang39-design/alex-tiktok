@@ -1,8 +1,8 @@
 # Production Run Scaffold
 
 This project turns one local `product_input` JSON file into one local
-`production_run` folder. It is intentionally limited to the first step of the
-workflow.
+`production_run` folder. The current scope is a deterministic TikTok UGC
+Director MVP scaffold with Product Fidelity First source planning.
 
 ## Scope
 
@@ -11,15 +11,19 @@ Included:
 - Data contracts for `product_input` and `production_run`.
 - A project-local output directory standard.
 - A standard-library Python generator.
-- One sample `product_input` fixture and one generated sample run.
+- Stable UGC planning outputs for angles, hooks, scripts, storyboard, AI prompt
+  candidates, real-shot fallback, hybrid edit planning, and human review.
+- Sample `product_input` fixtures and generated sample runs.
 
 Not included:
 
 - UI.
 - External APIs.
+- LLM calls.
 - Video generation.
 - Automatic publishing.
 - Account, credential, browser, or platform automation.
+- Copy quality scoring or viral-potential scoring.
 
 ## Golden Path
 
@@ -28,7 +32,7 @@ From `D:\TK\production-run`:
 ```powershell
 python scripts\generate_production_run.py `
   --input data\raw\product_inputs\sample-desk-organizer.json `
-  --run-id sample-desk-organizer-001 `
+  --run-id sample-desk-organizer-002 `
   --force
 ```
 
@@ -63,6 +67,21 @@ Each run folder uses this structure:
   production_run.json
   run_manifest.json
   brief.md
+  creative_angles.json
+  creative_angles.md
+  hooks.json
+  hooks.md
+  ugc_scripts.json
+  ugc_scripts.md
+  storyboard.json
+  storyboard.md
+  ai_video_prompts.json
+  ai_video_prompts.md
+  real_shot_list.json
+  real_shot_list.md
+  hybrid_edit_plan.json
+  hybrid_edit_plan.md
+  human_review_sheet.csv
   input\
     product_input.json
   assets\
@@ -85,13 +104,73 @@ Directory meanings:
 - `review`: human review notes and approval records for later phases.
 - `exports`: final shareable artifacts created by later phases.
 
-The current generator creates the folder shape and text/JSON planning files
-only. It does not generate media.
+The current generator creates text, JSON, and CSV planning files only. It does
+not generate media.
+
+## Product Fidelity First
+
+AI is allowed to try some product display shots, but product identity must not
+change. The main risk is product deformation: wrong structure, wrong parts,
+wrong scale, wrong material, wrong packaging text, wrong lights, or invented
+functions.
+
+Every storyboard shot has a `source_strategy`:
+
+- `recommended_source`
+- `fallback_source`
+- `ai_trial_allowed`
+- `product_fidelity_required`
+- `deformation_risk`
+- `product_fact_risk`
+- `trust_risk`
+- `source_decision_reason`
+- `review_status`
+
+`ai_background_with_real_product` is a first-class recommended source. Use it
+when AI can generate the background, person, or mood, but the visible product
+must come from real product photos, reference images, or real product overlay.
+
+## Human Review
+
+Start review from:
+
+- `brief.md`: product facts, risky claims, banned claims, and evidence gaps.
+- `storyboard.md`: source strategy for every shot.
+- `ai_video_prompts.md`: prompts that can be copied into Seedance/Jimeng when
+  required reference assets are ready.
+- `real_shot_list.md`: shots that are primary real shots, fallback real shots,
+  or high-risk verification shots.
+- `hybrid_edit_plan.md`: what can be AI-tried, what must be shot real, and what
+  can use real product overlay.
+- `human_review_sheet.csv`: Excel-friendly review sheet for product fidelity and
+  fallback decisions.
+
+For every AI-trial output, manually check:
+
+- product shape
+- connector or part count and position
+- color
+- material and surface texture
+- size/proportion
+- packaging text
+- hands/fingers
+- product motion
+- invented or implied features
+- whether fallback to real shot is needed
+
+This second step does not evaluate copy quality and does not evaluate whether a
+video will go viral. It only validates:
+
+- output structure stability
+- every shot has `source_strategy`
+- AI-trial shots have product fidelity review requirements
+- high deformation risk shots have fallback coverage
+- the review sheet can guide humans to reject AI results that deform the product
 
 ## TODO
 
 - Add stricter schema validation if a dependency policy is approved.
 - Add real product intake examples from approved non-private exports.
-- Add human review status transitions after the review workflow is defined.
+- Add a controlled review-status updater after the manual workflow is defined.
 - Add later production steps only after explicit approval: script drafting,
   asset mapping, video rendering, publishing package, or platform handoff.

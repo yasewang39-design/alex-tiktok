@@ -15,6 +15,16 @@
     "economics",
     "output_directory",
     "production_brief",
+    "creative_angles",
+    "hooks",
+    "ugc_scripts",
+    "storyboard",
+    "ai_video_prompts",
+    "ai_trial_review_checklist",
+    "real_shot_list",
+    "hybrid_edit_plan",
+    "review_items",
+    "review_workflow",
     "manual_review",
     "non_goals",
     "next_actions"
@@ -32,12 +42,7 @@
       "format": "date-time"
     },
     "status": {
-      "enum": [
-        "draft",
-        "review_ready",
-        "approved",
-        "blocked"
-      ]
+      "$ref": "#/$defs/review_status"
     },
     "source": {
       "type": "object",
@@ -70,6 +75,384 @@
     "production_brief": {
       "type": "object"
     },
+    "creative_angles": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "angle_id",
+          "angle_name",
+          "target_pain",
+          "promise",
+          "risk_notes",
+          "review_status"
+        ],
+        "properties": {
+          "angle_id": {
+            "type": "string"
+          },
+          "angle_name": {
+            "type": "string"
+          },
+          "target_pain": {
+            "type": "string"
+          },
+          "promise": {
+            "type": "string"
+          },
+          "seed_hook": {
+            "type": "string"
+          },
+          "risk_notes": {
+            "type": "string"
+          },
+          "review_status": {
+            "$ref": "#/$defs/review_status"
+          }
+        }
+      }
+    },
+    "hooks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "hook_id",
+          "angle_id",
+          "hook_text",
+          "hook_type",
+          "risk_level",
+          "review_status"
+        ],
+        "properties": {
+          "hook_id": {
+            "type": "string"
+          },
+          "angle_id": {
+            "type": "string"
+          },
+          "hook_text": {
+            "type": "string"
+          },
+          "hook_type": {
+            "type": "string"
+          },
+          "risk_level": {
+            "$ref": "#/$defs/risk_level"
+          },
+          "review_status": {
+            "$ref": "#/$defs/review_status"
+          }
+        }
+      }
+    },
+    "ugc_scripts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "script_id",
+          "angle_id",
+          "duration_seconds",
+          "opening",
+          "problem",
+          "demo",
+          "proof_or_reason",
+          "cta",
+          "review_status"
+        ],
+        "properties": {
+          "script_id": {
+            "type": "string"
+          },
+          "angle_id": {
+            "type": "string"
+          },
+          "duration_seconds": {
+            "enum": [
+              15,
+              30
+            ]
+          },
+          "opening": {
+            "type": "string"
+          },
+          "problem": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "string"
+          },
+          "proof_or_reason": {
+            "type": "string"
+          },
+          "cta": {
+            "type": "string"
+          },
+          "review_status": {
+            "$ref": "#/$defs/review_status"
+          }
+        }
+      }
+    },
+    "storyboard": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "shot_id",
+          "script_id",
+          "angle_id",
+          "shot_number",
+          "duration_seconds",
+          "visual",
+          "voiceover",
+          "on_screen_text",
+          "product_visibility",
+          "props",
+          "ai_generation_notes",
+          "risk_notes",
+          "source_strategy",
+          "review_status"
+        ],
+        "properties": {
+          "shot_id": {
+            "type": "string"
+          },
+          "script_id": {
+            "type": "string"
+          },
+          "angle_id": {
+            "type": "string"
+          },
+          "shot_number": {
+            "type": "integer"
+          },
+          "beat": {
+            "type": "string"
+          },
+          "shot_category": {
+            "enum": [
+              "product_truth",
+              "trust_building",
+              "attention_emotion",
+              "lifestyle_background"
+            ]
+          },
+          "duration_seconds": {
+            "type": "integer"
+          },
+          "visual": {
+            "type": "string"
+          },
+          "voiceover": {
+            "type": "string"
+          },
+          "on_screen_text": {
+            "type": "string"
+          },
+          "product_visibility": {
+            "type": "string"
+          },
+          "props": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "ai_generation_notes": {
+            "type": "string"
+          },
+          "risk_notes": {
+            "type": "string"
+          },
+          "source_strategy": {
+            "$ref": "#/$defs/source_strategy"
+          },
+          "review_status": {
+            "$ref": "#/$defs/review_status"
+          }
+        }
+      }
+    },
+    "ai_video_prompts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "prompt_id",
+          "shot_id",
+          "recommended_source",
+          "subject",
+          "scene",
+          "camera",
+          "action",
+          "lighting",
+          "product_constraints",
+          "negative_prompt",
+          "duration",
+          "product_fidelity_warning",
+          "must_match_reference_product",
+          "do_not_change_shape",
+          "do_not_change_connectors_or_parts",
+          "do_not_invent_brand_or_claims",
+          "human_review_required",
+          "reference_assets",
+          "ai_trial_review_checklist",
+          "review_status"
+        ],
+        "properties": {
+          "prompt_id": {
+            "type": "string"
+          },
+          "shot_id": {
+            "type": "string"
+          },
+          "script_id": {
+            "type": "string"
+          },
+          "angle_id": {
+            "type": "string"
+          },
+          "recommended_source": {
+            "enum": [
+              "ai_trial",
+              "ai_generated_ok",
+              "ai_background_with_real_product"
+            ]
+          },
+          "subject": {
+            "type": "string"
+          },
+          "scene": {
+            "type": "string"
+          },
+          "camera": {
+            "type": "string"
+          },
+          "action": {
+            "type": "string"
+          },
+          "lighting": {
+            "type": "string"
+          },
+          "product_constraints": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "negative_prompt": {
+            "type": "string"
+          },
+          "duration": {
+            "type": "integer"
+          },
+          "product_fidelity_warning": {
+            "type": "string"
+          },
+          "must_match_reference_product": {
+            "type": "boolean"
+          },
+          "do_not_change_shape": {
+            "const": true
+          },
+          "do_not_change_connectors_or_parts": {
+            "const": true
+          },
+          "do_not_invent_brand_or_claims": {
+            "const": true
+          },
+          "human_review_required": {
+            "const": true
+          },
+          "reference_assets": {
+            "$ref": "#/$defs/reference_assets"
+          },
+          "ai_trial_review_checklist": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "review_status": {
+            "$ref": "#/$defs/review_status"
+          }
+        }
+      }
+    },
+    "ai_trial_review_checklist": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "real_shot_list": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "real_shot_item_id",
+          "shot_id",
+          "real_shot_role",
+          "visual",
+          "product_fidelity_required",
+          "deformation_risk",
+          "source_decision_reason",
+          "review_status"
+        ],
+        "properties": {
+          "real_shot_item_id": {
+            "type": "string"
+          },
+          "shot_id": {
+            "type": "string"
+          },
+          "script_id": {
+            "type": "string"
+          },
+          "angle_id": {
+            "type": "string"
+          },
+          "real_shot_role": {
+            "enum": [
+              "primary_real_shot",
+              "fallback_real_shot",
+              "high_risk_verification_shot"
+            ]
+          },
+          "visual": {
+            "type": "string"
+          },
+          "source_decision_reason": {
+            "type": "string"
+          },
+          "product_fidelity_required": {
+            "$ref": "#/$defs/product_fidelity_required"
+          },
+          "deformation_risk": {
+            "$ref": "#/$defs/risk_level"
+          },
+          "review_status": {
+            "$ref": "#/$defs/review_status"
+          }
+        }
+      }
+    },
+    "hybrid_edit_plan": {
+      "type": "object"
+    },
+    "review_items": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "review_workflow": {
+      "type": "object"
+    },
     "manual_review": {
       "type": "object"
     },
@@ -83,6 +466,130 @@
       "type": "array",
       "items": {
         "type": "string"
+      }
+    }
+  },
+  "$defs": {
+    "review_status": {
+      "enum": [
+        "draft",
+        "usable",
+        "needs_edit",
+        "reject"
+      ]
+    },
+    "recommended_source": {
+      "enum": [
+        "real_shot",
+        "ai_trial",
+        "ai_background_with_real_product",
+        "ai_generated_ok",
+        "stock_or_broll_ok"
+      ]
+    },
+    "fallback_source": {
+      "enum": [
+        "real_shot",
+        "product_photo_overlay",
+        "simplify_action",
+        "skip_shot",
+        "stock_or_broll",
+        "none"
+      ]
+    },
+    "product_fidelity_required": {
+      "enum": [
+        "none",
+        "low",
+        "medium",
+        "high",
+        "exact"
+      ]
+    },
+    "risk_level": {
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    "source_strategy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "recommended_source",
+        "fallback_source",
+        "ai_trial_allowed",
+        "product_fidelity_required",
+        "deformation_risk",
+        "product_fact_risk",
+        "trust_risk",
+        "source_decision_reason",
+        "review_status"
+      ],
+      "properties": {
+        "recommended_source": {
+          "$ref": "#/$defs/recommended_source"
+        },
+        "fallback_source": {
+          "$ref": "#/$defs/fallback_source"
+        },
+        "ai_trial_allowed": {
+          "type": "boolean"
+        },
+        "product_fidelity_required": {
+          "$ref": "#/$defs/product_fidelity_required"
+        },
+        "deformation_risk": {
+          "$ref": "#/$defs/risk_level"
+        },
+        "product_fact_risk": {
+          "$ref": "#/$defs/risk_level"
+        },
+        "trust_risk": {
+          "$ref": "#/$defs/risk_level"
+        },
+        "source_decision_reason": {
+          "type": "string"
+        },
+        "review_status": {
+          "$ref": "#/$defs/review_status"
+        }
+      }
+    },
+    "reference_assets": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "required_product_reference",
+        "preferred_reference_views",
+        "reference_notes",
+        "product_overlay_allowed"
+      ],
+      "properties": {
+        "required_product_reference": {
+          "type": "boolean"
+        },
+        "preferred_reference_views": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "front",
+              "back",
+              "close_up",
+              "connector",
+              "packaging",
+              "in_hand",
+              "in_use"
+            ]
+          }
+        },
+        "reference_notes": {
+          "type": "string"
+        },
+        "product_overlay_allowed": {
+          "type": "boolean"
+        }
       }
     }
   }

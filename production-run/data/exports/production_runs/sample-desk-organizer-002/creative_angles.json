@@ -1,0 +1,29 @@
+[
+  {
+    "angle_id": "messy-desk-reset",
+    "angle_name": "Messy Desk Reset",
+    "target_pain": "Cables and small items get buried during the workday.",
+    "promise": "Show a quick before/after reset for a crowded work surface.",
+    "seed_hook": "Your desk is not too small. The loose stuff just needs a home.",
+    "risk_notes": "Keep claims limited to visible organization use; verify exact specs before stating them.",
+    "review_status": "draft"
+  },
+  {
+    "angle_id": "tiny-apartment-workspace",
+    "angle_name": "Tiny Apartment Workspace",
+    "target_pain": "Tiny desks have no spare surface area.",
+    "promise": "Demonstrate how the tray creates a landing zone without adding furniture.",
+    "seed_hook": "No drawer space? Use the edge of the desk.",
+    "risk_notes": "Keep claims limited to visible organization use; verify exact specs before stating them.",
+    "review_status": "draft"
+  },
+  {
+    "angle_id": "desk-clutter-reset",
+    "angle_name": "Desk Clutter Reset",
+    "target_pain": "Small accessories are easy to knock onto the floor.",
+    "promise": "Turn a cramped desk into a cleaner work zone.",
+    "seed_hook": "This is the fastest way to clear the tiny stuff off your desk.",
+    "risk_notes": "Keep claims limited to visible organization use; verify exact specs before stating them.",
+    "review_status": "draft"
+  }
+]

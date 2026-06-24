@@ -1,0 +1,42 @@
+{
+  "run_id": "sample-desk-organizer-002",
+  "created_at": "2026-06-24T03:07:36Z",
+  "generator": "scripts/generate_production_run.py",
+  "files": [
+    "README.md",
+    "production_run.json",
+    "run_manifest.json",
+    "brief.md",
+    "creative_angles.json",
+    "creative_angles.md",
+    "hooks.json",
+    "hooks.md",
+    "ugc_scripts.json",
+    "ugc_scripts.md",
+    "storyboard.json",
+    "storyboard.md",
+    "ai_video_prompts.json",
+    "ai_video_prompts.md",
+    "real_shot_list.json",
+    "real_shot_list.md",
+    "hybrid_edit_plan.json",
+    "hybrid_edit_plan.md",
+    "human_review_sheet.csv",
+    "input/product_input.json"
+  ],
+  "directories": [
+    "input",
+    "assets/source",
+    "work",
+    "review",
+    "exports"
+  ],
+  "non_goals": [
+    "No UI is generated.",
+    "No external API is called.",
+    "No LLM call is made.",
+    "No video or image media is generated.",
+    "No automatic publishing or account action is performed.",
+    "This step does not evaluate copy quality or viral potential."
+  ]
+}

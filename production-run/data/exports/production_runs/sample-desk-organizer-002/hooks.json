@@ -1,0 +1,122 @@
+[
+  {
+    "hook_id": "messy-desk-reset-h01",
+    "angle_id": "messy-desk-reset",
+    "hook_text": "Is your desk actually too small, or is the loose stuff just winning?",
+    "hook_type": "question",
+    "risk_level": "low",
+    "review_status": "draft"
+  },
+  {
+    "hook_id": "messy-desk-reset-h02",
+    "angle_id": "messy-desk-reset",
+    "hook_text": "If cables and tiny items keep taking over your desk, try this edge-space fix.",
+    "hook_type": "problem",
+    "risk_level": "medium",
+    "review_status": "draft"
+  },
+  {
+    "hook_id": "messy-desk-reset-h03",
+    "angle_id": "messy-desk-reset",
+    "hook_text": "POV: you made a landing zone without adding another drawer.",
+    "hook_type": "pov",
+    "risk_level": "low",
+    "review_status": "draft"
+  },
+  {
+    "hook_id": "messy-desk-reset-h04",
+    "angle_id": "messy-desk-reset",
+    "hook_text": "Here is the desk reset I would do before my next work call.",
+    "hook_type": "demo",
+    "risk_level": "medium",
+    "review_status": "draft"
+  },
+  {
+    "hook_id": "messy-desk-reset-h05",
+    "angle_id": "messy-desk-reset",
+    "hook_text": "Before you buy a bigger desk, use the edge space you already have.",
+    "hook_type": "contrast",
+    "risk_level": "low",
+    "review_status": "draft"
+  },
+  {
+    "hook_id": "tiny-apartment-workspace-h01",
+    "angle_id": "tiny-apartment-workspace",
+    "hook_text": "Is your desk actually too small, or is the loose stuff just winning?",
+    "hook_type": "question",
+    "risk_level": "low",
+    "review_status": "draft"
+  },
+  {
+    "hook_id": "tiny-apartment-workspace-h02",
+    "angle_id": "tiny-apartment-workspace",
+    "hook_text": "If cables and tiny items keep taking over your desk, try this edge-space fix.",
+    "hook_type": "problem",
+    "risk_level": "medium",
+    "review_status": "draft"
+  },
+  {
+    "hook_id": "tiny-apartment-workspace-h03",
+    "angle_id": "tiny-apartment-workspace",
+    "hook_text": "POV: you made a landing zone without adding another drawer.",
+    "hook_type": "pov",
+    "risk_level": "low",
+    "review_status": "draft"
+  },
+  {
+    "hook_id": "tiny-apartment-workspace-h04",
+    "angle_id": "tiny-apartment-workspace",
+    "hook_text": "Here is the desk reset I would do before my next work call.",
+    "hook_type": "demo",
+    "risk_level": "medium",
+    "review_status": "draft"
+  },
+  {
+    "hook_id": "tiny-apartment-workspace-h05",
+    "angle_id": "tiny-apartment-workspace",
+    "hook_text": "Before you buy a bigger desk, use the edge space you already have.",
+    "hook_type": "contrast",
+    "risk_level": "low",
+    "review_status": "draft"
+  },
+  {
+    "hook_id": "desk-clutter-reset-h01",
+    "angle_id": "desk-clutter-reset",
+    "hook_text": "Is your desk actually too small, or is the loose stuff just winning?",
+    "hook_type": "question",
+    "risk_level": "low",
+    "review_status": "draft"
+  },
+  {
+    "hook_id": "desk-clutter-reset-h02",
+    "angle_id": "desk-clutter-reset",
+    "hook_text": "If cables and tiny items keep taking over your desk, try this edge-space fix.",
+    "hook_type": "problem",
+    "risk_level": "medium",
+    "review_status": "draft"
+  },
+  {
+    "hook_id": "desk-clutter-reset-h03",
+    "angle_id": "desk-clutter-reset",
+    "hook_text": "POV: you made a landing zone without adding another drawer.",
+    "hook_type": "pov",
+    "risk_level": "low",
+    "review_status": "draft"
+  },
+  {
+    "hook_id": "desk-clutter-reset-h04",
+    "angle_id": "desk-clutter-reset",
+    "hook_text": "Here is the desk reset I would do before my next work call.",
+    "hook_type": "demo",
+    "risk_level": "medium",
+    "review_status": "draft"
+  },
+  {
+    "hook_id": "desk-clutter-reset-h05",
+    "angle_id": "desk-clutter-reset",
+    "hook_text": "Before you buy a bigger desk, use the edge space you already have.",
+    "hook_type": "contrast",
+    "risk_level": "low",
+    "review_status": "draft"
+  }
+]
