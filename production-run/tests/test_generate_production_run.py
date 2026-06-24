@@ -238,6 +238,7 @@ class GenerateProductionRunTests(unittest.TestCase):
                 "item_id",
                 "parent_id",
                 "review_status",
+                "review_scope",
                 "recommended_source",
                 "fallback_source",
                 "ai_trial_allowed",
@@ -254,6 +255,11 @@ class GenerateProductionRunTests(unittest.TestCase):
                 "ai_trial_passed",
                 "fallback_needed",
                 "reference_assets_ready",
+                "reference_asset_used",
+                "charger_side_correct",
+                "device_side_correct",
+                "connector_side_mapping_correct",
+                "packaging_text_safe",
                 "fallback_decision",
             }
             self.assertTrue(required_fields.issubset(set(reader.fieldnames or [])))
@@ -262,9 +268,19 @@ class GenerateProductionRunTests(unittest.TestCase):
                 "critical_features_match",
                 "connector_count_correct",
                 "connector_type_correct",
+                "charger_side_correct",
+                "device_side_correct",
+                "connector_side_mapping_correct",
                 "cable_count_correct",
                 "split_merge_state_correct",
                 "light_effect_correct",
+                "light_location_correct",
+                "light_color_correct",
+                "light_pattern_correct",
+                "not_whole_cable_neon_tube",
+                "not_fake_device_lighting",
+                "impossible_charging_state_absent",
+                "packaging_text_safe",
                 "unsupported_claim_present",
                 "product_overlay_needed",
                 "fallback_decision",
@@ -274,6 +290,7 @@ class GenerateProductionRunTests(unittest.TestCase):
             self.assertEqual(fieldnames[start : start + len(ordered_review_fields)], ordered_review_fields)
             for row in rows:
                 self.assertIn(row["review_status"], REVIEW_STATUSES)
+                self.assertIn(row["review_scope"], {"content_review", "product_fidelity_review"})
                 if row["fallback_decision"]:
                     self.assertIn(row["fallback_decision"], FALLBACK_DECISIONS)
 
@@ -311,7 +328,7 @@ class GenerateProductionRunTests(unittest.TestCase):
                 self.assertIn(strategy["deformation_risk"], RISK_LEVELS)
                 text = " ".join(
                     str(shot.get(key, ""))
-                    for key in ("visual", "voiceover", "on_screen_text", "ai_generation_notes", "risk_notes")
+                    for key in ("visual", "props")
                 ).lower()
                 if any(term in text for term in fidelity_terms):
                     matched.append(shot["shot_id"])
@@ -376,16 +393,139 @@ class GenerateProductionRunTests(unittest.TestCase):
                 fieldnames = reader.fieldnames or []
 
             for field in (
+                "review_scope",
                 "critical_features_match",
                 "connector_count_correct",
                 "connector_type_correct",
+                "charger_side_correct",
+                "device_side_correct",
+                "connector_side_mapping_correct",
                 "cable_count_correct",
                 "split_merge_state_correct",
                 "light_effect_correct",
+                "light_location_correct",
+                "light_color_correct",
+                "light_pattern_correct",
+                "not_whole_cable_neon_tube",
+                "not_fake_device_lighting",
+                "impossible_charging_state_absent",
+                "packaging_text_safe",
+                "reference_asset_used",
                 "unsupported_claim_present",
                 "product_overlay_needed",
             ):
                 self.assertIn(field, fieldnames)
+
+    def test_cable_generates_reasonable_ai_trial_prompt(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            run_dir = self.generate_run(Path(temp_dir), "cable-unit-test-run", CABLE_SAMPLE_INPUT)
+            run = json.loads((run_dir / "production_run.json").read_text(encoding="utf-8"))
+            ai_trial_prompts = [
+                prompt for prompt in run["ai_video_prompts"] if prompt["recommended_source"] == "ai_trial"
+            ]
+
+            self.assertTrue(ai_trial_prompts)
+            for prompt in ai_trial_prompts:
+                shot = next(shot for shot in run["storyboard"] if shot["shot_id"] == prompt["shot_id"])
+                text = " ".join([shot["visual"], shot["risk_notes"], " ".join(shot["props"])]).lower()
+                self.assertIn(shot["source_strategy"]["fallback_source"], {"real_shot", "product_photo_overlay"})
+                self.assertNotIn("split", text)
+                self.assertNotIn("merge", text)
+                self.assertNotIn("plugging into", text)
+                self.assertNotIn("breathing light", text)
+                self.assertNotIn("gradient light", text)
+                self.assertNotIn("all 4 connector", text)
+
+    def test_creator_reaction_background_is_not_high_risk_real_shot(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            run_dir = self.generate_run(Path(temp_dir), "cable-unit-test-run", CABLE_SAMPLE_INPUT)
+            run = json.loads((run_dir / "production_run.json").read_text(encoding="utf-8"))
+            reaction_shots = [
+                shot for shot in run["storyboard"] if "creator reaction" in shot["visual"].lower()
+            ]
+
+            self.assertTrue(reaction_shots)
+            for shot in reaction_shots:
+                strategy = shot["source_strategy"]
+                self.assertIn(strategy["recommended_source"], {"ai_generated_ok", "ai_background_with_real_product"})
+                self.assertNotEqual(strategy["deformation_risk"], "high")
+
+    def test_cable_storyboard_contains_real_plugging_action_shots(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            run_dir = self.generate_run(Path(temp_dir), "cable-unit-test-run", CABLE_SAMPLE_INPUT)
+            run = json.loads((run_dir / "production_run.json").read_text(encoding="utf-8"))
+
+            action_terms = {
+                "phone": "plug the device-side cable head into a phone charging port",
+                "charger": "plug the charger-side cable head into a wall charger or charger block",
+            }
+            real_shot_ids = {item["shot_id"] for item in run["real_shot_list"]}
+            review_item_ids = {item["item_id"] for item in run["review_items"]}
+            for label, term in action_terms.items():
+                matches = [shot for shot in run["storyboard"] if term in shot["visual"].lower()]
+                self.assertTrue(matches, label)
+                for shot in matches:
+                    strategy = shot["source_strategy"]
+                    self.assertEqual(strategy["recommended_source"], "real_shot")
+                    self.assertEqual(strategy["fallback_source"], "real_shot")
+                    self.assertEqual(strategy["deformation_risk"], "high")
+                    self.assertIn(shot["shot_id"], real_shot_ids)
+                    self.assertIn(shot["shot_id"], review_item_ids)
+
+    def test_background_prompts_without_reference_do_not_match_product_assets(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            run_dir = self.generate_run(Path(temp_dir), "cable-unit-test-run", CABLE_SAMPLE_INPUT)
+            run = json.loads((run_dir / "production_run.json").read_text(encoding="utf-8"))
+
+            prompts = [
+                prompt
+                for prompt in run["ai_video_prompts"]
+                if prompt["recommended_source"] == "ai_generated_ok"
+                and not prompt["reference_assets"]["required_product_reference"]
+            ]
+            self.assertTrue(prompts)
+            for prompt in prompts:
+                self.assertEqual(prompt["reference_assets"].get("matched_assets", []), [])
+
+    def test_breathing_light_review_constraints_are_specific(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            run_dir = self.generate_run(Path(temp_dir), "cable-unit-test-run", CABLE_SAMPLE_INPUT)
+            run = json.loads((run_dir / "production_run.json").read_text(encoding="utf-8"))
+            light_shots = [shot for shot in run["storyboard"] if "light effect" in shot["visual"].lower()]
+
+            self.assertTrue(light_shots)
+            for shot in light_shots:
+                real_items = [item for item in run["real_shot_list"] if item["shot_id"] == shot["shot_id"]]
+                self.assertTrue(real_items)
+                for item in real_items:
+                    text = " ".join(
+                        [
+                            item["source_decision_reason"],
+                            item["product_fact_to_confirm"],
+                            item["suggested_shooting_requirements"]["must_show"],
+                            item["suggested_shooting_requirements"]["avoid"],
+                        ]
+                    ).lower()
+                    for phrase in (
+                        "light location",
+                        "light color",
+                        "light pattern",
+                        "whole-cable neon",
+                        "fake device lighting",
+                        "impossible charging state",
+                    ):
+                        self.assertIn(phrase, text)
+
+    def test_real_shot_list_contains_structured_shooting_requirements(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            run_dir = self.generate_run(Path(temp_dir), "cable-unit-test-run", CABLE_SAMPLE_INPUT)
+            run = json.loads((run_dir / "production_run.json").read_text(encoding="utf-8"))
+
+            for item in run["real_shot_list"]:
+                requirements = item["suggested_shooting_requirements"]
+                for field in ("camera_angle", "framing", "action_to_capture", "must_show", "avoid", "notes"):
+                    self.assertIn(field, requirements)
+                    self.assertTrue(requirements[field])
 
     def test_invalid_input_returns_error(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:

@@ -79,9 +79,9 @@
 - Recommended source: ai_trial
 - Fallback source: real_shot
 - AI trial allowed: True
-- Product fidelity required: exact
+- Product fidelity required: high
 - Deformation risk: medium
-- Source decision reason: Static close-ups can be AI-tried, but product fidelity must be exact.
+- Source decision reason: Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.
 - Review status: draft
 
 ## messy-desk-reset-15s-s05
@@ -184,9 +184,9 @@
 - Recommended source: ai_trial
 - Fallback source: real_shot
 - AI trial allowed: True
-- Product fidelity required: exact
+- Product fidelity required: high
 - Deformation risk: medium
-- Source decision reason: Static close-up can be tested with AI, but it must pass product fidelity review.
+- Source decision reason: Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.
 - Review status: draft
 
 ## messy-desk-reset-30s-s05
@@ -289,9 +289,9 @@
 - Recommended source: ai_trial
 - Fallback source: real_shot
 - AI trial allowed: True
-- Product fidelity required: exact
+- Product fidelity required: high
 - Deformation risk: medium
-- Source decision reason: Static close-ups can be AI-tried, but product fidelity must be exact.
+- Source decision reason: Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.
 - Review status: draft
 
 ## tiny-apartment-workspace-15s-s05
@@ -394,9 +394,9 @@
 - Recommended source: ai_trial
 - Fallback source: real_shot
 - AI trial allowed: True
-- Product fidelity required: exact
+- Product fidelity required: high
 - Deformation risk: medium
-- Source decision reason: Static close-up can be tested with AI, but it must pass product fidelity review.
+- Source decision reason: Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.
 - Review status: draft
 
 ## tiny-apartment-workspace-30s-s05
@@ -499,9 +499,9 @@
 - Recommended source: ai_trial
 - Fallback source: real_shot
 - AI trial allowed: True
-- Product fidelity required: exact
+- Product fidelity required: high
 - Deformation risk: medium
-- Source decision reason: Static close-ups can be AI-tried, but product fidelity must be exact.
+- Source decision reason: Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.
 - Review status: draft
 
 ## desk-clutter-reset-15s-s05
@@ -604,9 +604,9 @@
 - Recommended source: ai_trial
 - Fallback source: real_shot
 - AI trial allowed: True
-- Product fidelity required: exact
+- Product fidelity required: high
 - Deformation risk: medium
-- Source decision reason: Static close-up can be tested with AI, but it must pass product fidelity review.
+- Source decision reason: Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.
 - Review status: draft
 
 ## desk-clutter-reset-30s-s05

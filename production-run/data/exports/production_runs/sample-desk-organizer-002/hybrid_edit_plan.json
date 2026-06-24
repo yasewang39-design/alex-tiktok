@@ -20,9 +20,9 @@
       "visual": "Static close-up of the raised lip and surface texture with no moving parts.",
       "recommended_source": "ai_trial",
       "fallback_source": "real_shot",
-      "product_fidelity_required": "exact",
+      "product_fidelity_required": "high",
       "deformation_risk": "medium",
-      "source_decision_reason": "Static close-ups can be AI-tried, but product fidelity must be exact.",
+      "source_decision_reason": "Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
       "review_status": "draft"
     },
     {
@@ -44,9 +44,9 @@
       "visual": "Static front close-up, then close-up of raised lip and folded-flat profile if verified.",
       "recommended_source": "ai_trial",
       "fallback_source": "real_shot",
-      "product_fidelity_required": "exact",
+      "product_fidelity_required": "high",
       "deformation_risk": "medium",
-      "source_decision_reason": "Static close-up can be tested with AI, but it must pass product fidelity review.",
+      "source_decision_reason": "Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
       "review_status": "draft"
     },
     {
@@ -68,9 +68,9 @@
       "visual": "Static close-up of the raised lip and surface texture with no moving parts.",
       "recommended_source": "ai_trial",
       "fallback_source": "real_shot",
-      "product_fidelity_required": "exact",
+      "product_fidelity_required": "high",
       "deformation_risk": "medium",
-      "source_decision_reason": "Static close-ups can be AI-tried, but product fidelity must be exact.",
+      "source_decision_reason": "Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
       "review_status": "draft"
     },
     {
@@ -92,9 +92,9 @@
       "visual": "Static front close-up, then close-up of raised lip and folded-flat profile if verified.",
       "recommended_source": "ai_trial",
       "fallback_source": "real_shot",
-      "product_fidelity_required": "exact",
+      "product_fidelity_required": "high",
       "deformation_risk": "medium",
-      "source_decision_reason": "Static close-up can be tested with AI, but it must pass product fidelity review.",
+      "source_decision_reason": "Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
       "review_status": "draft"
     },
     {
@@ -116,9 +116,9 @@
       "visual": "Static close-up of the raised lip and surface texture with no moving parts.",
       "recommended_source": "ai_trial",
       "fallback_source": "real_shot",
-      "product_fidelity_required": "exact",
+      "product_fidelity_required": "high",
       "deformation_risk": "medium",
-      "source_decision_reason": "Static close-ups can be AI-tried, but product fidelity must be exact.",
+      "source_decision_reason": "Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
       "review_status": "draft"
     },
     {
@@ -140,9 +140,9 @@
       "visual": "Static front close-up, then close-up of raised lip and folded-flat profile if verified.",
       "recommended_source": "ai_trial",
       "fallback_source": "real_shot",
-      "product_fidelity_required": "exact",
+      "product_fidelity_required": "high",
       "deformation_risk": "medium",
-      "source_decision_reason": "Static close-up can be tested with AI, but it must pass product fidelity review.",
+      "source_decision_reason": "Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
       "review_status": "draft"
     }
   ],
@@ -376,9 +376,9 @@
       "visual": "Static close-up of the raised lip and surface texture with no moving parts.",
       "recommended_source": "ai_trial",
       "fallback_source": "real_shot",
-      "product_fidelity_required": "exact",
+      "product_fidelity_required": "high",
       "deformation_risk": "medium",
-      "source_decision_reason": "Static close-ups can be AI-tried, but product fidelity must be exact.",
+      "source_decision_reason": "Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
       "review_status": "draft"
     },
     {
@@ -388,9 +388,9 @@
       "visual": "Static front close-up, then close-up of raised lip and folded-flat profile if verified.",
       "recommended_source": "ai_trial",
       "fallback_source": "real_shot",
-      "product_fidelity_required": "exact",
+      "product_fidelity_required": "high",
       "deformation_risk": "medium",
-      "source_decision_reason": "Static close-up can be tested with AI, but it must pass product fidelity review.",
+      "source_decision_reason": "Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
       "review_status": "draft"
     },
     {
@@ -400,9 +400,9 @@
       "visual": "Static close-up of the raised lip and surface texture with no moving parts.",
       "recommended_source": "ai_trial",
       "fallback_source": "real_shot",
-      "product_fidelity_required": "exact",
+      "product_fidelity_required": "high",
       "deformation_risk": "medium",
-      "source_decision_reason": "Static close-ups can be AI-tried, but product fidelity must be exact.",
+      "source_decision_reason": "Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
       "review_status": "draft"
     },
     {
@@ -412,9 +412,9 @@
       "visual": "Static front close-up, then close-up of raised lip and folded-flat profile if verified.",
       "recommended_source": "ai_trial",
       "fallback_source": "real_shot",
-      "product_fidelity_required": "exact",
+      "product_fidelity_required": "high",
       "deformation_risk": "medium",
-      "source_decision_reason": "Static close-up can be tested with AI, but it must pass product fidelity review.",
+      "source_decision_reason": "Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
       "review_status": "draft"
     },
     {
@@ -424,9 +424,9 @@
       "visual": "Static close-up of the raised lip and surface texture with no moving parts.",
       "recommended_source": "ai_trial",
       "fallback_source": "real_shot",
-      "product_fidelity_required": "exact",
+      "product_fidelity_required": "high",
       "deformation_risk": "medium",
-      "source_decision_reason": "Static close-ups can be AI-tried, but product fidelity must be exact.",
+      "source_decision_reason": "Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
       "review_status": "draft"
     },
     {
@@ -436,9 +436,9 @@
       "visual": "Static front close-up, then close-up of raised lip and folded-flat profile if verified.",
       "recommended_source": "ai_trial",
       "fallback_source": "real_shot",
-      "product_fidelity_required": "exact",
+      "product_fidelity_required": "high",
       "deformation_risk": "medium",
-      "source_decision_reason": "Static close-up can be tested with AI, but it must pass product fidelity review.",
+      "source_decision_reason": "Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
       "review_status": "draft"
     }
   ],
@@ -536,9 +536,9 @@
       "visual": "Static close-up of the raised lip and surface texture with no moving parts.",
       "recommended_source": "ai_trial",
       "fallback_source": "real_shot",
-      "product_fidelity_required": "exact",
+      "product_fidelity_required": "high",
       "deformation_risk": "medium",
-      "source_decision_reason": "Static close-ups can be AI-tried, but product fidelity must be exact.",
+      "source_decision_reason": "Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
       "review_status": "draft"
     },
     {
@@ -560,9 +560,9 @@
       "visual": "Static front close-up, then close-up of raised lip and folded-flat profile if verified.",
       "recommended_source": "ai_trial",
       "fallback_source": "real_shot",
-      "product_fidelity_required": "exact",
+      "product_fidelity_required": "high",
       "deformation_risk": "medium",
-      "source_decision_reason": "Static close-up can be tested with AI, but it must pass product fidelity review.",
+      "source_decision_reason": "Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
       "review_status": "draft"
     },
     {
@@ -584,9 +584,9 @@
       "visual": "Static close-up of the raised lip and surface texture with no moving parts.",
       "recommended_source": "ai_trial",
       "fallback_source": "real_shot",
-      "product_fidelity_required": "exact",
+      "product_fidelity_required": "high",
       "deformation_risk": "medium",
-      "source_decision_reason": "Static close-ups can be AI-tried, but product fidelity must be exact.",
+      "source_decision_reason": "Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
       "review_status": "draft"
     },
     {
@@ -608,9 +608,9 @@
       "visual": "Static front close-up, then close-up of raised lip and folded-flat profile if verified.",
       "recommended_source": "ai_trial",
       "fallback_source": "real_shot",
-      "product_fidelity_required": "exact",
+      "product_fidelity_required": "high",
       "deformation_risk": "medium",
-      "source_decision_reason": "Static close-up can be tested with AI, but it must pass product fidelity review.",
+      "source_decision_reason": "Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
       "review_status": "draft"
     },
     {
@@ -632,9 +632,9 @@
       "visual": "Static close-up of the raised lip and surface texture with no moving parts.",
       "recommended_source": "ai_trial",
       "fallback_source": "real_shot",
-      "product_fidelity_required": "exact",
+      "product_fidelity_required": "high",
       "deformation_risk": "medium",
-      "source_decision_reason": "Static close-ups can be AI-tried, but product fidelity must be exact.",
+      "source_decision_reason": "Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
       "review_status": "draft"
     },
     {
@@ -656,9 +656,9 @@
       "visual": "Static front close-up, then close-up of raised lip and folded-flat profile if verified.",
       "recommended_source": "ai_trial",
       "fallback_source": "real_shot",
-      "product_fidelity_required": "exact",
+      "product_fidelity_required": "high",
       "deformation_risk": "medium",
-      "source_decision_reason": "Static close-up can be tested with AI, but it must pass product fidelity review.",
+      "source_decision_reason": "Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
       "review_status": "draft"
     }
   ],

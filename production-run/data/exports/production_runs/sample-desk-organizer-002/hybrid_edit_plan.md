@@ -5,17 +5,17 @@ Product Fidelity First: use AI where it does not change product facts, and prese
 ## Product Truth Shots
 
 - messy-desk-reset-15s-s03: real_shot -> fallback real_shot (exact fidelity, high deformation risk)
-- messy-desk-reset-15s-s04: ai_trial -> fallback real_shot (exact fidelity, medium deformation risk)
+- messy-desk-reset-15s-s04: ai_trial -> fallback real_shot (high fidelity, medium deformation risk)
 - messy-desk-reset-30s-s03: real_shot -> fallback real_shot (exact fidelity, high deformation risk)
-- messy-desk-reset-30s-s04: ai_trial -> fallback real_shot (exact fidelity, medium deformation risk)
+- messy-desk-reset-30s-s04: ai_trial -> fallback real_shot (high fidelity, medium deformation risk)
 - tiny-apartment-workspace-15s-s03: real_shot -> fallback real_shot (exact fidelity, high deformation risk)
-- tiny-apartment-workspace-15s-s04: ai_trial -> fallback real_shot (exact fidelity, medium deformation risk)
+- tiny-apartment-workspace-15s-s04: ai_trial -> fallback real_shot (high fidelity, medium deformation risk)
 - tiny-apartment-workspace-30s-s03: real_shot -> fallback real_shot (exact fidelity, high deformation risk)
-- tiny-apartment-workspace-30s-s04: ai_trial -> fallback real_shot (exact fidelity, medium deformation risk)
+- tiny-apartment-workspace-30s-s04: ai_trial -> fallback real_shot (high fidelity, medium deformation risk)
 - desk-clutter-reset-15s-s03: real_shot -> fallback real_shot (exact fidelity, high deformation risk)
-- desk-clutter-reset-15s-s04: ai_trial -> fallback real_shot (exact fidelity, medium deformation risk)
+- desk-clutter-reset-15s-s04: ai_trial -> fallback real_shot (high fidelity, medium deformation risk)
 - desk-clutter-reset-30s-s03: real_shot -> fallback real_shot (exact fidelity, high deformation risk)
-- desk-clutter-reset-30s-s04: ai_trial -> fallback real_shot (exact fidelity, medium deformation risk)
+- desk-clutter-reset-30s-s04: ai_trial -> fallback real_shot (high fidelity, medium deformation risk)
 
 ## Trust-Building Shots
 
@@ -46,12 +46,12 @@ Product Fidelity First: use AI where it does not change product facts, and prese
 
 ## AI Trial First
 
-- messy-desk-reset-15s-s04: ai_trial -> fallback real_shot (exact fidelity, medium deformation risk)
-- messy-desk-reset-30s-s04: ai_trial -> fallback real_shot (exact fidelity, medium deformation risk)
-- tiny-apartment-workspace-15s-s04: ai_trial -> fallback real_shot (exact fidelity, medium deformation risk)
-- tiny-apartment-workspace-30s-s04: ai_trial -> fallback real_shot (exact fidelity, medium deformation risk)
-- desk-clutter-reset-15s-s04: ai_trial -> fallback real_shot (exact fidelity, medium deformation risk)
-- desk-clutter-reset-30s-s04: ai_trial -> fallback real_shot (exact fidelity, medium deformation risk)
+- messy-desk-reset-15s-s04: ai_trial -> fallback real_shot (high fidelity, medium deformation risk)
+- messy-desk-reset-30s-s04: ai_trial -> fallback real_shot (high fidelity, medium deformation risk)
+- tiny-apartment-workspace-15s-s04: ai_trial -> fallback real_shot (high fidelity, medium deformation risk)
+- tiny-apartment-workspace-30s-s04: ai_trial -> fallback real_shot (high fidelity, medium deformation risk)
+- desk-clutter-reset-15s-s04: ai_trial -> fallback real_shot (high fidelity, medium deformation risk)
+- desk-clutter-reset-30s-s04: ai_trial -> fallback real_shot (high fidelity, medium deformation risk)
 
 ## Must Shoot Real
 
@@ -65,17 +65,17 @@ Product Fidelity First: use AI where it does not change product facts, and prese
 ## Fallback To Real If AI Fails
 
 - messy-desk-reset-15s-s03: real_shot -> fallback real_shot (exact fidelity, high deformation risk)
-- messy-desk-reset-15s-s04: ai_trial -> fallback real_shot (exact fidelity, medium deformation risk)
+- messy-desk-reset-15s-s04: ai_trial -> fallback real_shot (high fidelity, medium deformation risk)
 - messy-desk-reset-30s-s03: real_shot -> fallback real_shot (exact fidelity, high deformation risk)
-- messy-desk-reset-30s-s04: ai_trial -> fallback real_shot (exact fidelity, medium deformation risk)
+- messy-desk-reset-30s-s04: ai_trial -> fallback real_shot (high fidelity, medium deformation risk)
 - tiny-apartment-workspace-15s-s03: real_shot -> fallback real_shot (exact fidelity, high deformation risk)
-- tiny-apartment-workspace-15s-s04: ai_trial -> fallback real_shot (exact fidelity, medium deformation risk)
+- tiny-apartment-workspace-15s-s04: ai_trial -> fallback real_shot (high fidelity, medium deformation risk)
 - tiny-apartment-workspace-30s-s03: real_shot -> fallback real_shot (exact fidelity, high deformation risk)
-- tiny-apartment-workspace-30s-s04: ai_trial -> fallback real_shot (exact fidelity, medium deformation risk)
+- tiny-apartment-workspace-30s-s04: ai_trial -> fallback real_shot (high fidelity, medium deformation risk)
 - desk-clutter-reset-15s-s03: real_shot -> fallback real_shot (exact fidelity, high deformation risk)
-- desk-clutter-reset-15s-s04: ai_trial -> fallback real_shot (exact fidelity, medium deformation risk)
+- desk-clutter-reset-15s-s04: ai_trial -> fallback real_shot (high fidelity, medium deformation risk)
 - desk-clutter-reset-30s-s03: real_shot -> fallback real_shot (exact fidelity, high deformation risk)
-- desk-clutter-reset-30s-s04: ai_trial -> fallback real_shot (exact fidelity, medium deformation risk)
+- desk-clutter-reset-30s-s04: ai_trial -> fallback real_shot (high fidelity, medium deformation risk)
 
 ## Real Product Overlay Candidates
 

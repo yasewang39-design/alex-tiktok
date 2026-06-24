@@ -151,6 +151,20 @@ Every storyboard shot has a `source_strategy`:
 when AI can generate the background, person, or mood, but the visible product
 must come from real product photos, reference images, or real product overlay.
 
+## Step 3.5 Strategy Corrections
+
+Step 3.5 only corrects Product Fidelity First routing details discovered during
+manual inspection. It does not expand scope, create a skill, call an LLM, call an
+external API, generate video, build UI, or publish anything.
+
+The corrected strategy keeps high-risk product actions as real-shot first:
+split/merge connector heads, real plug-in actions, breathing or gradient light
+effects, complex hand manipulation, and shots where all connector types are
+visible. It allows `ai_trial` only for reasonable non-action shots such as
+static product display, simple in-use context, packaging, color, texture, or
+non-action trust-building shots. AI trial is not approval; it still requires
+human product-fidelity review and fallback if the result changes the product.
+
 ## Human Review
 
 Start review from:
@@ -165,6 +179,15 @@ Start review from:
   can use real product overlay.
 - `human_review_sheet.csv`: Excel-friendly review sheet for product fidelity and
   fallback decisions.
+
+`human_review_sheet.csv` uses `review_scope` to reduce review noise:
+
+- `content_review`: angle, hook, and script rows. Review claims, platform risk,
+  UGC authenticity, first-three-second strength, and copy-level edit notes.
+- `product_fidelity_review`: shot, ai_prompt, and real_shot_item rows. Review
+  product shape, connector count, connector type, charger/device side mapping,
+  cable count, split/merge state, light location, light color, light pattern,
+  reference asset usage, packaging text safety, and fallback decisions.
 
 For every AI-trial output, manually check:
 

@@ -49,49 +49,10 @@
     "human_review_required": true,
     "reference_assets": {
       "required_product_reference": false,
-      "preferred_reference_views": [
-        "front",
-        "connector"
-      ],
+      "preferred_reference_views": [],
       "reference_notes": "No product reference is required because the shot does not carry product facts.",
       "product_overlay_allowed": false,
-      "matched_assets": [
-        {
-          "asset_id": "cable-full-product-placeholder",
-          "asset_type": "product_photo",
-          "file_path": "assets/source/placeholder-4in1-cable-front-product.jpg",
-          "view": "front",
-          "shows": [
-            "single pink cable",
-            "full cable structure",
-            "two connector heads on each end"
-          ],
-          "use_for": [
-            "product overview",
-            "product overlay",
-            "cable count verification",
-            "color verification"
-          ],
-          "notes": "Placeholder path; replace later with real full product photo."
-        },
-        {
-          "asset_id": "charger-side-connectors-placeholder",
-          "asset_type": "connector_closeup",
-          "file_path": "assets/source/placeholder-charger-side-usba-usbc-closeup.jpg",
-          "view": "connector",
-          "shows": [
-            "USB-A charger-side connector",
-            "USB-C charger-side connector",
-            "two connector heads on charger side"
-          ],
-          "use_for": [
-            "connector close-up",
-            "connector type verification",
-            "AI prompt reference"
-          ],
-          "notes": "Placeholder path; replace later with real USB-A and USB-C charger-side close-up."
-        }
-      ]
+      "matched_assets": []
     },
     "ai_trial_review_checklist": [
       "Product shape matches the reference product.",
@@ -255,11 +216,11 @@
     "shot_id": "one-cable-four-options-15s-s05",
     "script_id": "one-cable-four-options-15s",
     "angle_id": "one-cable-four-options",
-    "recommended_source": "ai_background_with_real_product",
+    "recommended_source": "ai_trial",
     "subject": "4-in-1 Fast Charging Cable and a realistic TikTok UGC scene",
-    "scene": "Travel bag scene with one soft pink cable placed neatly in a pouch.",
+    "scene": "Static soft pink cable color and texture display in a travel pouch; cable ends stay out of frame.",
     "camera": "Vertical 9:16 mobile UGC framing, natural handheld feel, product kept readable when visible.",
-    "action": "Pack one cable, then verify the connector match.",
+    "action": "Use this as a simple color and texture shot, then verify fit separately.",
     "lighting": "Soft natural room light, no dramatic product-altering reflections.",
     "product_constraints": [
       "Product Fidelity First: preserve the exact reference product.",
@@ -303,10 +264,10 @@
       "preferred_reference_views": [
         "front",
         "in_use",
-        "connector"
+        "close_up"
       ],
       "reference_notes": "Use real product reference assets to preserve product shape, parts, color, material, and scale.",
-      "product_overlay_allowed": true,
+      "product_overlay_allowed": false,
       "matched_assets": [
         {
           "asset_id": "cable-full-product-placeholder",
@@ -327,40 +288,6 @@
           "notes": "Placeholder path; replace later with real full product photo."
         },
         {
-          "asset_id": "charger-side-connectors-placeholder",
-          "asset_type": "connector_closeup",
-          "file_path": "assets/source/placeholder-charger-side-usba-usbc-closeup.jpg",
-          "view": "connector",
-          "shows": [
-            "USB-A charger-side connector",
-            "USB-C charger-side connector",
-            "two connector heads on charger side"
-          ],
-          "use_for": [
-            "connector close-up",
-            "connector type verification",
-            "AI prompt reference"
-          ],
-          "notes": "Placeholder path; replace later with real USB-A and USB-C charger-side close-up."
-        },
-        {
-          "asset_id": "device-side-connectors-placeholder",
-          "asset_type": "connector_closeup",
-          "file_path": "assets/source/placeholder-device-side-usbc-lightning-closeup.jpg",
-          "view": "connector",
-          "shows": [
-            "USB-C device-side connector",
-            "Lightning device-side connector",
-            "two connector heads on device side"
-          ],
-          "use_for": [
-            "connector close-up",
-            "connector type verification",
-            "AI prompt reference"
-          ],
-          "notes": "Placeholder path; replace later with real USB-C and Lightning device-side close-up."
-        },
-        {
           "asset_id": "split-merge-demo-placeholder",
           "asset_type": "demo_video",
           "file_path": "assets/source/placeholder-split-merge-demo-video.mp4",
@@ -376,6 +303,23 @@
             "motion reference"
           ],
           "notes": "Placeholder path; replace later with real demo video showing split and merge action."
+        },
+        {
+          "asset_id": "breathing-light-placeholder",
+          "asset_type": "demo_video",
+          "file_path": "assets/source/placeholder-breathing-light-demo-video.mp4",
+          "view": "close_up",
+          "shows": [
+            "breathing light effect",
+            "gradient light effect",
+            "soft pink cable color"
+          ],
+          "use_for": [
+            "light effect verification",
+            "AI prompt reference",
+            "real shot fallback"
+          ],
+          "notes": "Placeholder path; replace later with real light effect video or close-up."
         }
       ]
     },
@@ -443,49 +387,10 @@
     "human_review_required": true,
     "reference_assets": {
       "required_product_reference": false,
-      "preferred_reference_views": [
-        "front",
-        "connector"
-      ],
+      "preferred_reference_views": [],
       "reference_notes": "No product reference is required because the shot does not carry product facts.",
       "product_overlay_allowed": false,
-      "matched_assets": [
-        {
-          "asset_id": "cable-full-product-placeholder",
-          "asset_type": "product_photo",
-          "file_path": "assets/source/placeholder-4in1-cable-front-product.jpg",
-          "view": "front",
-          "shows": [
-            "single pink cable",
-            "full cable structure",
-            "two connector heads on each end"
-          ],
-          "use_for": [
-            "product overview",
-            "product overlay",
-            "cable count verification",
-            "color verification"
-          ],
-          "notes": "Placeholder path; replace later with real full product photo."
-        },
-        {
-          "asset_id": "charger-side-connectors-placeholder",
-          "asset_type": "connector_closeup",
-          "file_path": "assets/source/placeholder-charger-side-usba-usbc-closeup.jpg",
-          "view": "connector",
-          "shows": [
-            "USB-A charger-side connector",
-            "USB-C charger-side connector",
-            "two connector heads on charger side"
-          ],
-          "use_for": [
-            "connector close-up",
-            "connector type verification",
-            "AI prompt reference"
-          ],
-          "notes": "Placeholder path; replace later with real USB-A and USB-C charger-side close-up."
-        }
-      ]
+      "matched_assets": []
     },
     "ai_trial_review_checklist": [
       "Product shape matches the reference product.",
@@ -554,7 +459,259 @@
       "preferred_reference_views": [
         "front",
         "in_use",
-        "connector"
+        "close_up"
+      ],
+      "reference_notes": "Use real product reference assets to preserve product shape, parts, color, material, and scale.",
+      "product_overlay_allowed": true,
+      "matched_assets": [
+        {
+          "asset_id": "cable-full-product-placeholder",
+          "asset_type": "product_photo",
+          "file_path": "assets/source/placeholder-4in1-cable-front-product.jpg",
+          "view": "front",
+          "shows": [
+            "single pink cable",
+            "full cable structure",
+            "two connector heads on each end"
+          ],
+          "use_for": [
+            "product overview",
+            "product overlay",
+            "cable count verification",
+            "color verification"
+          ],
+          "notes": "Placeholder path; replace later with real full product photo."
+        },
+        {
+          "asset_id": "split-merge-demo-placeholder",
+          "asset_type": "demo_video",
+          "file_path": "assets/source/placeholder-split-merge-demo-video.mp4",
+          "view": "in_use",
+          "shows": [
+            "connector split state",
+            "connector merge state",
+            "hand manipulation of connector heads"
+          ],
+          "use_for": [
+            "split merge verification",
+            "real shot fallback",
+            "motion reference"
+          ],
+          "notes": "Placeholder path; replace later with real demo video showing split and merge action."
+        },
+        {
+          "asset_id": "breathing-light-placeholder",
+          "asset_type": "demo_video",
+          "file_path": "assets/source/placeholder-breathing-light-demo-video.mp4",
+          "view": "close_up",
+          "shows": [
+            "breathing light effect",
+            "gradient light effect",
+            "soft pink cable color"
+          ],
+          "use_for": [
+            "light effect verification",
+            "AI prompt reference",
+            "real shot fallback"
+          ],
+          "notes": "Placeholder path; replace later with real light effect video or close-up."
+        }
+      ]
+    },
+    "ai_trial_review_checklist": [
+      "Product shape matches the reference product.",
+      "Connector count and connector positions match the reference product.",
+      "Product color matches the reference product.",
+      "Material and surface texture match the reference product.",
+      "Size and object proportions look reasonable.",
+      "Packaging text is not invented, garbled, or misleading.",
+      "Hands and fingers look normal when hands are present.",
+      "Product motion is physically plausible.",
+      "The shot does not imply a feature that does not exist.",
+      "Fallback to real_shot is marked if product fidelity fails."
+    ],
+    "review_status": "draft"
+  },
+  {
+    "prompt_id": "one-cable-four-options-30s-s03-prompt",
+    "shot_id": "one-cable-four-options-30s-s03",
+    "script_id": "one-cable-four-options-30s",
+    "angle_id": "one-cable-four-options",
+    "recommended_source": "ai_trial",
+    "subject": "4-in-1 Fast Charging Cable and a realistic TikTok UGC scene",
+    "scene": "Static soft pink cable color and texture display on a clean desk; cable ends stay out of frame and no charging action is shown.",
+    "camera": "Vertical 9:16 mobile UGC framing, natural handheld feel, product kept readable when visible.",
+    "action": "Use this as a simple product look shot, not a connector proof shot.",
+    "lighting": "Soft natural room light, no dramatic product-altering reflections.",
+    "product_constraints": [
+      "Product Fidelity First: preserve the exact reference product.",
+      "Do not change the product shape, edge profile, proportions, connectors, parts, color, or material.",
+      "Do not invent logos, packaging text, ratings, certifications, claims, or brand names.",
+      "Do not show medical, financial, safety, or performance claims.",
+      "Do not imitate copyrighted styles or celebrity faces.",
+      "Do not turn the single cable into multiple cables.",
+      "Do not add extra connectors.",
+      "Keep exactly two connector heads on each end.",
+      "Preserve USB-A, USB-C, USB-C, and Lightning connector types.",
+      "Do not change Lightning into USB-C.",
+      "Do not change USB-A into USB-C.",
+      "Do not merge the two cable ends into one wrong adapter.",
+      "Do not alter the soft pink cable color.",
+      "Do not show impossible charging states.",
+      "Do not invent unsupported charging speed claims."
+    ],
+    "forbidden_visual_errors": [
+      "Do not turn the single cable into multiple cables.",
+      "Do not add extra connectors.",
+      "Keep exactly two connector heads on each end.",
+      "Preserve USB-A, USB-C, USB-C, and Lightning connector types.",
+      "Do not change Lightning into USB-C.",
+      "Do not change USB-A into USB-C.",
+      "Do not merge the two cable ends into one wrong adapter.",
+      "Do not alter the soft pink cable color.",
+      "Do not show impossible charging states.",
+      "Do not invent unsupported charging speed claims."
+    ],
+    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation, Do not turn the single cable into multiple cables., Do not add extra connectors., Keep exactly two connector heads on each end., Preserve USB-A, USB-C, USB-C, and Lightning connector types., Do not change Lightning into USB-C., Do not change USB-A into USB-C., Do not merge the two cable ends into one wrong adapter., Do not alter the soft pink cable color., Do not show impossible charging states., Do not invent unsupported charging speed claims.",
+    "duration": 4,
+    "product_fidelity_warning": "Requires high product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
+    "must_match_reference_product": true,
+    "do_not_change_shape": true,
+    "do_not_change_connectors_or_parts": true,
+    "do_not_invent_brand_or_claims": true,
+    "human_review_required": true,
+    "reference_assets": {
+      "required_product_reference": true,
+      "preferred_reference_views": [
+        "front",
+        "in_use",
+        "close_up"
+      ],
+      "reference_notes": "Use real product reference assets to preserve product shape, parts, color, material, and scale.",
+      "product_overlay_allowed": false,
+      "matched_assets": [
+        {
+          "asset_id": "cable-full-product-placeholder",
+          "asset_type": "product_photo",
+          "file_path": "assets/source/placeholder-4in1-cable-front-product.jpg",
+          "view": "front",
+          "shows": [
+            "single pink cable",
+            "full cable structure",
+            "two connector heads on each end"
+          ],
+          "use_for": [
+            "product overview",
+            "product overlay",
+            "cable count verification",
+            "color verification"
+          ],
+          "notes": "Placeholder path; replace later with real full product photo."
+        },
+        {
+          "asset_id": "split-merge-demo-placeholder",
+          "asset_type": "demo_video",
+          "file_path": "assets/source/placeholder-split-merge-demo-video.mp4",
+          "view": "in_use",
+          "shows": [
+            "connector split state",
+            "connector merge state",
+            "hand manipulation of connector heads"
+          ],
+          "use_for": [
+            "split merge verification",
+            "real shot fallback",
+            "motion reference"
+          ],
+          "notes": "Placeholder path; replace later with real demo video showing split and merge action."
+        },
+        {
+          "asset_id": "breathing-light-placeholder",
+          "asset_type": "demo_video",
+          "file_path": "assets/source/placeholder-breathing-light-demo-video.mp4",
+          "view": "close_up",
+          "shows": [
+            "breathing light effect",
+            "gradient light effect",
+            "soft pink cable color"
+          ],
+          "use_for": [
+            "light effect verification",
+            "AI prompt reference",
+            "real shot fallback"
+          ],
+          "notes": "Placeholder path; replace later with real light effect video or close-up."
+        }
+      ]
+    },
+    "ai_trial_review_checklist": [
+      "Product shape matches the reference product.",
+      "Connector count and connector positions match the reference product.",
+      "Product color matches the reference product.",
+      "Material and surface texture match the reference product.",
+      "Size and object proportions look reasonable.",
+      "Packaging text is not invented, garbled, or misleading.",
+      "Hands and fingers look normal when hands are present.",
+      "Product motion is physically plausible.",
+      "The shot does not imply a feature that does not exist.",
+      "Fallback to real_shot is marked if product fidelity fails."
+    ],
+    "review_status": "draft"
+  },
+  {
+    "prompt_id": "one-cable-four-options-30s-s10-prompt",
+    "shot_id": "one-cable-four-options-30s-s10",
+    "script_id": "one-cable-four-options-30s",
+    "angle_id": "one-cable-four-options",
+    "recommended_source": "ai_background_with_real_product",
+    "subject": "4-in-1 Fast Charging Cable and a realistic TikTok UGC scene",
+    "scene": "Creator reaction or background scene with phone and desk; no detailed product structure is visible.",
+    "camera": "Vertical 9:16 mobile UGC framing, natural handheld feel, product kept readable when visible.",
+    "action": "Before using the shot, verify the connectors match your device.",
+    "lighting": "Soft natural room light, no dramatic product-altering reflections.",
+    "product_constraints": [
+      "Product Fidelity First: preserve the exact reference product.",
+      "Do not change the product shape, edge profile, proportions, connectors, parts, color, or material.",
+      "Do not invent logos, packaging text, ratings, certifications, claims, or brand names.",
+      "Do not show medical, financial, safety, or performance claims.",
+      "Do not imitate copyrighted styles or celebrity faces.",
+      "Do not turn the single cable into multiple cables.",
+      "Do not add extra connectors.",
+      "Keep exactly two connector heads on each end.",
+      "Preserve USB-A, USB-C, USB-C, and Lightning connector types.",
+      "Do not change Lightning into USB-C.",
+      "Do not change USB-A into USB-C.",
+      "Do not merge the two cable ends into one wrong adapter.",
+      "Do not alter the soft pink cable color.",
+      "Do not show impossible charging states.",
+      "Do not invent unsupported charging speed claims."
+    ],
+    "forbidden_visual_errors": [
+      "Do not turn the single cable into multiple cables.",
+      "Do not add extra connectors.",
+      "Keep exactly two connector heads on each end.",
+      "Preserve USB-A, USB-C, USB-C, and Lightning connector types.",
+      "Do not change Lightning into USB-C.",
+      "Do not change USB-A into USB-C.",
+      "Do not merge the two cable ends into one wrong adapter.",
+      "Do not alter the soft pink cable color.",
+      "Do not show impossible charging states.",
+      "Do not invent unsupported charging speed claims."
+    ],
+    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation, Do not turn the single cable into multiple cables., Do not add extra connectors., Keep exactly two connector heads on each end., Preserve USB-A, USB-C, USB-C, and Lightning connector types., Do not change Lightning into USB-C., Do not change USB-A into USB-C., Do not merge the two cable ends into one wrong adapter., Do not alter the soft pink cable color., Do not show impossible charging states., Do not invent unsupported charging speed claims.",
+    "duration": 5,
+    "product_fidelity_warning": "Requires low product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
+    "must_match_reference_product": true,
+    "do_not_change_shape": true,
+    "do_not_change_connectors_or_parts": true,
+    "do_not_invent_brand_or_claims": true,
+    "human_review_required": true,
+    "reference_assets": {
+      "required_product_reference": true,
+      "preferred_reference_views": [
+        "front",
+        "connector",
+        "in_use"
       ],
       "reference_notes": "Use real product reference assets to preserve product shape, parts, color, material, and scale.",
       "product_overlay_allowed": true,
@@ -694,49 +851,10 @@
     "human_review_required": true,
     "reference_assets": {
       "required_product_reference": false,
-      "preferred_reference_views": [
-        "front",
-        "connector"
-      ],
+      "preferred_reference_views": [],
       "reference_notes": "No product reference is required because the shot does not carry product facts.",
       "product_overlay_allowed": false,
-      "matched_assets": [
-        {
-          "asset_id": "cable-full-product-placeholder",
-          "asset_type": "product_photo",
-          "file_path": "assets/source/placeholder-4in1-cable-front-product.jpg",
-          "view": "front",
-          "shows": [
-            "single pink cable",
-            "full cable structure",
-            "two connector heads on each end"
-          ],
-          "use_for": [
-            "product overview",
-            "product overlay",
-            "cable count verification",
-            "color verification"
-          ],
-          "notes": "Placeholder path; replace later with real full product photo."
-        },
-        {
-          "asset_id": "charger-side-connectors-placeholder",
-          "asset_type": "connector_closeup",
-          "file_path": "assets/source/placeholder-charger-side-usba-usbc-closeup.jpg",
-          "view": "connector",
-          "shows": [
-            "USB-A charger-side connector",
-            "USB-C charger-side connector",
-            "two connector heads on charger side"
-          ],
-          "use_for": [
-            "connector close-up",
-            "connector type verification",
-            "AI prompt reference"
-          ],
-          "notes": "Placeholder path; replace later with real USB-A and USB-C charger-side close-up."
-        }
-      ]
+      "matched_assets": []
     },
     "ai_trial_review_checklist": [
       "Product shape matches the reference product.",
@@ -900,11 +1018,11 @@
     "shot_id": "travel-bag-cable-reset-15s-s05",
     "script_id": "travel-bag-cable-reset-15s",
     "angle_id": "travel-bag-cable-reset",
-    "recommended_source": "ai_background_with_real_product",
+    "recommended_source": "ai_trial",
     "subject": "4-in-1 Fast Charging Cable and a realistic TikTok UGC scene",
-    "scene": "Travel bag scene with one soft pink cable placed neatly in a pouch.",
+    "scene": "Static soft pink cable color and texture display in a travel pouch; cable ends stay out of frame.",
     "camera": "Vertical 9:16 mobile UGC framing, natural handheld feel, product kept readable when visible.",
-    "action": "Pack one cable, then verify the connector match.",
+    "action": "Use this as a simple color and texture shot, then verify fit separately.",
     "lighting": "Soft natural room light, no dramatic product-altering reflections.",
     "product_constraints": [
       "Product Fidelity First: preserve the exact reference product.",
@@ -948,10 +1066,10 @@
       "preferred_reference_views": [
         "front",
         "in_use",
-        "connector"
+        "close_up"
       ],
       "reference_notes": "Use real product reference assets to preserve product shape, parts, color, material, and scale.",
-      "product_overlay_allowed": true,
+      "product_overlay_allowed": false,
       "matched_assets": [
         {
           "asset_id": "cable-full-product-placeholder",
@@ -972,40 +1090,6 @@
           "notes": "Placeholder path; replace later with real full product photo."
         },
         {
-          "asset_id": "charger-side-connectors-placeholder",
-          "asset_type": "connector_closeup",
-          "file_path": "assets/source/placeholder-charger-side-usba-usbc-closeup.jpg",
-          "view": "connector",
-          "shows": [
-            "USB-A charger-side connector",
-            "USB-C charger-side connector",
-            "two connector heads on charger side"
-          ],
-          "use_for": [
-            "connector close-up",
-            "connector type verification",
-            "AI prompt reference"
-          ],
-          "notes": "Placeholder path; replace later with real USB-A and USB-C charger-side close-up."
-        },
-        {
-          "asset_id": "device-side-connectors-placeholder",
-          "asset_type": "connector_closeup",
-          "file_path": "assets/source/placeholder-device-side-usbc-lightning-closeup.jpg",
-          "view": "connector",
-          "shows": [
-            "USB-C device-side connector",
-            "Lightning device-side connector",
-            "two connector heads on device side"
-          ],
-          "use_for": [
-            "connector close-up",
-            "connector type verification",
-            "AI prompt reference"
-          ],
-          "notes": "Placeholder path; replace later with real USB-C and Lightning device-side close-up."
-        },
-        {
           "asset_id": "split-merge-demo-placeholder",
           "asset_type": "demo_video",
           "file_path": "assets/source/placeholder-split-merge-demo-video.mp4",
@@ -1021,6 +1105,23 @@
             "motion reference"
           ],
           "notes": "Placeholder path; replace later with real demo video showing split and merge action."
+        },
+        {
+          "asset_id": "breathing-light-placeholder",
+          "asset_type": "demo_video",
+          "file_path": "assets/source/placeholder-breathing-light-demo-video.mp4",
+          "view": "close_up",
+          "shows": [
+            "breathing light effect",
+            "gradient light effect",
+            "soft pink cable color"
+          ],
+          "use_for": [
+            "light effect verification",
+            "AI prompt reference",
+            "real shot fallback"
+          ],
+          "notes": "Placeholder path; replace later with real light effect video or close-up."
         }
       ]
     },
@@ -1088,49 +1189,10 @@
     "human_review_required": true,
     "reference_assets": {
       "required_product_reference": false,
-      "preferred_reference_views": [
-        "front",
-        "connector"
-      ],
+      "preferred_reference_views": [],
       "reference_notes": "No product reference is required because the shot does not carry product facts.",
       "product_overlay_allowed": false,
-      "matched_assets": [
-        {
-          "asset_id": "cable-full-product-placeholder",
-          "asset_type": "product_photo",
-          "file_path": "assets/source/placeholder-4in1-cable-front-product.jpg",
-          "view": "front",
-          "shows": [
-            "single pink cable",
-            "full cable structure",
-            "two connector heads on each end"
-          ],
-          "use_for": [
-            "product overview",
-            "product overlay",
-            "cable count verification",
-            "color verification"
-          ],
-          "notes": "Placeholder path; replace later with real full product photo."
-        },
-        {
-          "asset_id": "charger-side-connectors-placeholder",
-          "asset_type": "connector_closeup",
-          "file_path": "assets/source/placeholder-charger-side-usba-usbc-closeup.jpg",
-          "view": "connector",
-          "shows": [
-            "USB-A charger-side connector",
-            "USB-C charger-side connector",
-            "two connector heads on charger side"
-          ],
-          "use_for": [
-            "connector close-up",
-            "connector type verification",
-            "AI prompt reference"
-          ],
-          "notes": "Placeholder path; replace later with real USB-A and USB-C charger-side close-up."
-        }
-      ]
+      "matched_assets": []
     },
     "ai_trial_review_checklist": [
       "Product shape matches the reference product.",
@@ -1199,7 +1261,259 @@
       "preferred_reference_views": [
         "front",
         "in_use",
-        "connector"
+        "close_up"
+      ],
+      "reference_notes": "Use real product reference assets to preserve product shape, parts, color, material, and scale.",
+      "product_overlay_allowed": true,
+      "matched_assets": [
+        {
+          "asset_id": "cable-full-product-placeholder",
+          "asset_type": "product_photo",
+          "file_path": "assets/source/placeholder-4in1-cable-front-product.jpg",
+          "view": "front",
+          "shows": [
+            "single pink cable",
+            "full cable structure",
+            "two connector heads on each end"
+          ],
+          "use_for": [
+            "product overview",
+            "product overlay",
+            "cable count verification",
+            "color verification"
+          ],
+          "notes": "Placeholder path; replace later with real full product photo."
+        },
+        {
+          "asset_id": "split-merge-demo-placeholder",
+          "asset_type": "demo_video",
+          "file_path": "assets/source/placeholder-split-merge-demo-video.mp4",
+          "view": "in_use",
+          "shows": [
+            "connector split state",
+            "connector merge state",
+            "hand manipulation of connector heads"
+          ],
+          "use_for": [
+            "split merge verification",
+            "real shot fallback",
+            "motion reference"
+          ],
+          "notes": "Placeholder path; replace later with real demo video showing split and merge action."
+        },
+        {
+          "asset_id": "breathing-light-placeholder",
+          "asset_type": "demo_video",
+          "file_path": "assets/source/placeholder-breathing-light-demo-video.mp4",
+          "view": "close_up",
+          "shows": [
+            "breathing light effect",
+            "gradient light effect",
+            "soft pink cable color"
+          ],
+          "use_for": [
+            "light effect verification",
+            "AI prompt reference",
+            "real shot fallback"
+          ],
+          "notes": "Placeholder path; replace later with real light effect video or close-up."
+        }
+      ]
+    },
+    "ai_trial_review_checklist": [
+      "Product shape matches the reference product.",
+      "Connector count and connector positions match the reference product.",
+      "Product color matches the reference product.",
+      "Material and surface texture match the reference product.",
+      "Size and object proportions look reasonable.",
+      "Packaging text is not invented, garbled, or misleading.",
+      "Hands and fingers look normal when hands are present.",
+      "Product motion is physically plausible.",
+      "The shot does not imply a feature that does not exist.",
+      "Fallback to real_shot is marked if product fidelity fails."
+    ],
+    "review_status": "draft"
+  },
+  {
+    "prompt_id": "travel-bag-cable-reset-30s-s03-prompt",
+    "shot_id": "travel-bag-cable-reset-30s-s03",
+    "script_id": "travel-bag-cable-reset-30s",
+    "angle_id": "travel-bag-cable-reset",
+    "recommended_source": "ai_trial",
+    "subject": "4-in-1 Fast Charging Cable and a realistic TikTok UGC scene",
+    "scene": "Static soft pink cable color and texture display on a clean desk; cable ends stay out of frame and no charging action is shown.",
+    "camera": "Vertical 9:16 mobile UGC framing, natural handheld feel, product kept readable when visible.",
+    "action": "Use this as a simple product look shot, not a connector proof shot.",
+    "lighting": "Soft natural room light, no dramatic product-altering reflections.",
+    "product_constraints": [
+      "Product Fidelity First: preserve the exact reference product.",
+      "Do not change the product shape, edge profile, proportions, connectors, parts, color, or material.",
+      "Do not invent logos, packaging text, ratings, certifications, claims, or brand names.",
+      "Do not show medical, financial, safety, or performance claims.",
+      "Do not imitate copyrighted styles or celebrity faces.",
+      "Do not turn the single cable into multiple cables.",
+      "Do not add extra connectors.",
+      "Keep exactly two connector heads on each end.",
+      "Preserve USB-A, USB-C, USB-C, and Lightning connector types.",
+      "Do not change Lightning into USB-C.",
+      "Do not change USB-A into USB-C.",
+      "Do not merge the two cable ends into one wrong adapter.",
+      "Do not alter the soft pink cable color.",
+      "Do not show impossible charging states.",
+      "Do not invent unsupported charging speed claims."
+    ],
+    "forbidden_visual_errors": [
+      "Do not turn the single cable into multiple cables.",
+      "Do not add extra connectors.",
+      "Keep exactly two connector heads on each end.",
+      "Preserve USB-A, USB-C, USB-C, and Lightning connector types.",
+      "Do not change Lightning into USB-C.",
+      "Do not change USB-A into USB-C.",
+      "Do not merge the two cable ends into one wrong adapter.",
+      "Do not alter the soft pink cable color.",
+      "Do not show impossible charging states.",
+      "Do not invent unsupported charging speed claims."
+    ],
+    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation, Do not turn the single cable into multiple cables., Do not add extra connectors., Keep exactly two connector heads on each end., Preserve USB-A, USB-C, USB-C, and Lightning connector types., Do not change Lightning into USB-C., Do not change USB-A into USB-C., Do not merge the two cable ends into one wrong adapter., Do not alter the soft pink cable color., Do not show impossible charging states., Do not invent unsupported charging speed claims.",
+    "duration": 4,
+    "product_fidelity_warning": "Requires high product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
+    "must_match_reference_product": true,
+    "do_not_change_shape": true,
+    "do_not_change_connectors_or_parts": true,
+    "do_not_invent_brand_or_claims": true,
+    "human_review_required": true,
+    "reference_assets": {
+      "required_product_reference": true,
+      "preferred_reference_views": [
+        "front",
+        "in_use",
+        "close_up"
+      ],
+      "reference_notes": "Use real product reference assets to preserve product shape, parts, color, material, and scale.",
+      "product_overlay_allowed": false,
+      "matched_assets": [
+        {
+          "asset_id": "cable-full-product-placeholder",
+          "asset_type": "product_photo",
+          "file_path": "assets/source/placeholder-4in1-cable-front-product.jpg",
+          "view": "front",
+          "shows": [
+            "single pink cable",
+            "full cable structure",
+            "two connector heads on each end"
+          ],
+          "use_for": [
+            "product overview",
+            "product overlay",
+            "cable count verification",
+            "color verification"
+          ],
+          "notes": "Placeholder path; replace later with real full product photo."
+        },
+        {
+          "asset_id": "split-merge-demo-placeholder",
+          "asset_type": "demo_video",
+          "file_path": "assets/source/placeholder-split-merge-demo-video.mp4",
+          "view": "in_use",
+          "shows": [
+            "connector split state",
+            "connector merge state",
+            "hand manipulation of connector heads"
+          ],
+          "use_for": [
+            "split merge verification",
+            "real shot fallback",
+            "motion reference"
+          ],
+          "notes": "Placeholder path; replace later with real demo video showing split and merge action."
+        },
+        {
+          "asset_id": "breathing-light-placeholder",
+          "asset_type": "demo_video",
+          "file_path": "assets/source/placeholder-breathing-light-demo-video.mp4",
+          "view": "close_up",
+          "shows": [
+            "breathing light effect",
+            "gradient light effect",
+            "soft pink cable color"
+          ],
+          "use_for": [
+            "light effect verification",
+            "AI prompt reference",
+            "real shot fallback"
+          ],
+          "notes": "Placeholder path; replace later with real light effect video or close-up."
+        }
+      ]
+    },
+    "ai_trial_review_checklist": [
+      "Product shape matches the reference product.",
+      "Connector count and connector positions match the reference product.",
+      "Product color matches the reference product.",
+      "Material and surface texture match the reference product.",
+      "Size and object proportions look reasonable.",
+      "Packaging text is not invented, garbled, or misleading.",
+      "Hands and fingers look normal when hands are present.",
+      "Product motion is physically plausible.",
+      "The shot does not imply a feature that does not exist.",
+      "Fallback to real_shot is marked if product fidelity fails."
+    ],
+    "review_status": "draft"
+  },
+  {
+    "prompt_id": "travel-bag-cable-reset-30s-s10-prompt",
+    "shot_id": "travel-bag-cable-reset-30s-s10",
+    "script_id": "travel-bag-cable-reset-30s",
+    "angle_id": "travel-bag-cable-reset",
+    "recommended_source": "ai_background_with_real_product",
+    "subject": "4-in-1 Fast Charging Cable and a realistic TikTok UGC scene",
+    "scene": "Creator reaction or background scene with phone and desk; no detailed product structure is visible.",
+    "camera": "Vertical 9:16 mobile UGC framing, natural handheld feel, product kept readable when visible.",
+    "action": "Before using the shot, verify the connectors match your device.",
+    "lighting": "Soft natural room light, no dramatic product-altering reflections.",
+    "product_constraints": [
+      "Product Fidelity First: preserve the exact reference product.",
+      "Do not change the product shape, edge profile, proportions, connectors, parts, color, or material.",
+      "Do not invent logos, packaging text, ratings, certifications, claims, or brand names.",
+      "Do not show medical, financial, safety, or performance claims.",
+      "Do not imitate copyrighted styles or celebrity faces.",
+      "Do not turn the single cable into multiple cables.",
+      "Do not add extra connectors.",
+      "Keep exactly two connector heads on each end.",
+      "Preserve USB-A, USB-C, USB-C, and Lightning connector types.",
+      "Do not change Lightning into USB-C.",
+      "Do not change USB-A into USB-C.",
+      "Do not merge the two cable ends into one wrong adapter.",
+      "Do not alter the soft pink cable color.",
+      "Do not show impossible charging states.",
+      "Do not invent unsupported charging speed claims."
+    ],
+    "forbidden_visual_errors": [
+      "Do not turn the single cable into multiple cables.",
+      "Do not add extra connectors.",
+      "Keep exactly two connector heads on each end.",
+      "Preserve USB-A, USB-C, USB-C, and Lightning connector types.",
+      "Do not change Lightning into USB-C.",
+      "Do not change USB-A into USB-C.",
+      "Do not merge the two cable ends into one wrong adapter.",
+      "Do not alter the soft pink cable color.",
+      "Do not show impossible charging states.",
+      "Do not invent unsupported charging speed claims."
+    ],
+    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation, Do not turn the single cable into multiple cables., Do not add extra connectors., Keep exactly two connector heads on each end., Preserve USB-A, USB-C, USB-C, and Lightning connector types., Do not change Lightning into USB-C., Do not change USB-A into USB-C., Do not merge the two cable ends into one wrong adapter., Do not alter the soft pink cable color., Do not show impossible charging states., Do not invent unsupported charging speed claims.",
+    "duration": 5,
+    "product_fidelity_warning": "Requires low product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
+    "must_match_reference_product": true,
+    "do_not_change_shape": true,
+    "do_not_change_connectors_or_parts": true,
+    "do_not_invent_brand_or_claims": true,
+    "human_review_required": true,
+    "reference_assets": {
+      "required_product_reference": true,
+      "preferred_reference_views": [
+        "front",
+        "connector",
+        "in_use"
       ],
       "reference_notes": "Use real product reference assets to preserve product shape, parts, color, material, and scale.",
       "product_overlay_allowed": true,
@@ -1339,49 +1653,10 @@
     "human_review_required": true,
     "reference_assets": {
       "required_product_reference": false,
-      "preferred_reference_views": [
-        "front",
-        "connector"
-      ],
+      "preferred_reference_views": [],
       "reference_notes": "No product reference is required because the shot does not carry product facts.",
       "product_overlay_allowed": false,
-      "matched_assets": [
-        {
-          "asset_id": "cable-full-product-placeholder",
-          "asset_type": "product_photo",
-          "file_path": "assets/source/placeholder-4in1-cable-front-product.jpg",
-          "view": "front",
-          "shows": [
-            "single pink cable",
-            "full cable structure",
-            "two connector heads on each end"
-          ],
-          "use_for": [
-            "product overview",
-            "product overlay",
-            "cable count verification",
-            "color verification"
-          ],
-          "notes": "Placeholder path; replace later with real full product photo."
-        },
-        {
-          "asset_id": "charger-side-connectors-placeholder",
-          "asset_type": "connector_closeup",
-          "file_path": "assets/source/placeholder-charger-side-usba-usbc-closeup.jpg",
-          "view": "connector",
-          "shows": [
-            "USB-A charger-side connector",
-            "USB-C charger-side connector",
-            "two connector heads on charger side"
-          ],
-          "use_for": [
-            "connector close-up",
-            "connector type verification",
-            "AI prompt reference"
-          ],
-          "notes": "Placeholder path; replace later with real USB-A and USB-C charger-side close-up."
-        }
-      ]
+      "matched_assets": []
     },
     "ai_trial_review_checklist": [
       "Product shape matches the reference product.",
@@ -1545,11 +1820,11 @@
     "shot_id": "connector-split-merge-proof-15s-s05",
     "script_id": "connector-split-merge-proof-15s",
     "angle_id": "connector-split-merge-proof",
-    "recommended_source": "ai_background_with_real_product",
+    "recommended_source": "ai_trial",
     "subject": "4-in-1 Fast Charging Cable and a realistic TikTok UGC scene",
-    "scene": "Travel bag scene with one soft pink cable placed neatly in a pouch.",
+    "scene": "Static soft pink cable color and texture display in a travel pouch; cable ends stay out of frame.",
     "camera": "Vertical 9:16 mobile UGC framing, natural handheld feel, product kept readable when visible.",
-    "action": "Pack one cable, then verify the connector match.",
+    "action": "Use this as a simple color and texture shot, then verify fit separately.",
     "lighting": "Soft natural room light, no dramatic product-altering reflections.",
     "product_constraints": [
       "Product Fidelity First: preserve the exact reference product.",
@@ -1593,10 +1868,10 @@
       "preferred_reference_views": [
         "front",
         "in_use",
-        "connector"
+        "close_up"
       ],
       "reference_notes": "Use real product reference assets to preserve product shape, parts, color, material, and scale.",
-      "product_overlay_allowed": true,
+      "product_overlay_allowed": false,
       "matched_assets": [
         {
           "asset_id": "cable-full-product-placeholder",
@@ -1617,40 +1892,6 @@
           "notes": "Placeholder path; replace later with real full product photo."
         },
         {
-          "asset_id": "charger-side-connectors-placeholder",
-          "asset_type": "connector_closeup",
-          "file_path": "assets/source/placeholder-charger-side-usba-usbc-closeup.jpg",
-          "view": "connector",
-          "shows": [
-            "USB-A charger-side connector",
-            "USB-C charger-side connector",
-            "two connector heads on charger side"
-          ],
-          "use_for": [
-            "connector close-up",
-            "connector type verification",
-            "AI prompt reference"
-          ],
-          "notes": "Placeholder path; replace later with real USB-A and USB-C charger-side close-up."
-        },
-        {
-          "asset_id": "device-side-connectors-placeholder",
-          "asset_type": "connector_closeup",
-          "file_path": "assets/source/placeholder-device-side-usbc-lightning-closeup.jpg",
-          "view": "connector",
-          "shows": [
-            "USB-C device-side connector",
-            "Lightning device-side connector",
-            "two connector heads on device side"
-          ],
-          "use_for": [
-            "connector close-up",
-            "connector type verification",
-            "AI prompt reference"
-          ],
-          "notes": "Placeholder path; replace later with real USB-C and Lightning device-side close-up."
-        },
-        {
           "asset_id": "split-merge-demo-placeholder",
           "asset_type": "demo_video",
           "file_path": "assets/source/placeholder-split-merge-demo-video.mp4",
@@ -1666,6 +1907,23 @@
             "motion reference"
           ],
           "notes": "Placeholder path; replace later with real demo video showing split and merge action."
+        },
+        {
+          "asset_id": "breathing-light-placeholder",
+          "asset_type": "demo_video",
+          "file_path": "assets/source/placeholder-breathing-light-demo-video.mp4",
+          "view": "close_up",
+          "shows": [
+            "breathing light effect",
+            "gradient light effect",
+            "soft pink cable color"
+          ],
+          "use_for": [
+            "light effect verification",
+            "AI prompt reference",
+            "real shot fallback"
+          ],
+          "notes": "Placeholder path; replace later with real light effect video or close-up."
         }
       ]
     },
@@ -1733,49 +1991,10 @@
     "human_review_required": true,
     "reference_assets": {
       "required_product_reference": false,
-      "preferred_reference_views": [
-        "front",
-        "connector"
-      ],
+      "preferred_reference_views": [],
       "reference_notes": "No product reference is required because the shot does not carry product facts.",
       "product_overlay_allowed": false,
-      "matched_assets": [
-        {
-          "asset_id": "cable-full-product-placeholder",
-          "asset_type": "product_photo",
-          "file_path": "assets/source/placeholder-4in1-cable-front-product.jpg",
-          "view": "front",
-          "shows": [
-            "single pink cable",
-            "full cable structure",
-            "two connector heads on each end"
-          ],
-          "use_for": [
-            "product overview",
-            "product overlay",
-            "cable count verification",
-            "color verification"
-          ],
-          "notes": "Placeholder path; replace later with real full product photo."
-        },
-        {
-          "asset_id": "charger-side-connectors-placeholder",
-          "asset_type": "connector_closeup",
-          "file_path": "assets/source/placeholder-charger-side-usba-usbc-closeup.jpg",
-          "view": "connector",
-          "shows": [
-            "USB-A charger-side connector",
-            "USB-C charger-side connector",
-            "two connector heads on charger side"
-          ],
-          "use_for": [
-            "connector close-up",
-            "connector type verification",
-            "AI prompt reference"
-          ],
-          "notes": "Placeholder path; replace later with real USB-A and USB-C charger-side close-up."
-        }
-      ]
+      "matched_assets": []
     },
     "ai_trial_review_checklist": [
       "Product shape matches the reference product.",
@@ -1844,7 +2063,259 @@
       "preferred_reference_views": [
         "front",
         "in_use",
-        "connector"
+        "close_up"
+      ],
+      "reference_notes": "Use real product reference assets to preserve product shape, parts, color, material, and scale.",
+      "product_overlay_allowed": true,
+      "matched_assets": [
+        {
+          "asset_id": "cable-full-product-placeholder",
+          "asset_type": "product_photo",
+          "file_path": "assets/source/placeholder-4in1-cable-front-product.jpg",
+          "view": "front",
+          "shows": [
+            "single pink cable",
+            "full cable structure",
+            "two connector heads on each end"
+          ],
+          "use_for": [
+            "product overview",
+            "product overlay",
+            "cable count verification",
+            "color verification"
+          ],
+          "notes": "Placeholder path; replace later with real full product photo."
+        },
+        {
+          "asset_id": "split-merge-demo-placeholder",
+          "asset_type": "demo_video",
+          "file_path": "assets/source/placeholder-split-merge-demo-video.mp4",
+          "view": "in_use",
+          "shows": [
+            "connector split state",
+            "connector merge state",
+            "hand manipulation of connector heads"
+          ],
+          "use_for": [
+            "split merge verification",
+            "real shot fallback",
+            "motion reference"
+          ],
+          "notes": "Placeholder path; replace later with real demo video showing split and merge action."
+        },
+        {
+          "asset_id": "breathing-light-placeholder",
+          "asset_type": "demo_video",
+          "file_path": "assets/source/placeholder-breathing-light-demo-video.mp4",
+          "view": "close_up",
+          "shows": [
+            "breathing light effect",
+            "gradient light effect",
+            "soft pink cable color"
+          ],
+          "use_for": [
+            "light effect verification",
+            "AI prompt reference",
+            "real shot fallback"
+          ],
+          "notes": "Placeholder path; replace later with real light effect video or close-up."
+        }
+      ]
+    },
+    "ai_trial_review_checklist": [
+      "Product shape matches the reference product.",
+      "Connector count and connector positions match the reference product.",
+      "Product color matches the reference product.",
+      "Material and surface texture match the reference product.",
+      "Size and object proportions look reasonable.",
+      "Packaging text is not invented, garbled, or misleading.",
+      "Hands and fingers look normal when hands are present.",
+      "Product motion is physically plausible.",
+      "The shot does not imply a feature that does not exist.",
+      "Fallback to real_shot is marked if product fidelity fails."
+    ],
+    "review_status": "draft"
+  },
+  {
+    "prompt_id": "connector-split-merge-proof-30s-s03-prompt",
+    "shot_id": "connector-split-merge-proof-30s-s03",
+    "script_id": "connector-split-merge-proof-30s",
+    "angle_id": "connector-split-merge-proof",
+    "recommended_source": "ai_trial",
+    "subject": "4-in-1 Fast Charging Cable and a realistic TikTok UGC scene",
+    "scene": "Static soft pink cable color and texture display on a clean desk; cable ends stay out of frame and no charging action is shown.",
+    "camera": "Vertical 9:16 mobile UGC framing, natural handheld feel, product kept readable when visible.",
+    "action": "Use this as a simple product look shot, not a connector proof shot.",
+    "lighting": "Soft natural room light, no dramatic product-altering reflections.",
+    "product_constraints": [
+      "Product Fidelity First: preserve the exact reference product.",
+      "Do not change the product shape, edge profile, proportions, connectors, parts, color, or material.",
+      "Do not invent logos, packaging text, ratings, certifications, claims, or brand names.",
+      "Do not show medical, financial, safety, or performance claims.",
+      "Do not imitate copyrighted styles or celebrity faces.",
+      "Do not turn the single cable into multiple cables.",
+      "Do not add extra connectors.",
+      "Keep exactly two connector heads on each end.",
+      "Preserve USB-A, USB-C, USB-C, and Lightning connector types.",
+      "Do not change Lightning into USB-C.",
+      "Do not change USB-A into USB-C.",
+      "Do not merge the two cable ends into one wrong adapter.",
+      "Do not alter the soft pink cable color.",
+      "Do not show impossible charging states.",
+      "Do not invent unsupported charging speed claims."
+    ],
+    "forbidden_visual_errors": [
+      "Do not turn the single cable into multiple cables.",
+      "Do not add extra connectors.",
+      "Keep exactly two connector heads on each end.",
+      "Preserve USB-A, USB-C, USB-C, and Lightning connector types.",
+      "Do not change Lightning into USB-C.",
+      "Do not change USB-A into USB-C.",
+      "Do not merge the two cable ends into one wrong adapter.",
+      "Do not alter the soft pink cable color.",
+      "Do not show impossible charging states.",
+      "Do not invent unsupported charging speed claims."
+    ],
+    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation, Do not turn the single cable into multiple cables., Do not add extra connectors., Keep exactly two connector heads on each end., Preserve USB-A, USB-C, USB-C, and Lightning connector types., Do not change Lightning into USB-C., Do not change USB-A into USB-C., Do not merge the two cable ends into one wrong adapter., Do not alter the soft pink cable color., Do not show impossible charging states., Do not invent unsupported charging speed claims.",
+    "duration": 4,
+    "product_fidelity_warning": "Requires high product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
+    "must_match_reference_product": true,
+    "do_not_change_shape": true,
+    "do_not_change_connectors_or_parts": true,
+    "do_not_invent_brand_or_claims": true,
+    "human_review_required": true,
+    "reference_assets": {
+      "required_product_reference": true,
+      "preferred_reference_views": [
+        "front",
+        "in_use",
+        "close_up"
+      ],
+      "reference_notes": "Use real product reference assets to preserve product shape, parts, color, material, and scale.",
+      "product_overlay_allowed": false,
+      "matched_assets": [
+        {
+          "asset_id": "cable-full-product-placeholder",
+          "asset_type": "product_photo",
+          "file_path": "assets/source/placeholder-4in1-cable-front-product.jpg",
+          "view": "front",
+          "shows": [
+            "single pink cable",
+            "full cable structure",
+            "two connector heads on each end"
+          ],
+          "use_for": [
+            "product overview",
+            "product overlay",
+            "cable count verification",
+            "color verification"
+          ],
+          "notes": "Placeholder path; replace later with real full product photo."
+        },
+        {
+          "asset_id": "split-merge-demo-placeholder",
+          "asset_type": "demo_video",
+          "file_path": "assets/source/placeholder-split-merge-demo-video.mp4",
+          "view": "in_use",
+          "shows": [
+            "connector split state",
+            "connector merge state",
+            "hand manipulation of connector heads"
+          ],
+          "use_for": [
+            "split merge verification",
+            "real shot fallback",
+            "motion reference"
+          ],
+          "notes": "Placeholder path; replace later with real demo video showing split and merge action."
+        },
+        {
+          "asset_id": "breathing-light-placeholder",
+          "asset_type": "demo_video",
+          "file_path": "assets/source/placeholder-breathing-light-demo-video.mp4",
+          "view": "close_up",
+          "shows": [
+            "breathing light effect",
+            "gradient light effect",
+            "soft pink cable color"
+          ],
+          "use_for": [
+            "light effect verification",
+            "AI prompt reference",
+            "real shot fallback"
+          ],
+          "notes": "Placeholder path; replace later with real light effect video or close-up."
+        }
+      ]
+    },
+    "ai_trial_review_checklist": [
+      "Product shape matches the reference product.",
+      "Connector count and connector positions match the reference product.",
+      "Product color matches the reference product.",
+      "Material and surface texture match the reference product.",
+      "Size and object proportions look reasonable.",
+      "Packaging text is not invented, garbled, or misleading.",
+      "Hands and fingers look normal when hands are present.",
+      "Product motion is physically plausible.",
+      "The shot does not imply a feature that does not exist.",
+      "Fallback to real_shot is marked if product fidelity fails."
+    ],
+    "review_status": "draft"
+  },
+  {
+    "prompt_id": "connector-split-merge-proof-30s-s10-prompt",
+    "shot_id": "connector-split-merge-proof-30s-s10",
+    "script_id": "connector-split-merge-proof-30s",
+    "angle_id": "connector-split-merge-proof",
+    "recommended_source": "ai_background_with_real_product",
+    "subject": "4-in-1 Fast Charging Cable and a realistic TikTok UGC scene",
+    "scene": "Creator reaction or background scene with phone and desk; no detailed product structure is visible.",
+    "camera": "Vertical 9:16 mobile UGC framing, natural handheld feel, product kept readable when visible.",
+    "action": "Before using the shot, verify the connectors match your device.",
+    "lighting": "Soft natural room light, no dramatic product-altering reflections.",
+    "product_constraints": [
+      "Product Fidelity First: preserve the exact reference product.",
+      "Do not change the product shape, edge profile, proportions, connectors, parts, color, or material.",
+      "Do not invent logos, packaging text, ratings, certifications, claims, or brand names.",
+      "Do not show medical, financial, safety, or performance claims.",
+      "Do not imitate copyrighted styles or celebrity faces.",
+      "Do not turn the single cable into multiple cables.",
+      "Do not add extra connectors.",
+      "Keep exactly two connector heads on each end.",
+      "Preserve USB-A, USB-C, USB-C, and Lightning connector types.",
+      "Do not change Lightning into USB-C.",
+      "Do not change USB-A into USB-C.",
+      "Do not merge the two cable ends into one wrong adapter.",
+      "Do not alter the soft pink cable color.",
+      "Do not show impossible charging states.",
+      "Do not invent unsupported charging speed claims."
+    ],
+    "forbidden_visual_errors": [
+      "Do not turn the single cable into multiple cables.",
+      "Do not add extra connectors.",
+      "Keep exactly two connector heads on each end.",
+      "Preserve USB-A, USB-C, USB-C, and Lightning connector types.",
+      "Do not change Lightning into USB-C.",
+      "Do not change USB-A into USB-C.",
+      "Do not merge the two cable ends into one wrong adapter.",
+      "Do not alter the soft pink cable color.",
+      "Do not show impossible charging states.",
+      "Do not invent unsupported charging speed claims."
+    ],
+    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation, Do not turn the single cable into multiple cables., Do not add extra connectors., Keep exactly two connector heads on each end., Preserve USB-A, USB-C, USB-C, and Lightning connector types., Do not change Lightning into USB-C., Do not change USB-A into USB-C., Do not merge the two cable ends into one wrong adapter., Do not alter the soft pink cable color., Do not show impossible charging states., Do not invent unsupported charging speed claims.",
+    "duration": 5,
+    "product_fidelity_warning": "Requires low product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
+    "must_match_reference_product": true,
+    "do_not_change_shape": true,
+    "do_not_change_connectors_or_parts": true,
+    "do_not_invent_brand_or_claims": true,
+    "human_review_required": true,
+    "reference_assets": {
+      "required_product_reference": true,
+      "preferred_reference_views": [
+        "front",
+        "connector",
+        "in_use"
       ],
       "reference_notes": "Use real product reference assets to preserve product shape, parts, color, material, and scale.",
       "product_overlay_allowed": true,

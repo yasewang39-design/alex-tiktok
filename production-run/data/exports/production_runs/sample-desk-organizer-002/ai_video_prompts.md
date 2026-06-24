@@ -8,10 +8,10 @@ Copy only prompts that have matching reference assets ready.
 - Recommended source: ai_generated_ok
 - Duration: 3s
 - Required product reference: False
-- Preferred reference views: front, in_use
+- Preferred reference views: none
 - Product overlay allowed: False
 - Reference notes: No product reference is required because the shot does not carry product facts.
-- Matched reference assets: desk-organizer-front-placeholder, desk-organizer-in-use-placeholder
+- Matched reference assets: none
 - Human review required: True
 - Product fidelity warning: Requires none product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.
 - Forbidden visual errors: Do not change the tray into a drawer or shelf. Do not add extra compartments unless verified. Do not show heavy load-bearing use without evidence. Do not invent logos, certifications, or packaging claims.
@@ -63,7 +63,7 @@ Negative prompt: no fake brand, no fake logo, no garbled packaging text, no chan
 - Reference notes: Use real product reference assets to preserve product shape, parts, color, material, and scale.
 - Matched reference assets: desk-organizer-front-placeholder, desk-organizer-in-use-placeholder
 - Human review required: True
-- Product fidelity warning: Requires exact product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.
+- Product fidelity warning: Requires high product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.
 - Forbidden visual errors: Do not change the tray into a drawer or shelf. Do not add extra compartments unless verified. Do not show heavy load-bearing use without evidence. Do not invent logos, certifications, or packaging claims.
 
 Prompt:
@@ -108,10 +108,10 @@ Negative prompt: no fake brand, no fake logo, no garbled packaging text, no chan
 - Recommended source: ai_generated_ok
 - Duration: 3s
 - Required product reference: False
-- Preferred reference views: front, in_use
+- Preferred reference views: none
 - Product overlay allowed: False
 - Reference notes: No product reference is required because the shot does not carry product facts.
-- Matched reference assets: desk-organizer-front-placeholder, desk-organizer-in-use-placeholder
+- Matched reference assets: none
 - Human review required: True
 - Product fidelity warning: Requires none product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.
 - Forbidden visual errors: Do not change the tray into a drawer or shelf. Do not add extra compartments unless verified. Do not show heavy load-bearing use without evidence. Do not invent logos, certifications, or packaging claims.
@@ -133,10 +133,10 @@ Negative prompt: no fake brand, no fake logo, no garbled packaging text, no chan
 - Recommended source: ai_generated_ok
 - Duration: 6s
 - Required product reference: False
-- Preferred reference views: front, in_use
+- Preferred reference views: none
 - Product overlay allowed: False
 - Reference notes: No product reference is required because the shot does not carry product facts.
-- Matched reference assets: desk-organizer-front-placeholder, desk-organizer-in-use-placeholder
+- Matched reference assets: none
 - Human review required: True
 - Product fidelity warning: Requires none product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.
 - Forbidden visual errors: Do not change the tray into a drawer or shelf. Do not add extra compartments unless verified. Do not show heavy load-bearing use without evidence. Do not invent logos, certifications, or packaging claims.
@@ -163,7 +163,7 @@ Negative prompt: no fake brand, no fake logo, no garbled packaging text, no chan
 - Reference notes: Use real product reference assets to preserve product shape, parts, color, material, and scale.
 - Matched reference assets: desk-organizer-front-placeholder, desk-organizer-in-use-placeholder
 - Human review required: True
-- Product fidelity warning: Requires exact product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.
+- Product fidelity warning: Requires high product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.
 - Forbidden visual errors: Do not change the tray into a drawer or shelf. Do not add extra compartments unless verified. Do not show heavy load-bearing use without evidence. Do not invent logos, certifications, or packaging claims.
 
 Prompt:
@@ -208,10 +208,10 @@ Negative prompt: no fake brand, no fake logo, no garbled packaging text, no chan
 - Recommended source: ai_generated_ok
 - Duration: 3s
 - Required product reference: False
-- Preferred reference views: front, in_use
+- Preferred reference views: none
 - Product overlay allowed: False
 - Reference notes: No product reference is required because the shot does not carry product facts.
-- Matched reference assets: desk-organizer-front-placeholder, desk-organizer-in-use-placeholder
+- Matched reference assets: none
 - Human review required: True
 - Product fidelity warning: Requires none product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.
 - Forbidden visual errors: Do not change the tray into a drawer or shelf. Do not add extra compartments unless verified. Do not show heavy load-bearing use without evidence. Do not invent logos, certifications, or packaging claims.
@@ -263,7 +263,7 @@ Negative prompt: no fake brand, no fake logo, no garbled packaging text, no chan
 - Reference notes: Use real product reference assets to preserve product shape, parts, color, material, and scale.
 - Matched reference assets: desk-organizer-front-placeholder, desk-organizer-in-use-placeholder
 - Human review required: True
-- Product fidelity warning: Requires exact product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.
+- Product fidelity warning: Requires high product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.
 - Forbidden visual errors: Do not change the tray into a drawer or shelf. Do not add extra compartments unless verified. Do not show heavy load-bearing use without evidence. Do not invent logos, certifications, or packaging claims.
 
 Prompt:
@@ -308,10 +308,10 @@ Negative prompt: no fake brand, no fake logo, no garbled packaging text, no chan
 - Recommended source: ai_generated_ok
 - Duration: 3s
 - Required product reference: False
-- Preferred reference views: front, in_use
+- Preferred reference views: none
 - Product overlay allowed: False
 - Reference notes: No product reference is required because the shot does not carry product facts.
-- Matched reference assets: desk-organizer-front-placeholder, desk-organizer-in-use-placeholder
+- Matched reference assets: none
 - Human review required: True
 - Product fidelity warning: Requires none product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.
 - Forbidden visual errors: Do not change the tray into a drawer or shelf. Do not add extra compartments unless verified. Do not show heavy load-bearing use without evidence. Do not invent logos, certifications, or packaging claims.
@@ -333,10 +333,10 @@ Negative prompt: no fake brand, no fake logo, no garbled packaging text, no chan
 - Recommended source: ai_generated_ok
 - Duration: 6s
 - Required product reference: False
-- Preferred reference views: front, in_use
+- Preferred reference views: none
 - Product overlay allowed: False
 - Reference notes: No product reference is required because the shot does not carry product facts.
-- Matched reference assets: desk-organizer-front-placeholder, desk-organizer-in-use-placeholder
+- Matched reference assets: none
 - Human review required: True
 - Product fidelity warning: Requires none product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.
 - Forbidden visual errors: Do not change the tray into a drawer or shelf. Do not add extra compartments unless verified. Do not show heavy load-bearing use without evidence. Do not invent logos, certifications, or packaging claims.
@@ -363,7 +363,7 @@ Negative prompt: no fake brand, no fake logo, no garbled packaging text, no chan
 - Reference notes: Use real product reference assets to preserve product shape, parts, color, material, and scale.
 - Matched reference assets: desk-organizer-front-placeholder, desk-organizer-in-use-placeholder
 - Human review required: True
-- Product fidelity warning: Requires exact product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.
+- Product fidelity warning: Requires high product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.
 - Forbidden visual errors: Do not change the tray into a drawer or shelf. Do not add extra compartments unless verified. Do not show heavy load-bearing use without evidence. Do not invent logos, certifications, or packaging claims.
 
 Prompt:
@@ -408,10 +408,10 @@ Negative prompt: no fake brand, no fake logo, no garbled packaging text, no chan
 - Recommended source: ai_generated_ok
 - Duration: 3s
 - Required product reference: False
-- Preferred reference views: front, in_use
+- Preferred reference views: none
 - Product overlay allowed: False
 - Reference notes: No product reference is required because the shot does not carry product facts.
-- Matched reference assets: desk-organizer-front-placeholder, desk-organizer-in-use-placeholder
+- Matched reference assets: none
 - Human review required: True
 - Product fidelity warning: Requires none product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.
 - Forbidden visual errors: Do not change the tray into a drawer or shelf. Do not add extra compartments unless verified. Do not show heavy load-bearing use without evidence. Do not invent logos, certifications, or packaging claims.
@@ -463,7 +463,7 @@ Negative prompt: no fake brand, no fake logo, no garbled packaging text, no chan
 - Reference notes: Use real product reference assets to preserve product shape, parts, color, material, and scale.
 - Matched reference assets: desk-organizer-front-placeholder, desk-organizer-in-use-placeholder
 - Human review required: True
-- Product fidelity warning: Requires exact product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.
+- Product fidelity warning: Requires high product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.
 - Forbidden visual errors: Do not change the tray into a drawer or shelf. Do not add extra compartments unless verified. Do not show heavy load-bearing use without evidence. Do not invent logos, certifications, or packaging claims.
 
 Prompt:
@@ -508,10 +508,10 @@ Negative prompt: no fake brand, no fake logo, no garbled packaging text, no chan
 - Recommended source: ai_generated_ok
 - Duration: 3s
 - Required product reference: False
-- Preferred reference views: front, in_use
+- Preferred reference views: none
 - Product overlay allowed: False
 - Reference notes: No product reference is required because the shot does not carry product facts.
-- Matched reference assets: desk-organizer-front-placeholder, desk-organizer-in-use-placeholder
+- Matched reference assets: none
 - Human review required: True
 - Product fidelity warning: Requires none product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.
 - Forbidden visual errors: Do not change the tray into a drawer or shelf. Do not add extra compartments unless verified. Do not show heavy load-bearing use without evidence. Do not invent logos, certifications, or packaging claims.
@@ -533,10 +533,10 @@ Negative prompt: no fake brand, no fake logo, no garbled packaging text, no chan
 - Recommended source: ai_generated_ok
 - Duration: 6s
 - Required product reference: False
-- Preferred reference views: front, in_use
+- Preferred reference views: none
 - Product overlay allowed: False
 - Reference notes: No product reference is required because the shot does not carry product facts.
-- Matched reference assets: desk-organizer-front-placeholder, desk-organizer-in-use-placeholder
+- Matched reference assets: none
 - Human review required: True
 - Product fidelity warning: Requires none product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.
 - Forbidden visual errors: Do not change the tray into a drawer or shelf. Do not add extra compartments unless verified. Do not show heavy load-bearing use without evidence. Do not invent logos, certifications, or packaging claims.
@@ -563,7 +563,7 @@ Negative prompt: no fake brand, no fake logo, no garbled packaging text, no chan
 - Reference notes: Use real product reference assets to preserve product shape, parts, color, material, and scale.
 - Matched reference assets: desk-organizer-front-placeholder, desk-organizer-in-use-placeholder
 - Human review required: True
-- Product fidelity warning: Requires exact product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.
+- Product fidelity warning: Requires high product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.
 - Forbidden visual errors: Do not change the tray into a drawer or shelf. Do not add extra compartments unless verified. Do not show heavy load-bearing use without evidence. Do not invent logos, certifications, or packaging claims.
 
 Prompt:

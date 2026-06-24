@@ -10,6 +10,14 @@
     "why_ai_can_deform": "Attachment and hand operation can change product understanding if AI deforms it.",
     "why_real_or_fallback_needed": "Recommended source is real_shot.",
     "product_fact_to_confirm": "product shape, part count, color, material, motion, and claim safety",
+    "suggested_shooting_requirements": {
+      "camera_angle": "Stable vertical UGC framing.",
+      "framing": "Keep the real product visible at a believable size and avoid cropping important product facts.",
+      "action_to_capture": "Capture the stated visual without adding unsupported product behavior.",
+      "must_show": "Product shape, color, material, scale, and any visible parts accurately.",
+      "avoid": "Avoid fake claims, fake packaging text, warped product shape, and misleading scale.",
+      "notes": "Use real shot fallback if AI trial fails product fidelity review."
+    },
     "product_fidelity_required": "exact",
     "deformation_risk": "high",
     "review_status": "draft"
@@ -25,6 +33,14 @@
     "why_ai_can_deform": "Attachment and hand operation can change product understanding if AI deforms it.",
     "why_real_or_fallback_needed": "Fallback source is real_shot if AI or simplification fails.",
     "product_fact_to_confirm": "product shape, part count, color, material, motion, and claim safety",
+    "suggested_shooting_requirements": {
+      "camera_angle": "Stable vertical UGC framing.",
+      "framing": "Keep the real product visible at a believable size and avoid cropping important product facts.",
+      "action_to_capture": "Capture the stated visual without adding unsupported product behavior.",
+      "must_show": "Product shape, color, material, scale, and any visible parts accurately.",
+      "avoid": "Avoid fake claims, fake packaging text, warped product shape, and misleading scale.",
+      "notes": "Use real shot fallback if AI trial fails product fidelity review."
+    },
     "product_fidelity_required": "exact",
     "deformation_risk": "high",
     "review_status": "draft"
@@ -40,6 +56,14 @@
     "why_ai_can_deform": "Attachment and hand operation can change product understanding if AI deforms it.",
     "why_real_or_fallback_needed": "High deformation risk requires real-world verification.",
     "product_fact_to_confirm": "product shape, part count, color, material, motion, and claim safety",
+    "suggested_shooting_requirements": {
+      "camera_angle": "Stable vertical UGC framing.",
+      "framing": "Keep the real product visible at a believable size and avoid cropping important product facts.",
+      "action_to_capture": "Capture the stated visual without adding unsupported product behavior.",
+      "must_show": "Product shape, color, material, scale, and any visible parts accurately.",
+      "avoid": "Avoid fake claims, fake packaging text, warped product shape, and misleading scale.",
+      "notes": "Use real shot fallback if AI trial fails product fidelity review."
+    },
     "product_fidelity_required": "exact",
     "deformation_risk": "high",
     "review_status": "draft"
@@ -51,11 +75,19 @@
     "angle_id": "messy-desk-reset",
     "real_shot_role": "fallback_real_shot",
     "visual": "Static close-up of the raised lip and surface texture with no moving parts.",
-    "source_decision_reason": "Fallback source is real_shot if AI or simplification fails. Static close-ups can be AI-tried, but product fidelity must be exact.",
-    "why_ai_can_deform": "Static close-ups can be AI-tried, but product fidelity must be exact.",
+    "source_decision_reason": "Fallback source is real_shot if AI or simplification fails. Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
+    "why_ai_can_deform": "Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
     "why_real_or_fallback_needed": "Fallback source is real_shot if AI or simplification fails.",
     "product_fact_to_confirm": "product shape, part count, color, material, motion, and claim safety",
-    "product_fidelity_required": "exact",
+    "suggested_shooting_requirements": {
+      "camera_angle": "Stable vertical UGC framing.",
+      "framing": "Keep the real product visible at a believable size and avoid cropping important product facts.",
+      "action_to_capture": "Capture the stated visual without adding unsupported product behavior.",
+      "must_show": "Product shape, color, material, scale, and any visible parts accurately.",
+      "avoid": "Avoid fake claims, fake packaging text, warped product shape, and misleading scale.",
+      "notes": "Use real shot fallback if AI trial fails product fidelity review."
+    },
+    "product_fidelity_required": "high",
     "deformation_risk": "medium",
     "review_status": "draft"
   },
@@ -70,6 +102,14 @@
     "why_ai_can_deform": "Attachment and hand operation are product truth moments and must be real.",
     "why_real_or_fallback_needed": "Recommended source is real_shot.",
     "product_fact_to_confirm": "product shape, part count, color, material, motion, and claim safety",
+    "suggested_shooting_requirements": {
+      "camera_angle": "Stable vertical UGC framing.",
+      "framing": "Keep the real product visible at a believable size and avoid cropping important product facts.",
+      "action_to_capture": "Capture the stated visual without adding unsupported product behavior.",
+      "must_show": "Product shape, color, material, scale, and any visible parts accurately.",
+      "avoid": "Avoid fake claims, fake packaging text, warped product shape, and misleading scale.",
+      "notes": "Use real shot fallback if AI trial fails product fidelity review."
+    },
     "product_fidelity_required": "exact",
     "deformation_risk": "high",
     "review_status": "draft"
@@ -85,6 +125,14 @@
     "why_ai_can_deform": "Attachment and hand operation are product truth moments and must be real.",
     "why_real_or_fallback_needed": "Fallback source is real_shot if AI or simplification fails.",
     "product_fact_to_confirm": "product shape, part count, color, material, motion, and claim safety",
+    "suggested_shooting_requirements": {
+      "camera_angle": "Stable vertical UGC framing.",
+      "framing": "Keep the real product visible at a believable size and avoid cropping important product facts.",
+      "action_to_capture": "Capture the stated visual without adding unsupported product behavior.",
+      "must_show": "Product shape, color, material, scale, and any visible parts accurately.",
+      "avoid": "Avoid fake claims, fake packaging text, warped product shape, and misleading scale.",
+      "notes": "Use real shot fallback if AI trial fails product fidelity review."
+    },
     "product_fidelity_required": "exact",
     "deformation_risk": "high",
     "review_status": "draft"
@@ -100,6 +148,14 @@
     "why_ai_can_deform": "Attachment and hand operation are product truth moments and must be real.",
     "why_real_or_fallback_needed": "High deformation risk requires real-world verification.",
     "product_fact_to_confirm": "product shape, part count, color, material, motion, and claim safety",
+    "suggested_shooting_requirements": {
+      "camera_angle": "Stable vertical UGC framing.",
+      "framing": "Keep the real product visible at a believable size and avoid cropping important product facts.",
+      "action_to_capture": "Capture the stated visual without adding unsupported product behavior.",
+      "must_show": "Product shape, color, material, scale, and any visible parts accurately.",
+      "avoid": "Avoid fake claims, fake packaging text, warped product shape, and misleading scale.",
+      "notes": "Use real shot fallback if AI trial fails product fidelity review."
+    },
     "product_fidelity_required": "exact",
     "deformation_risk": "high",
     "review_status": "draft"
@@ -111,11 +167,19 @@
     "angle_id": "messy-desk-reset",
     "real_shot_role": "fallback_real_shot",
     "visual": "Static front close-up, then close-up of raised lip and folded-flat profile if verified.",
-    "source_decision_reason": "Fallback source is real_shot if AI or simplification fails. Static close-up can be tested with AI, but it must pass product fidelity review.",
-    "why_ai_can_deform": "Static close-up can be tested with AI, but it must pass product fidelity review.",
+    "source_decision_reason": "Fallback source is real_shot if AI or simplification fails. Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
+    "why_ai_can_deform": "Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
     "why_real_or_fallback_needed": "Fallback source is real_shot if AI or simplification fails.",
     "product_fact_to_confirm": "product shape, part count, color, material, motion, and claim safety",
-    "product_fidelity_required": "exact",
+    "suggested_shooting_requirements": {
+      "camera_angle": "Stable vertical UGC framing.",
+      "framing": "Keep the real product visible at a believable size and avoid cropping important product facts.",
+      "action_to_capture": "Capture the stated visual without adding unsupported product behavior.",
+      "must_show": "Product shape, color, material, scale, and any visible parts accurately.",
+      "avoid": "Avoid fake claims, fake packaging text, warped product shape, and misleading scale.",
+      "notes": "Use real shot fallback if AI trial fails product fidelity review."
+    },
+    "product_fidelity_required": "high",
     "deformation_risk": "medium",
     "review_status": "draft"
   },
@@ -130,6 +194,14 @@
     "why_ai_can_deform": "Attachment and hand operation can change product understanding if AI deforms it.",
     "why_real_or_fallback_needed": "Recommended source is real_shot.",
     "product_fact_to_confirm": "product shape, part count, color, material, motion, and claim safety",
+    "suggested_shooting_requirements": {
+      "camera_angle": "Stable vertical UGC framing.",
+      "framing": "Keep the real product visible at a believable size and avoid cropping important product facts.",
+      "action_to_capture": "Capture the stated visual without adding unsupported product behavior.",
+      "must_show": "Product shape, color, material, scale, and any visible parts accurately.",
+      "avoid": "Avoid fake claims, fake packaging text, warped product shape, and misleading scale.",
+      "notes": "Use real shot fallback if AI trial fails product fidelity review."
+    },
     "product_fidelity_required": "exact",
     "deformation_risk": "high",
     "review_status": "draft"
@@ -145,6 +217,14 @@
     "why_ai_can_deform": "Attachment and hand operation can change product understanding if AI deforms it.",
     "why_real_or_fallback_needed": "Fallback source is real_shot if AI or simplification fails.",
     "product_fact_to_confirm": "product shape, part count, color, material, motion, and claim safety",
+    "suggested_shooting_requirements": {
+      "camera_angle": "Stable vertical UGC framing.",
+      "framing": "Keep the real product visible at a believable size and avoid cropping important product facts.",
+      "action_to_capture": "Capture the stated visual without adding unsupported product behavior.",
+      "must_show": "Product shape, color, material, scale, and any visible parts accurately.",
+      "avoid": "Avoid fake claims, fake packaging text, warped product shape, and misleading scale.",
+      "notes": "Use real shot fallback if AI trial fails product fidelity review."
+    },
     "product_fidelity_required": "exact",
     "deformation_risk": "high",
     "review_status": "draft"
@@ -160,6 +240,14 @@
     "why_ai_can_deform": "Attachment and hand operation can change product understanding if AI deforms it.",
     "why_real_or_fallback_needed": "High deformation risk requires real-world verification.",
     "product_fact_to_confirm": "product shape, part count, color, material, motion, and claim safety",
+    "suggested_shooting_requirements": {
+      "camera_angle": "Stable vertical UGC framing.",
+      "framing": "Keep the real product visible at a believable size and avoid cropping important product facts.",
+      "action_to_capture": "Capture the stated visual without adding unsupported product behavior.",
+      "must_show": "Product shape, color, material, scale, and any visible parts accurately.",
+      "avoid": "Avoid fake claims, fake packaging text, warped product shape, and misleading scale.",
+      "notes": "Use real shot fallback if AI trial fails product fidelity review."
+    },
     "product_fidelity_required": "exact",
     "deformation_risk": "high",
     "review_status": "draft"
@@ -171,11 +259,19 @@
     "angle_id": "tiny-apartment-workspace",
     "real_shot_role": "fallback_real_shot",
     "visual": "Static close-up of the raised lip and surface texture with no moving parts.",
-    "source_decision_reason": "Fallback source is real_shot if AI or simplification fails. Static close-ups can be AI-tried, but product fidelity must be exact.",
-    "why_ai_can_deform": "Static close-ups can be AI-tried, but product fidelity must be exact.",
+    "source_decision_reason": "Fallback source is real_shot if AI or simplification fails. Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
+    "why_ai_can_deform": "Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
     "why_real_or_fallback_needed": "Fallback source is real_shot if AI or simplification fails.",
     "product_fact_to_confirm": "product shape, part count, color, material, motion, and claim safety",
-    "product_fidelity_required": "exact",
+    "suggested_shooting_requirements": {
+      "camera_angle": "Stable vertical UGC framing.",
+      "framing": "Keep the real product visible at a believable size and avoid cropping important product facts.",
+      "action_to_capture": "Capture the stated visual without adding unsupported product behavior.",
+      "must_show": "Product shape, color, material, scale, and any visible parts accurately.",
+      "avoid": "Avoid fake claims, fake packaging text, warped product shape, and misleading scale.",
+      "notes": "Use real shot fallback if AI trial fails product fidelity review."
+    },
+    "product_fidelity_required": "high",
     "deformation_risk": "medium",
     "review_status": "draft"
   },
@@ -190,6 +286,14 @@
     "why_ai_can_deform": "Attachment and hand operation are product truth moments and must be real.",
     "why_real_or_fallback_needed": "Recommended source is real_shot.",
     "product_fact_to_confirm": "product shape, part count, color, material, motion, and claim safety",
+    "suggested_shooting_requirements": {
+      "camera_angle": "Stable vertical UGC framing.",
+      "framing": "Keep the real product visible at a believable size and avoid cropping important product facts.",
+      "action_to_capture": "Capture the stated visual without adding unsupported product behavior.",
+      "must_show": "Product shape, color, material, scale, and any visible parts accurately.",
+      "avoid": "Avoid fake claims, fake packaging text, warped product shape, and misleading scale.",
+      "notes": "Use real shot fallback if AI trial fails product fidelity review."
+    },
     "product_fidelity_required": "exact",
     "deformation_risk": "high",
     "review_status": "draft"
@@ -205,6 +309,14 @@
     "why_ai_can_deform": "Attachment and hand operation are product truth moments and must be real.",
     "why_real_or_fallback_needed": "Fallback source is real_shot if AI or simplification fails.",
     "product_fact_to_confirm": "product shape, part count, color, material, motion, and claim safety",
+    "suggested_shooting_requirements": {
+      "camera_angle": "Stable vertical UGC framing.",
+      "framing": "Keep the real product visible at a believable size and avoid cropping important product facts.",
+      "action_to_capture": "Capture the stated visual without adding unsupported product behavior.",
+      "must_show": "Product shape, color, material, scale, and any visible parts accurately.",
+      "avoid": "Avoid fake claims, fake packaging text, warped product shape, and misleading scale.",
+      "notes": "Use real shot fallback if AI trial fails product fidelity review."
+    },
     "product_fidelity_required": "exact",
     "deformation_risk": "high",
     "review_status": "draft"
@@ -220,6 +332,14 @@
     "why_ai_can_deform": "Attachment and hand operation are product truth moments and must be real.",
     "why_real_or_fallback_needed": "High deformation risk requires real-world verification.",
     "product_fact_to_confirm": "product shape, part count, color, material, motion, and claim safety",
+    "suggested_shooting_requirements": {
+      "camera_angle": "Stable vertical UGC framing.",
+      "framing": "Keep the real product visible at a believable size and avoid cropping important product facts.",
+      "action_to_capture": "Capture the stated visual without adding unsupported product behavior.",
+      "must_show": "Product shape, color, material, scale, and any visible parts accurately.",
+      "avoid": "Avoid fake claims, fake packaging text, warped product shape, and misleading scale.",
+      "notes": "Use real shot fallback if AI trial fails product fidelity review."
+    },
     "product_fidelity_required": "exact",
     "deformation_risk": "high",
     "review_status": "draft"
@@ -231,11 +351,19 @@
     "angle_id": "tiny-apartment-workspace",
     "real_shot_role": "fallback_real_shot",
     "visual": "Static front close-up, then close-up of raised lip and folded-flat profile if verified.",
-    "source_decision_reason": "Fallback source is real_shot if AI or simplification fails. Static close-up can be tested with AI, but it must pass product fidelity review.",
-    "why_ai_can_deform": "Static close-up can be tested with AI, but it must pass product fidelity review.",
+    "source_decision_reason": "Fallback source is real_shot if AI or simplification fails. Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
+    "why_ai_can_deform": "Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
     "why_real_or_fallback_needed": "Fallback source is real_shot if AI or simplification fails.",
     "product_fact_to_confirm": "product shape, part count, color, material, motion, and claim safety",
-    "product_fidelity_required": "exact",
+    "suggested_shooting_requirements": {
+      "camera_angle": "Stable vertical UGC framing.",
+      "framing": "Keep the real product visible at a believable size and avoid cropping important product facts.",
+      "action_to_capture": "Capture the stated visual without adding unsupported product behavior.",
+      "must_show": "Product shape, color, material, scale, and any visible parts accurately.",
+      "avoid": "Avoid fake claims, fake packaging text, warped product shape, and misleading scale.",
+      "notes": "Use real shot fallback if AI trial fails product fidelity review."
+    },
+    "product_fidelity_required": "high",
     "deformation_risk": "medium",
     "review_status": "draft"
   },
@@ -250,6 +378,14 @@
     "why_ai_can_deform": "Attachment and hand operation can change product understanding if AI deforms it.",
     "why_real_or_fallback_needed": "Recommended source is real_shot.",
     "product_fact_to_confirm": "product shape, part count, color, material, motion, and claim safety",
+    "suggested_shooting_requirements": {
+      "camera_angle": "Stable vertical UGC framing.",
+      "framing": "Keep the real product visible at a believable size and avoid cropping important product facts.",
+      "action_to_capture": "Capture the stated visual without adding unsupported product behavior.",
+      "must_show": "Product shape, color, material, scale, and any visible parts accurately.",
+      "avoid": "Avoid fake claims, fake packaging text, warped product shape, and misleading scale.",
+      "notes": "Use real shot fallback if AI trial fails product fidelity review."
+    },
     "product_fidelity_required": "exact",
     "deformation_risk": "high",
     "review_status": "draft"
@@ -265,6 +401,14 @@
     "why_ai_can_deform": "Attachment and hand operation can change product understanding if AI deforms it.",
     "why_real_or_fallback_needed": "Fallback source is real_shot if AI or simplification fails.",
     "product_fact_to_confirm": "product shape, part count, color, material, motion, and claim safety",
+    "suggested_shooting_requirements": {
+      "camera_angle": "Stable vertical UGC framing.",
+      "framing": "Keep the real product visible at a believable size and avoid cropping important product facts.",
+      "action_to_capture": "Capture the stated visual without adding unsupported product behavior.",
+      "must_show": "Product shape, color, material, scale, and any visible parts accurately.",
+      "avoid": "Avoid fake claims, fake packaging text, warped product shape, and misleading scale.",
+      "notes": "Use real shot fallback if AI trial fails product fidelity review."
+    },
     "product_fidelity_required": "exact",
     "deformation_risk": "high",
     "review_status": "draft"
@@ -280,6 +424,14 @@
     "why_ai_can_deform": "Attachment and hand operation can change product understanding if AI deforms it.",
     "why_real_or_fallback_needed": "High deformation risk requires real-world verification.",
     "product_fact_to_confirm": "product shape, part count, color, material, motion, and claim safety",
+    "suggested_shooting_requirements": {
+      "camera_angle": "Stable vertical UGC framing.",
+      "framing": "Keep the real product visible at a believable size and avoid cropping important product facts.",
+      "action_to_capture": "Capture the stated visual without adding unsupported product behavior.",
+      "must_show": "Product shape, color, material, scale, and any visible parts accurately.",
+      "avoid": "Avoid fake claims, fake packaging text, warped product shape, and misleading scale.",
+      "notes": "Use real shot fallback if AI trial fails product fidelity review."
+    },
     "product_fidelity_required": "exact",
     "deformation_risk": "high",
     "review_status": "draft"
@@ -291,11 +443,19 @@
     "angle_id": "desk-clutter-reset",
     "real_shot_role": "fallback_real_shot",
     "visual": "Static close-up of the raised lip and surface texture with no moving parts.",
-    "source_decision_reason": "Fallback source is real_shot if AI or simplification fails. Static close-ups can be AI-tried, but product fidelity must be exact.",
-    "why_ai_can_deform": "Static close-ups can be AI-tried, but product fidelity must be exact.",
+    "source_decision_reason": "Fallback source is real_shot if AI or simplification fails. Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
+    "why_ai_can_deform": "Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
     "why_real_or_fallback_needed": "Fallback source is real_shot if AI or simplification fails.",
     "product_fact_to_confirm": "product shape, part count, color, material, motion, and claim safety",
-    "product_fidelity_required": "exact",
+    "suggested_shooting_requirements": {
+      "camera_angle": "Stable vertical UGC framing.",
+      "framing": "Keep the real product visible at a believable size and avoid cropping important product facts.",
+      "action_to_capture": "Capture the stated visual without adding unsupported product behavior.",
+      "must_show": "Product shape, color, material, scale, and any visible parts accurately.",
+      "avoid": "Avoid fake claims, fake packaging text, warped product shape, and misleading scale.",
+      "notes": "Use real shot fallback if AI trial fails product fidelity review."
+    },
+    "product_fidelity_required": "high",
     "deformation_risk": "medium",
     "review_status": "draft"
   },
@@ -310,6 +470,14 @@
     "why_ai_can_deform": "Attachment and hand operation are product truth moments and must be real.",
     "why_real_or_fallback_needed": "Recommended source is real_shot.",
     "product_fact_to_confirm": "product shape, part count, color, material, motion, and claim safety",
+    "suggested_shooting_requirements": {
+      "camera_angle": "Stable vertical UGC framing.",
+      "framing": "Keep the real product visible at a believable size and avoid cropping important product facts.",
+      "action_to_capture": "Capture the stated visual without adding unsupported product behavior.",
+      "must_show": "Product shape, color, material, scale, and any visible parts accurately.",
+      "avoid": "Avoid fake claims, fake packaging text, warped product shape, and misleading scale.",
+      "notes": "Use real shot fallback if AI trial fails product fidelity review."
+    },
     "product_fidelity_required": "exact",
     "deformation_risk": "high",
     "review_status": "draft"
@@ -325,6 +493,14 @@
     "why_ai_can_deform": "Attachment and hand operation are product truth moments and must be real.",
     "why_real_or_fallback_needed": "Fallback source is real_shot if AI or simplification fails.",
     "product_fact_to_confirm": "product shape, part count, color, material, motion, and claim safety",
+    "suggested_shooting_requirements": {
+      "camera_angle": "Stable vertical UGC framing.",
+      "framing": "Keep the real product visible at a believable size and avoid cropping important product facts.",
+      "action_to_capture": "Capture the stated visual without adding unsupported product behavior.",
+      "must_show": "Product shape, color, material, scale, and any visible parts accurately.",
+      "avoid": "Avoid fake claims, fake packaging text, warped product shape, and misleading scale.",
+      "notes": "Use real shot fallback if AI trial fails product fidelity review."
+    },
     "product_fidelity_required": "exact",
     "deformation_risk": "high",
     "review_status": "draft"
@@ -340,6 +516,14 @@
     "why_ai_can_deform": "Attachment and hand operation are product truth moments and must be real.",
     "why_real_or_fallback_needed": "High deformation risk requires real-world verification.",
     "product_fact_to_confirm": "product shape, part count, color, material, motion, and claim safety",
+    "suggested_shooting_requirements": {
+      "camera_angle": "Stable vertical UGC framing.",
+      "framing": "Keep the real product visible at a believable size and avoid cropping important product facts.",
+      "action_to_capture": "Capture the stated visual without adding unsupported product behavior.",
+      "must_show": "Product shape, color, material, scale, and any visible parts accurately.",
+      "avoid": "Avoid fake claims, fake packaging text, warped product shape, and misleading scale.",
+      "notes": "Use real shot fallback if AI trial fails product fidelity review."
+    },
     "product_fidelity_required": "exact",
     "deformation_risk": "high",
     "review_status": "draft"
@@ -351,11 +535,19 @@
     "angle_id": "desk-clutter-reset",
     "real_shot_role": "fallback_real_shot",
     "visual": "Static front close-up, then close-up of raised lip and folded-flat profile if verified.",
-    "source_decision_reason": "Fallback source is real_shot if AI or simplification fails. Static close-up can be tested with AI, but it must pass product fidelity review.",
-    "why_ai_can_deform": "Static close-up can be tested with AI, but it must pass product fidelity review.",
+    "source_decision_reason": "Fallback source is real_shot if AI or simplification fails. Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
+    "why_ai_can_deform": "Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
     "why_real_or_fallback_needed": "Fallback source is real_shot if AI or simplification fails.",
     "product_fact_to_confirm": "product shape, part count, color, material, motion, and claim safety",
-    "product_fidelity_required": "exact",
+    "suggested_shooting_requirements": {
+      "camera_angle": "Stable vertical UGC framing.",
+      "framing": "Keep the real product visible at a believable size and avoid cropping important product facts.",
+      "action_to_capture": "Capture the stated visual without adding unsupported product behavior.",
+      "must_show": "Product shape, color, material, scale, and any visible parts accurately.",
+      "avoid": "Avoid fake claims, fake packaging text, warped product shape, and misleading scale.",
+      "notes": "Use real shot fallback if AI trial fails product fidelity review."
+    },
+    "product_fidelity_required": "high",
     "deformation_risk": "medium",
     "review_status": "draft"
   }

@@ -37,45 +37,10 @@
     "human_review_required": true,
     "reference_assets": {
       "required_product_reference": false,
-      "preferred_reference_views": [
-        "front",
-        "in_use"
-      ],
+      "preferred_reference_views": [],
       "reference_notes": "No product reference is required because the shot does not carry product facts.",
       "product_overlay_allowed": false,
-      "matched_assets": [
-        {
-          "asset_id": "desk-organizer-front-placeholder",
-          "asset_type": "product_photo",
-          "file_path": "assets/source/placeholder-desk-organizer-front.jpg",
-          "view": "front",
-          "shows": [
-            "tray body",
-            "raised lip"
-          ],
-          "use_for": [
-            "product close-up",
-            "product overlay",
-            "shape verification"
-          ],
-          "notes": "Placeholder path for future real front product photo."
-        },
-        {
-          "asset_id": "desk-organizer-in-use-placeholder",
-          "asset_type": "in_hand_photo",
-          "file_path": "assets/source/placeholder-desk-organizer-in-use.jpg",
-          "view": "in_use",
-          "shows": [
-            "desk-edge placement",
-            "scale"
-          ],
-          "use_for": [
-            "in-use scene",
-            "scale verification"
-          ],
-          "notes": "Placeholder path for future real desk-edge usage photo."
-        }
-      ]
+      "matched_assets": []
     },
     "ai_trial_review_checklist": [
       "Product shape matches the reference product.",
@@ -213,7 +178,7 @@
     ],
     "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation, Do not change the tray into a drawer or shelf., Do not add extra compartments unless verified., Do not show heavy load-bearing use without evidence., Do not invent logos, certifications, or packaging claims.",
     "duration": 3,
-    "product_fidelity_warning": "Requires exact product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
+    "product_fidelity_warning": "Requires high product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
     "must_match_reference_product": true,
     "do_not_change_shape": true,
     "do_not_change_connectors_or_parts": true,
@@ -407,45 +372,10 @@
     "human_review_required": true,
     "reference_assets": {
       "required_product_reference": false,
-      "preferred_reference_views": [
-        "front",
-        "in_use"
-      ],
+      "preferred_reference_views": [],
       "reference_notes": "No product reference is required because the shot does not carry product facts.",
       "product_overlay_allowed": false,
-      "matched_assets": [
-        {
-          "asset_id": "desk-organizer-front-placeholder",
-          "asset_type": "product_photo",
-          "file_path": "assets/source/placeholder-desk-organizer-front.jpg",
-          "view": "front",
-          "shows": [
-            "tray body",
-            "raised lip"
-          ],
-          "use_for": [
-            "product close-up",
-            "product overlay",
-            "shape verification"
-          ],
-          "notes": "Placeholder path for future real front product photo."
-        },
-        {
-          "asset_id": "desk-organizer-in-use-placeholder",
-          "asset_type": "in_hand_photo",
-          "file_path": "assets/source/placeholder-desk-organizer-in-use.jpg",
-          "view": "in_use",
-          "shows": [
-            "desk-edge placement",
-            "scale"
-          ],
-          "use_for": [
-            "in-use scene",
-            "scale verification"
-          ],
-          "notes": "Placeholder path for future real desk-edge usage photo."
-        }
-      ]
+      "matched_assets": []
     },
     "ai_trial_review_checklist": [
       "Product shape matches the reference product.",
@@ -499,45 +429,10 @@
     "human_review_required": true,
     "reference_assets": {
       "required_product_reference": false,
-      "preferred_reference_views": [
-        "front",
-        "in_use"
-      ],
+      "preferred_reference_views": [],
       "reference_notes": "No product reference is required because the shot does not carry product facts.",
       "product_overlay_allowed": false,
-      "matched_assets": [
-        {
-          "asset_id": "desk-organizer-front-placeholder",
-          "asset_type": "product_photo",
-          "file_path": "assets/source/placeholder-desk-organizer-front.jpg",
-          "view": "front",
-          "shows": [
-            "tray body",
-            "raised lip"
-          ],
-          "use_for": [
-            "product close-up",
-            "product overlay",
-            "shape verification"
-          ],
-          "notes": "Placeholder path for future real front product photo."
-        },
-        {
-          "asset_id": "desk-organizer-in-use-placeholder",
-          "asset_type": "in_hand_photo",
-          "file_path": "assets/source/placeholder-desk-organizer-in-use.jpg",
-          "view": "in_use",
-          "shows": [
-            "desk-edge placement",
-            "scale"
-          ],
-          "use_for": [
-            "in-use scene",
-            "scale verification"
-          ],
-          "notes": "Placeholder path for future real desk-edge usage photo."
-        }
-      ]
+      "matched_assets": []
     },
     "ai_trial_review_checklist": [
       "Product shape matches the reference product.",
@@ -583,7 +478,7 @@
     ],
     "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation, Do not change the tray into a drawer or shelf., Do not add extra compartments unless verified., Do not show heavy load-bearing use without evidence., Do not invent logos, certifications, or packaging claims.",
     "duration": 8,
-    "product_fidelity_warning": "Requires exact product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
+    "product_fidelity_warning": "Requires high product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
     "must_match_reference_product": true,
     "do_not_change_shape": true,
     "do_not_change_connectors_or_parts": true,
@@ -777,45 +672,10 @@
     "human_review_required": true,
     "reference_assets": {
       "required_product_reference": false,
-      "preferred_reference_views": [
-        "front",
-        "in_use"
-      ],
+      "preferred_reference_views": [],
       "reference_notes": "No product reference is required because the shot does not carry product facts.",
       "product_overlay_allowed": false,
-      "matched_assets": [
-        {
-          "asset_id": "desk-organizer-front-placeholder",
-          "asset_type": "product_photo",
-          "file_path": "assets/source/placeholder-desk-organizer-front.jpg",
-          "view": "front",
-          "shows": [
-            "tray body",
-            "raised lip"
-          ],
-          "use_for": [
-            "product close-up",
-            "product overlay",
-            "shape verification"
-          ],
-          "notes": "Placeholder path for future real front product photo."
-        },
-        {
-          "asset_id": "desk-organizer-in-use-placeholder",
-          "asset_type": "in_hand_photo",
-          "file_path": "assets/source/placeholder-desk-organizer-in-use.jpg",
-          "view": "in_use",
-          "shows": [
-            "desk-edge placement",
-            "scale"
-          ],
-          "use_for": [
-            "in-use scene",
-            "scale verification"
-          ],
-          "notes": "Placeholder path for future real desk-edge usage photo."
-        }
-      ]
+      "matched_assets": []
     },
     "ai_trial_review_checklist": [
       "Product shape matches the reference product.",
@@ -953,7 +813,7 @@
     ],
     "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation, Do not change the tray into a drawer or shelf., Do not add extra compartments unless verified., Do not show heavy load-bearing use without evidence., Do not invent logos, certifications, or packaging claims.",
     "duration": 3,
-    "product_fidelity_warning": "Requires exact product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
+    "product_fidelity_warning": "Requires high product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
     "must_match_reference_product": true,
     "do_not_change_shape": true,
     "do_not_change_connectors_or_parts": true,
@@ -1147,45 +1007,10 @@
     "human_review_required": true,
     "reference_assets": {
       "required_product_reference": false,
-      "preferred_reference_views": [
-        "front",
-        "in_use"
-      ],
+      "preferred_reference_views": [],
       "reference_notes": "No product reference is required because the shot does not carry product facts.",
       "product_overlay_allowed": false,
-      "matched_assets": [
-        {
-          "asset_id": "desk-organizer-front-placeholder",
-          "asset_type": "product_photo",
-          "file_path": "assets/source/placeholder-desk-organizer-front.jpg",
-          "view": "front",
-          "shows": [
-            "tray body",
-            "raised lip"
-          ],
-          "use_for": [
-            "product close-up",
-            "product overlay",
-            "shape verification"
-          ],
-          "notes": "Placeholder path for future real front product photo."
-        },
-        {
-          "asset_id": "desk-organizer-in-use-placeholder",
-          "asset_type": "in_hand_photo",
-          "file_path": "assets/source/placeholder-desk-organizer-in-use.jpg",
-          "view": "in_use",
-          "shows": [
-            "desk-edge placement",
-            "scale"
-          ],
-          "use_for": [
-            "in-use scene",
-            "scale verification"
-          ],
-          "notes": "Placeholder path for future real desk-edge usage photo."
-        }
-      ]
+      "matched_assets": []
     },
     "ai_trial_review_checklist": [
       "Product shape matches the reference product.",
@@ -1239,45 +1064,10 @@
     "human_review_required": true,
     "reference_assets": {
       "required_product_reference": false,
-      "preferred_reference_views": [
-        "front",
-        "in_use"
-      ],
+      "preferred_reference_views": [],
       "reference_notes": "No product reference is required because the shot does not carry product facts.",
       "product_overlay_allowed": false,
-      "matched_assets": [
-        {
-          "asset_id": "desk-organizer-front-placeholder",
-          "asset_type": "product_photo",
-          "file_path": "assets/source/placeholder-desk-organizer-front.jpg",
-          "view": "front",
-          "shows": [
-            "tray body",
-            "raised lip"
-          ],
-          "use_for": [
-            "product close-up",
-            "product overlay",
-            "shape verification"
-          ],
-          "notes": "Placeholder path for future real front product photo."
-        },
-        {
-          "asset_id": "desk-organizer-in-use-placeholder",
-          "asset_type": "in_hand_photo",
-          "file_path": "assets/source/placeholder-desk-organizer-in-use.jpg",
-          "view": "in_use",
-          "shows": [
-            "desk-edge placement",
-            "scale"
-          ],
-          "use_for": [
-            "in-use scene",
-            "scale verification"
-          ],
-          "notes": "Placeholder path for future real desk-edge usage photo."
-        }
-      ]
+      "matched_assets": []
     },
     "ai_trial_review_checklist": [
       "Product shape matches the reference product.",
@@ -1323,7 +1113,7 @@
     ],
     "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation, Do not change the tray into a drawer or shelf., Do not add extra compartments unless verified., Do not show heavy load-bearing use without evidence., Do not invent logos, certifications, or packaging claims.",
     "duration": 8,
-    "product_fidelity_warning": "Requires exact product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
+    "product_fidelity_warning": "Requires high product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
     "must_match_reference_product": true,
     "do_not_change_shape": true,
     "do_not_change_connectors_or_parts": true,
@@ -1517,45 +1307,10 @@
     "human_review_required": true,
     "reference_assets": {
       "required_product_reference": false,
-      "preferred_reference_views": [
-        "front",
-        "in_use"
-      ],
+      "preferred_reference_views": [],
       "reference_notes": "No product reference is required because the shot does not carry product facts.",
       "product_overlay_allowed": false,
-      "matched_assets": [
-        {
-          "asset_id": "desk-organizer-front-placeholder",
-          "asset_type": "product_photo",
-          "file_path": "assets/source/placeholder-desk-organizer-front.jpg",
-          "view": "front",
-          "shows": [
-            "tray body",
-            "raised lip"
-          ],
-          "use_for": [
-            "product close-up",
-            "product overlay",
-            "shape verification"
-          ],
-          "notes": "Placeholder path for future real front product photo."
-        },
-        {
-          "asset_id": "desk-organizer-in-use-placeholder",
-          "asset_type": "in_hand_photo",
-          "file_path": "assets/source/placeholder-desk-organizer-in-use.jpg",
-          "view": "in_use",
-          "shows": [
-            "desk-edge placement",
-            "scale"
-          ],
-          "use_for": [
-            "in-use scene",
-            "scale verification"
-          ],
-          "notes": "Placeholder path for future real desk-edge usage photo."
-        }
-      ]
+      "matched_assets": []
     },
     "ai_trial_review_checklist": [
       "Product shape matches the reference product.",
@@ -1693,7 +1448,7 @@
     ],
     "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation, Do not change the tray into a drawer or shelf., Do not add extra compartments unless verified., Do not show heavy load-bearing use without evidence., Do not invent logos, certifications, or packaging claims.",
     "duration": 3,
-    "product_fidelity_warning": "Requires exact product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
+    "product_fidelity_warning": "Requires high product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
     "must_match_reference_product": true,
     "do_not_change_shape": true,
     "do_not_change_connectors_or_parts": true,
@@ -1887,45 +1642,10 @@
     "human_review_required": true,
     "reference_assets": {
       "required_product_reference": false,
-      "preferred_reference_views": [
-        "front",
-        "in_use"
-      ],
+      "preferred_reference_views": [],
       "reference_notes": "No product reference is required because the shot does not carry product facts.",
       "product_overlay_allowed": false,
-      "matched_assets": [
-        {
-          "asset_id": "desk-organizer-front-placeholder",
-          "asset_type": "product_photo",
-          "file_path": "assets/source/placeholder-desk-organizer-front.jpg",
-          "view": "front",
-          "shows": [
-            "tray body",
-            "raised lip"
-          ],
-          "use_for": [
-            "product close-up",
-            "product overlay",
-            "shape verification"
-          ],
-          "notes": "Placeholder path for future real front product photo."
-        },
-        {
-          "asset_id": "desk-organizer-in-use-placeholder",
-          "asset_type": "in_hand_photo",
-          "file_path": "assets/source/placeholder-desk-organizer-in-use.jpg",
-          "view": "in_use",
-          "shows": [
-            "desk-edge placement",
-            "scale"
-          ],
-          "use_for": [
-            "in-use scene",
-            "scale verification"
-          ],
-          "notes": "Placeholder path for future real desk-edge usage photo."
-        }
-      ]
+      "matched_assets": []
     },
     "ai_trial_review_checklist": [
       "Product shape matches the reference product.",
@@ -1979,45 +1699,10 @@
     "human_review_required": true,
     "reference_assets": {
       "required_product_reference": false,
-      "preferred_reference_views": [
-        "front",
-        "in_use"
-      ],
+      "preferred_reference_views": [],
       "reference_notes": "No product reference is required because the shot does not carry product facts.",
       "product_overlay_allowed": false,
-      "matched_assets": [
-        {
-          "asset_id": "desk-organizer-front-placeholder",
-          "asset_type": "product_photo",
-          "file_path": "assets/source/placeholder-desk-organizer-front.jpg",
-          "view": "front",
-          "shows": [
-            "tray body",
-            "raised lip"
-          ],
-          "use_for": [
-            "product close-up",
-            "product overlay",
-            "shape verification"
-          ],
-          "notes": "Placeholder path for future real front product photo."
-        },
-        {
-          "asset_id": "desk-organizer-in-use-placeholder",
-          "asset_type": "in_hand_photo",
-          "file_path": "assets/source/placeholder-desk-organizer-in-use.jpg",
-          "view": "in_use",
-          "shows": [
-            "desk-edge placement",
-            "scale"
-          ],
-          "use_for": [
-            "in-use scene",
-            "scale verification"
-          ],
-          "notes": "Placeholder path for future real desk-edge usage photo."
-        }
-      ]
+      "matched_assets": []
     },
     "ai_trial_review_checklist": [
       "Product shape matches the reference product.",
@@ -2063,7 +1748,7 @@
     ],
     "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation, Do not change the tray into a drawer or shelf., Do not add extra compartments unless verified., Do not show heavy load-bearing use without evidence., Do not invent logos, certifications, or packaging claims.",
     "duration": 8,
-    "product_fidelity_warning": "Requires exact product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
+    "product_fidelity_warning": "Requires high product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
     "must_match_reference_product": true,
     "do_not_change_shape": true,
     "do_not_change_connectors_or_parts": true,

@@ -1,6 +1,6 @@
 {
   "run_id": "sample-4in1-charging-cable-001",
-  "created_at": "2026-06-24T03:39:20Z",
+  "created_at": "2026-06-24T07:39:39Z",
   "generator": "scripts/generate_production_run.py",
   "files": [
     "README.md",

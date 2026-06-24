@@ -26,7 +26,7 @@
       "review_status": "draft"
     },
     {
-      "shot_id": "one-cable-four-options-30s-s03",
+      "shot_id": "one-cable-four-options-30s-s04",
       "script_id": "one-cable-four-options-30s",
       "angle_id": "one-cable-four-options",
       "visual": "Connector close-up of charger side: exactly two connector heads, USB-A and USB-C, on one end of the soft pink cable.",
@@ -38,7 +38,31 @@
       "review_status": "draft"
     },
     {
-      "shot_id": "one-cable-four-options-30s-s04",
+      "shot_id": "one-cable-four-options-30s-s05",
+      "script_id": "one-cable-four-options-30s",
+      "angle_id": "one-cable-four-options",
+      "visual": "Real action shot: plug the device-side cable head into a phone charging port, showing the hand movement and final inserted state.",
+      "recommended_source": "real_shot",
+      "fallback_source": "real_shot",
+      "product_fidelity_required": "exact",
+      "deformation_risk": "high",
+      "source_decision_reason": "Plugging into phone is a high-risk product action and must be filmed with the real cable.",
+      "review_status": "draft"
+    },
+    {
+      "shot_id": "one-cable-four-options-30s-s06",
+      "script_id": "one-cable-four-options-30s",
+      "angle_id": "one-cable-four-options",
+      "visual": "Real action shot: plug the charger-side cable head into a wall charger or charger block, showing the hand movement and final inserted state.",
+      "recommended_source": "real_shot",
+      "fallback_source": "real_shot",
+      "product_fidelity_required": "exact",
+      "deformation_risk": "high",
+      "source_decision_reason": "Plugging into charger is a high-risk product action and must be filmed with the real cable.",
+      "review_status": "draft"
+    },
+    {
+      "shot_id": "one-cable-four-options-30s-s07",
       "script_id": "one-cable-four-options-30s",
       "angle_id": "one-cable-four-options",
       "visual": "Connector close-up of device side: exactly two connector heads, USB-C and Lightning, on the other end of the soft pink cable.",
@@ -50,7 +74,7 @@
       "review_status": "draft"
     },
     {
-      "shot_id": "one-cable-four-options-30s-s05",
+      "shot_id": "one-cable-four-options-30s-s08",
       "script_id": "one-cable-four-options-30s",
       "angle_id": "one-cable-four-options",
       "visual": "Hand manipulation showing connector split and connector merge states while keeping one cable body.",
@@ -62,7 +86,7 @@
       "review_status": "draft"
     },
     {
-      "shot_id": "one-cable-four-options-30s-s06",
+      "shot_id": "one-cable-four-options-30s-s09",
       "script_id": "one-cable-four-options-30s",
       "angle_id": "one-cable-four-options",
       "visual": "Breathing light effect or gradient light effect close-up on the soft pink cable without changing connector structure.",
@@ -70,7 +94,7 @@
       "fallback_source": "real_shot",
       "product_fidelity_required": "exact",
       "deformation_risk": "high",
-      "source_decision_reason": "Profile high-risk action matched: breathing light effect. AI can change connector count, connector type, split/merge state, cable count, or light state. Use real shot or high-risk verification and confirm connector count, connector type, cable count, split/merge state, and light effect.",
+      "source_decision_reason": "Profile high-risk action matched: breathing light effect. AI can change connector count, connector type, split/merge state, cable count, or light state. Use real shot or high-risk verification and confirm connector count, connector type, cable count, split/merge state, and light effect. Confirm light location, light color, light pattern, no whole-cable neon effect, no fake device lighting, and no impossible charging state.",
       "review_status": "draft"
     },
     {
@@ -98,7 +122,7 @@
       "review_status": "draft"
     },
     {
-      "shot_id": "travel-bag-cable-reset-30s-s03",
+      "shot_id": "travel-bag-cable-reset-30s-s04",
       "script_id": "travel-bag-cable-reset-30s",
       "angle_id": "travel-bag-cable-reset",
       "visual": "Connector close-up of charger side: exactly two connector heads, USB-A and USB-C, on one end of the soft pink cable.",
@@ -110,7 +134,31 @@
       "review_status": "draft"
     },
     {
-      "shot_id": "travel-bag-cable-reset-30s-s04",
+      "shot_id": "travel-bag-cable-reset-30s-s05",
+      "script_id": "travel-bag-cable-reset-30s",
+      "angle_id": "travel-bag-cable-reset",
+      "visual": "Real action shot: plug the device-side cable head into a phone charging port, showing the hand movement and final inserted state.",
+      "recommended_source": "real_shot",
+      "fallback_source": "real_shot",
+      "product_fidelity_required": "exact",
+      "deformation_risk": "high",
+      "source_decision_reason": "Plugging into phone is a high-risk product action and must be filmed with the real cable.",
+      "review_status": "draft"
+    },
+    {
+      "shot_id": "travel-bag-cable-reset-30s-s06",
+      "script_id": "travel-bag-cable-reset-30s",
+      "angle_id": "travel-bag-cable-reset",
+      "visual": "Real action shot: plug the charger-side cable head into a wall charger or charger block, showing the hand movement and final inserted state.",
+      "recommended_source": "real_shot",
+      "fallback_source": "real_shot",
+      "product_fidelity_required": "exact",
+      "deformation_risk": "high",
+      "source_decision_reason": "Plugging into charger is a high-risk product action and must be filmed with the real cable.",
+      "review_status": "draft"
+    },
+    {
+      "shot_id": "travel-bag-cable-reset-30s-s07",
       "script_id": "travel-bag-cable-reset-30s",
       "angle_id": "travel-bag-cable-reset",
       "visual": "Connector close-up of device side: exactly two connector heads, USB-C and Lightning, on the other end of the soft pink cable.",
@@ -122,7 +170,7 @@
       "review_status": "draft"
     },
     {
-      "shot_id": "travel-bag-cable-reset-30s-s05",
+      "shot_id": "travel-bag-cable-reset-30s-s08",
       "script_id": "travel-bag-cable-reset-30s",
       "angle_id": "travel-bag-cable-reset",
       "visual": "Hand manipulation showing connector split and connector merge states while keeping one cable body.",
@@ -134,7 +182,7 @@
       "review_status": "draft"
     },
     {
-      "shot_id": "travel-bag-cable-reset-30s-s06",
+      "shot_id": "travel-bag-cable-reset-30s-s09",
       "script_id": "travel-bag-cable-reset-30s",
       "angle_id": "travel-bag-cable-reset",
       "visual": "Breathing light effect or gradient light effect close-up on the soft pink cable without changing connector structure.",
@@ -142,7 +190,7 @@
       "fallback_source": "real_shot",
       "product_fidelity_required": "exact",
       "deformation_risk": "high",
-      "source_decision_reason": "Profile high-risk action matched: breathing light effect. AI can change connector count, connector type, split/merge state, cable count, or light state. Use real shot or high-risk verification and confirm connector count, connector type, cable count, split/merge state, and light effect.",
+      "source_decision_reason": "Profile high-risk action matched: breathing light effect. AI can change connector count, connector type, split/merge state, cable count, or light state. Use real shot or high-risk verification and confirm connector count, connector type, cable count, split/merge state, and light effect. Confirm light location, light color, light pattern, no whole-cable neon effect, no fake device lighting, and no impossible charging state.",
       "review_status": "draft"
     },
     {
@@ -170,7 +218,7 @@
       "review_status": "draft"
     },
     {
-      "shot_id": "connector-split-merge-proof-30s-s03",
+      "shot_id": "connector-split-merge-proof-30s-s04",
       "script_id": "connector-split-merge-proof-30s",
       "angle_id": "connector-split-merge-proof",
       "visual": "Connector close-up of charger side: exactly two connector heads, USB-A and USB-C, on one end of the soft pink cable.",
@@ -182,7 +230,31 @@
       "review_status": "draft"
     },
     {
-      "shot_id": "connector-split-merge-proof-30s-s04",
+      "shot_id": "connector-split-merge-proof-30s-s05",
+      "script_id": "connector-split-merge-proof-30s",
+      "angle_id": "connector-split-merge-proof",
+      "visual": "Real action shot: plug the device-side cable head into a phone charging port, showing the hand movement and final inserted state.",
+      "recommended_source": "real_shot",
+      "fallback_source": "real_shot",
+      "product_fidelity_required": "exact",
+      "deformation_risk": "high",
+      "source_decision_reason": "Plugging into phone is a high-risk product action and must be filmed with the real cable.",
+      "review_status": "draft"
+    },
+    {
+      "shot_id": "connector-split-merge-proof-30s-s06",
+      "script_id": "connector-split-merge-proof-30s",
+      "angle_id": "connector-split-merge-proof",
+      "visual": "Real action shot: plug the charger-side cable head into a wall charger or charger block, showing the hand movement and final inserted state.",
+      "recommended_source": "real_shot",
+      "fallback_source": "real_shot",
+      "product_fidelity_required": "exact",
+      "deformation_risk": "high",
+      "source_decision_reason": "Plugging into charger is a high-risk product action and must be filmed with the real cable.",
+      "review_status": "draft"
+    },
+    {
+      "shot_id": "connector-split-merge-proof-30s-s07",
       "script_id": "connector-split-merge-proof-30s",
       "angle_id": "connector-split-merge-proof",
       "visual": "Connector close-up of device side: exactly two connector heads, USB-C and Lightning, on the other end of the soft pink cable.",
@@ -194,7 +266,7 @@
       "review_status": "draft"
     },
     {
-      "shot_id": "connector-split-merge-proof-30s-s05",
+      "shot_id": "connector-split-merge-proof-30s-s08",
       "script_id": "connector-split-merge-proof-30s",
       "angle_id": "connector-split-merge-proof",
       "visual": "Hand manipulation showing connector split and connector merge states while keeping one cable body.",
@@ -206,7 +278,7 @@
       "review_status": "draft"
     },
     {
-      "shot_id": "connector-split-merge-proof-30s-s06",
+      "shot_id": "connector-split-merge-proof-30s-s09",
       "script_id": "connector-split-merge-proof-30s",
       "angle_id": "connector-split-merge-proof",
       "visual": "Breathing light effect or gradient light effect close-up on the soft pink cable without changing connector structure.",
@@ -214,7 +286,7 @@
       "fallback_source": "real_shot",
       "product_fidelity_required": "exact",
       "deformation_risk": "high",
-      "source_decision_reason": "Profile high-risk action matched: breathing light effect. AI can change connector count, connector type, split/merge state, cable count, or light state. Use real shot or high-risk verification and confirm connector count, connector type, cable count, split/merge state, and light effect.",
+      "source_decision_reason": "Profile high-risk action matched: breathing light effect. AI can change connector count, connector type, split/merge state, cable count, or light state. Use real shot or high-risk verification and confirm connector count, connector type, cable count, split/merge state, and light effect. Confirm light location, light color, light pattern, no whole-cable neon effect, no fake device lighting, and no impossible charging state.",
       "review_status": "draft"
     }
   ],
@@ -223,72 +295,108 @@
       "shot_id": "one-cable-four-options-15s-s05",
       "script_id": "one-cable-four-options-15s",
       "angle_id": "one-cable-four-options",
-      "visual": "Travel bag scene with one soft pink cable placed neatly in a pouch.",
-      "recommended_source": "ai_background_with_real_product",
-      "fallback_source": "product_photo_overlay",
+      "visual": "Static soft pink cable color and texture display in a travel pouch; cable ends stay out of frame.",
+      "recommended_source": "ai_trial",
+      "fallback_source": "real_shot",
       "product_fidelity_required": "high",
       "deformation_risk": "medium",
-      "source_decision_reason": "Profile allows AI lifestyle/background generation, but product structure should come from reference assets or product overlay.",
+      "source_decision_reason": "Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
       "review_status": "draft"
     },
     {
-      "shot_id": "one-cable-four-options-30s-s07",
+      "shot_id": "one-cable-four-options-30s-s03",
       "script_id": "one-cable-four-options-30s",
       "angle_id": "one-cable-four-options",
-      "visual": "Creator reaction or background scene holding the cable package area out of focus; do not show detailed connector facts.",
-      "recommended_source": "real_shot",
+      "visual": "Static soft pink cable color and texture display on a clean desk; cable ends stay out of frame and no charging action is shown.",
+      "recommended_source": "ai_trial",
       "fallback_source": "real_shot",
-      "product_fidelity_required": "exact",
-      "deformation_risk": "high",
-      "source_decision_reason": "Shot shows connector, split/merge, plug-in, or light-state details from the fidelity profile. AI can change connector count, connector type, split/merge state, cable count, or light state. Use real shot or high-risk verification and confirm connector count, connector type, cable count, split/merge state, and light effect.",
+      "product_fidelity_required": "high",
+      "deformation_risk": "medium",
+      "source_decision_reason": "Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
+      "review_status": "draft"
+    },
+    {
+      "shot_id": "one-cable-four-options-30s-s10",
+      "script_id": "one-cable-four-options-30s",
+      "angle_id": "one-cable-four-options",
+      "visual": "Creator reaction or background scene with phone and desk; no detailed product structure is visible.",
+      "recommended_source": "ai_background_with_real_product",
+      "fallback_source": "product_photo_overlay",
+      "product_fidelity_required": "low",
+      "deformation_risk": "low",
+      "source_decision_reason": "Reaction/background shot does not show detailed product structure or connector facts; AI can generate mood or person while avoiding fake buyer claims.",
       "review_status": "draft"
     },
     {
       "shot_id": "travel-bag-cable-reset-15s-s05",
       "script_id": "travel-bag-cable-reset-15s",
       "angle_id": "travel-bag-cable-reset",
-      "visual": "Travel bag scene with one soft pink cable placed neatly in a pouch.",
-      "recommended_source": "ai_background_with_real_product",
-      "fallback_source": "product_photo_overlay",
+      "visual": "Static soft pink cable color and texture display in a travel pouch; cable ends stay out of frame.",
+      "recommended_source": "ai_trial",
+      "fallback_source": "real_shot",
       "product_fidelity_required": "high",
       "deformation_risk": "medium",
-      "source_decision_reason": "Profile allows AI lifestyle/background generation, but product structure should come from reference assets or product overlay.",
+      "source_decision_reason": "Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
       "review_status": "draft"
     },
     {
-      "shot_id": "travel-bag-cable-reset-30s-s07",
+      "shot_id": "travel-bag-cable-reset-30s-s03",
       "script_id": "travel-bag-cable-reset-30s",
       "angle_id": "travel-bag-cable-reset",
-      "visual": "Creator reaction or background scene holding the cable package area out of focus; do not show detailed connector facts.",
-      "recommended_source": "real_shot",
+      "visual": "Static soft pink cable color and texture display on a clean desk; cable ends stay out of frame and no charging action is shown.",
+      "recommended_source": "ai_trial",
       "fallback_source": "real_shot",
-      "product_fidelity_required": "exact",
-      "deformation_risk": "high",
-      "source_decision_reason": "Shot shows connector, split/merge, plug-in, or light-state details from the fidelity profile. AI can change connector count, connector type, split/merge state, cable count, or light state. Use real shot or high-risk verification and confirm connector count, connector type, cable count, split/merge state, and light effect.",
+      "product_fidelity_required": "high",
+      "deformation_risk": "medium",
+      "source_decision_reason": "Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
+      "review_status": "draft"
+    },
+    {
+      "shot_id": "travel-bag-cable-reset-30s-s10",
+      "script_id": "travel-bag-cable-reset-30s",
+      "angle_id": "travel-bag-cable-reset",
+      "visual": "Creator reaction or background scene with phone and desk; no detailed product structure is visible.",
+      "recommended_source": "ai_background_with_real_product",
+      "fallback_source": "product_photo_overlay",
+      "product_fidelity_required": "low",
+      "deformation_risk": "low",
+      "source_decision_reason": "Reaction/background shot does not show detailed product structure or connector facts; AI can generate mood or person while avoiding fake buyer claims.",
       "review_status": "draft"
     },
     {
       "shot_id": "connector-split-merge-proof-15s-s05",
       "script_id": "connector-split-merge-proof-15s",
       "angle_id": "connector-split-merge-proof",
-      "visual": "Travel bag scene with one soft pink cable placed neatly in a pouch.",
-      "recommended_source": "ai_background_with_real_product",
-      "fallback_source": "product_photo_overlay",
+      "visual": "Static soft pink cable color and texture display in a travel pouch; cable ends stay out of frame.",
+      "recommended_source": "ai_trial",
+      "fallback_source": "real_shot",
       "product_fidelity_required": "high",
       "deformation_risk": "medium",
-      "source_decision_reason": "Profile allows AI lifestyle/background generation, but product structure should come from reference assets or product overlay.",
+      "source_decision_reason": "Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
       "review_status": "draft"
     },
     {
-      "shot_id": "connector-split-merge-proof-30s-s07",
+      "shot_id": "connector-split-merge-proof-30s-s03",
       "script_id": "connector-split-merge-proof-30s",
       "angle_id": "connector-split-merge-proof",
-      "visual": "Creator reaction or background scene holding the cable package area out of focus; do not show detailed connector facts.",
-      "recommended_source": "real_shot",
+      "visual": "Static soft pink cable color and texture display on a clean desk; cable ends stay out of frame and no charging action is shown.",
+      "recommended_source": "ai_trial",
       "fallback_source": "real_shot",
-      "product_fidelity_required": "exact",
-      "deformation_risk": "high",
-      "source_decision_reason": "Shot shows connector, split/merge, plug-in, or light-state details from the fidelity profile. AI can change connector count, connector type, split/merge state, cable count, or light state. Use real shot or high-risk verification and confirm connector count, connector type, cable count, split/merge state, and light effect.",
+      "product_fidelity_required": "high",
+      "deformation_risk": "medium",
+      "source_decision_reason": "Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
+      "review_status": "draft"
+    },
+    {
+      "shot_id": "connector-split-merge-proof-30s-s10",
+      "script_id": "connector-split-merge-proof-30s",
+      "angle_id": "connector-split-merge-proof",
+      "visual": "Creator reaction or background scene with phone and desk; no detailed product structure is visible.",
+      "recommended_source": "ai_background_with_real_product",
+      "fallback_source": "product_photo_overlay",
+      "product_fidelity_required": "low",
+      "deformation_risk": "low",
+      "source_decision_reason": "Reaction/background shot does not show detailed product structure or connector facts; AI can generate mood or person while avoiding fake buyer claims.",
       "review_status": "draft"
     }
   ],
@@ -440,7 +548,80 @@
       "review_status": "draft"
     }
   ],
-  "ai_trial_first": [],
+  "ai_trial_first": [
+    {
+      "shot_id": "one-cable-four-options-15s-s05",
+      "script_id": "one-cable-four-options-15s",
+      "angle_id": "one-cable-four-options",
+      "visual": "Static soft pink cable color and texture display in a travel pouch; cable ends stay out of frame.",
+      "recommended_source": "ai_trial",
+      "fallback_source": "real_shot",
+      "product_fidelity_required": "high",
+      "deformation_risk": "medium",
+      "source_decision_reason": "Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
+      "review_status": "draft"
+    },
+    {
+      "shot_id": "one-cable-four-options-30s-s03",
+      "script_id": "one-cable-four-options-30s",
+      "angle_id": "one-cable-four-options",
+      "visual": "Static soft pink cable color and texture display on a clean desk; cable ends stay out of frame and no charging action is shown.",
+      "recommended_source": "ai_trial",
+      "fallback_source": "real_shot",
+      "product_fidelity_required": "high",
+      "deformation_risk": "medium",
+      "source_decision_reason": "Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
+      "review_status": "draft"
+    },
+    {
+      "shot_id": "travel-bag-cable-reset-15s-s05",
+      "script_id": "travel-bag-cable-reset-15s",
+      "angle_id": "travel-bag-cable-reset",
+      "visual": "Static soft pink cable color and texture display in a travel pouch; cable ends stay out of frame.",
+      "recommended_source": "ai_trial",
+      "fallback_source": "real_shot",
+      "product_fidelity_required": "high",
+      "deformation_risk": "medium",
+      "source_decision_reason": "Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
+      "review_status": "draft"
+    },
+    {
+      "shot_id": "travel-bag-cable-reset-30s-s03",
+      "script_id": "travel-bag-cable-reset-30s",
+      "angle_id": "travel-bag-cable-reset",
+      "visual": "Static soft pink cable color and texture display on a clean desk; cable ends stay out of frame and no charging action is shown.",
+      "recommended_source": "ai_trial",
+      "fallback_source": "real_shot",
+      "product_fidelity_required": "high",
+      "deformation_risk": "medium",
+      "source_decision_reason": "Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
+      "review_status": "draft"
+    },
+    {
+      "shot_id": "connector-split-merge-proof-15s-s05",
+      "script_id": "connector-split-merge-proof-15s",
+      "angle_id": "connector-split-merge-proof",
+      "visual": "Static soft pink cable color and texture display in a travel pouch; cable ends stay out of frame.",
+      "recommended_source": "ai_trial",
+      "fallback_source": "real_shot",
+      "product_fidelity_required": "high",
+      "deformation_risk": "medium",
+      "source_decision_reason": "Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
+      "review_status": "draft"
+    },
+    {
+      "shot_id": "connector-split-merge-proof-30s-s03",
+      "script_id": "connector-split-merge-proof-30s",
+      "angle_id": "connector-split-merge-proof",
+      "visual": "Static soft pink cable color and texture display on a clean desk; cable ends stay out of frame and no charging action is shown.",
+      "recommended_source": "ai_trial",
+      "fallback_source": "real_shot",
+      "product_fidelity_required": "high",
+      "deformation_risk": "medium",
+      "source_decision_reason": "Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
+      "review_status": "draft"
+    }
+  ],
   "must_shoot_real": [
     {
       "shot_id": "one-cable-four-options-15s-s02",
@@ -467,7 +648,7 @@
       "review_status": "draft"
     },
     {
-      "shot_id": "one-cable-four-options-30s-s03",
+      "shot_id": "one-cable-four-options-30s-s04",
       "script_id": "one-cable-four-options-30s",
       "angle_id": "one-cable-four-options",
       "visual": "Connector close-up of charger side: exactly two connector heads, USB-A and USB-C, on one end of the soft pink cable.",
@@ -479,7 +660,31 @@
       "review_status": "draft"
     },
     {
-      "shot_id": "one-cable-four-options-30s-s04",
+      "shot_id": "one-cable-four-options-30s-s05",
+      "script_id": "one-cable-four-options-30s",
+      "angle_id": "one-cable-four-options",
+      "visual": "Real action shot: plug the device-side cable head into a phone charging port, showing the hand movement and final inserted state.",
+      "recommended_source": "real_shot",
+      "fallback_source": "real_shot",
+      "product_fidelity_required": "exact",
+      "deformation_risk": "high",
+      "source_decision_reason": "Plugging into phone is a high-risk product action and must be filmed with the real cable.",
+      "review_status": "draft"
+    },
+    {
+      "shot_id": "one-cable-four-options-30s-s06",
+      "script_id": "one-cable-four-options-30s",
+      "angle_id": "one-cable-four-options",
+      "visual": "Real action shot: plug the charger-side cable head into a wall charger or charger block, showing the hand movement and final inserted state.",
+      "recommended_source": "real_shot",
+      "fallback_source": "real_shot",
+      "product_fidelity_required": "exact",
+      "deformation_risk": "high",
+      "source_decision_reason": "Plugging into charger is a high-risk product action and must be filmed with the real cable.",
+      "review_status": "draft"
+    },
+    {
+      "shot_id": "one-cable-four-options-30s-s07",
       "script_id": "one-cable-four-options-30s",
       "angle_id": "one-cable-four-options",
       "visual": "Connector close-up of device side: exactly two connector heads, USB-C and Lightning, on the other end of the soft pink cable.",
@@ -491,7 +696,7 @@
       "review_status": "draft"
     },
     {
-      "shot_id": "one-cable-four-options-30s-s05",
+      "shot_id": "one-cable-four-options-30s-s08",
       "script_id": "one-cable-four-options-30s",
       "angle_id": "one-cable-four-options",
       "visual": "Hand manipulation showing connector split and connector merge states while keeping one cable body.",
@@ -503,7 +708,7 @@
       "review_status": "draft"
     },
     {
-      "shot_id": "one-cable-four-options-30s-s06",
+      "shot_id": "one-cable-four-options-30s-s09",
       "script_id": "one-cable-four-options-30s",
       "angle_id": "one-cable-four-options",
       "visual": "Breathing light effect or gradient light effect close-up on the soft pink cable without changing connector structure.",
@@ -511,19 +716,7 @@
       "fallback_source": "real_shot",
       "product_fidelity_required": "exact",
       "deformation_risk": "high",
-      "source_decision_reason": "Profile high-risk action matched: breathing light effect. AI can change connector count, connector type, split/merge state, cable count, or light state. Use real shot or high-risk verification and confirm connector count, connector type, cable count, split/merge state, and light effect.",
-      "review_status": "draft"
-    },
-    {
-      "shot_id": "one-cable-four-options-30s-s07",
-      "script_id": "one-cable-four-options-30s",
-      "angle_id": "one-cable-four-options",
-      "visual": "Creator reaction or background scene holding the cable package area out of focus; do not show detailed connector facts.",
-      "recommended_source": "real_shot",
-      "fallback_source": "real_shot",
-      "product_fidelity_required": "exact",
-      "deformation_risk": "high",
-      "source_decision_reason": "Shot shows connector, split/merge, plug-in, or light-state details from the fidelity profile. AI can change connector count, connector type, split/merge state, cable count, or light state. Use real shot or high-risk verification and confirm connector count, connector type, cable count, split/merge state, and light effect.",
+      "source_decision_reason": "Profile high-risk action matched: breathing light effect. AI can change connector count, connector type, split/merge state, cable count, or light state. Use real shot or high-risk verification and confirm connector count, connector type, cable count, split/merge state, and light effect. Confirm light location, light color, light pattern, no whole-cable neon effect, no fake device lighting, and no impossible charging state.",
       "review_status": "draft"
     },
     {
@@ -551,7 +744,7 @@
       "review_status": "draft"
     },
     {
-      "shot_id": "travel-bag-cable-reset-30s-s03",
+      "shot_id": "travel-bag-cable-reset-30s-s04",
       "script_id": "travel-bag-cable-reset-30s",
       "angle_id": "travel-bag-cable-reset",
       "visual": "Connector close-up of charger side: exactly two connector heads, USB-A and USB-C, on one end of the soft pink cable.",
@@ -563,7 +756,31 @@
       "review_status": "draft"
     },
     {
-      "shot_id": "travel-bag-cable-reset-30s-s04",
+      "shot_id": "travel-bag-cable-reset-30s-s05",
+      "script_id": "travel-bag-cable-reset-30s",
+      "angle_id": "travel-bag-cable-reset",
+      "visual": "Real action shot: plug the device-side cable head into a phone charging port, showing the hand movement and final inserted state.",
+      "recommended_source": "real_shot",
+      "fallback_source": "real_shot",
+      "product_fidelity_required": "exact",
+      "deformation_risk": "high",
+      "source_decision_reason": "Plugging into phone is a high-risk product action and must be filmed with the real cable.",
+      "review_status": "draft"
+    },
+    {
+      "shot_id": "travel-bag-cable-reset-30s-s06",
+      "script_id": "travel-bag-cable-reset-30s",
+      "angle_id": "travel-bag-cable-reset",
+      "visual": "Real action shot: plug the charger-side cable head into a wall charger or charger block, showing the hand movement and final inserted state.",
+      "recommended_source": "real_shot",
+      "fallback_source": "real_shot",
+      "product_fidelity_required": "exact",
+      "deformation_risk": "high",
+      "source_decision_reason": "Plugging into charger is a high-risk product action and must be filmed with the real cable.",
+      "review_status": "draft"
+    },
+    {
+      "shot_id": "travel-bag-cable-reset-30s-s07",
       "script_id": "travel-bag-cable-reset-30s",
       "angle_id": "travel-bag-cable-reset",
       "visual": "Connector close-up of device side: exactly two connector heads, USB-C and Lightning, on the other end of the soft pink cable.",
@@ -575,7 +792,7 @@
       "review_status": "draft"
     },
     {
-      "shot_id": "travel-bag-cable-reset-30s-s05",
+      "shot_id": "travel-bag-cable-reset-30s-s08",
       "script_id": "travel-bag-cable-reset-30s",
       "angle_id": "travel-bag-cable-reset",
       "visual": "Hand manipulation showing connector split and connector merge states while keeping one cable body.",
@@ -587,7 +804,7 @@
       "review_status": "draft"
     },
     {
-      "shot_id": "travel-bag-cable-reset-30s-s06",
+      "shot_id": "travel-bag-cable-reset-30s-s09",
       "script_id": "travel-bag-cable-reset-30s",
       "angle_id": "travel-bag-cable-reset",
       "visual": "Breathing light effect or gradient light effect close-up on the soft pink cable without changing connector structure.",
@@ -595,19 +812,7 @@
       "fallback_source": "real_shot",
       "product_fidelity_required": "exact",
       "deformation_risk": "high",
-      "source_decision_reason": "Profile high-risk action matched: breathing light effect. AI can change connector count, connector type, split/merge state, cable count, or light state. Use real shot or high-risk verification and confirm connector count, connector type, cable count, split/merge state, and light effect.",
-      "review_status": "draft"
-    },
-    {
-      "shot_id": "travel-bag-cable-reset-30s-s07",
-      "script_id": "travel-bag-cable-reset-30s",
-      "angle_id": "travel-bag-cable-reset",
-      "visual": "Creator reaction or background scene holding the cable package area out of focus; do not show detailed connector facts.",
-      "recommended_source": "real_shot",
-      "fallback_source": "real_shot",
-      "product_fidelity_required": "exact",
-      "deformation_risk": "high",
-      "source_decision_reason": "Shot shows connector, split/merge, plug-in, or light-state details from the fidelity profile. AI can change connector count, connector type, split/merge state, cable count, or light state. Use real shot or high-risk verification and confirm connector count, connector type, cable count, split/merge state, and light effect.",
+      "source_decision_reason": "Profile high-risk action matched: breathing light effect. AI can change connector count, connector type, split/merge state, cable count, or light state. Use real shot or high-risk verification and confirm connector count, connector type, cable count, split/merge state, and light effect. Confirm light location, light color, light pattern, no whole-cable neon effect, no fake device lighting, and no impossible charging state.",
       "review_status": "draft"
     },
     {
@@ -635,7 +840,7 @@
       "review_status": "draft"
     },
     {
-      "shot_id": "connector-split-merge-proof-30s-s03",
+      "shot_id": "connector-split-merge-proof-30s-s04",
       "script_id": "connector-split-merge-proof-30s",
       "angle_id": "connector-split-merge-proof",
       "visual": "Connector close-up of charger side: exactly two connector heads, USB-A and USB-C, on one end of the soft pink cable.",
@@ -647,7 +852,31 @@
       "review_status": "draft"
     },
     {
-      "shot_id": "connector-split-merge-proof-30s-s04",
+      "shot_id": "connector-split-merge-proof-30s-s05",
+      "script_id": "connector-split-merge-proof-30s",
+      "angle_id": "connector-split-merge-proof",
+      "visual": "Real action shot: plug the device-side cable head into a phone charging port, showing the hand movement and final inserted state.",
+      "recommended_source": "real_shot",
+      "fallback_source": "real_shot",
+      "product_fidelity_required": "exact",
+      "deformation_risk": "high",
+      "source_decision_reason": "Plugging into phone is a high-risk product action and must be filmed with the real cable.",
+      "review_status": "draft"
+    },
+    {
+      "shot_id": "connector-split-merge-proof-30s-s06",
+      "script_id": "connector-split-merge-proof-30s",
+      "angle_id": "connector-split-merge-proof",
+      "visual": "Real action shot: plug the charger-side cable head into a wall charger or charger block, showing the hand movement and final inserted state.",
+      "recommended_source": "real_shot",
+      "fallback_source": "real_shot",
+      "product_fidelity_required": "exact",
+      "deformation_risk": "high",
+      "source_decision_reason": "Plugging into charger is a high-risk product action and must be filmed with the real cable.",
+      "review_status": "draft"
+    },
+    {
+      "shot_id": "connector-split-merge-proof-30s-s07",
       "script_id": "connector-split-merge-proof-30s",
       "angle_id": "connector-split-merge-proof",
       "visual": "Connector close-up of device side: exactly two connector heads, USB-C and Lightning, on the other end of the soft pink cable.",
@@ -659,7 +888,7 @@
       "review_status": "draft"
     },
     {
-      "shot_id": "connector-split-merge-proof-30s-s05",
+      "shot_id": "connector-split-merge-proof-30s-s08",
       "script_id": "connector-split-merge-proof-30s",
       "angle_id": "connector-split-merge-proof",
       "visual": "Hand manipulation showing connector split and connector merge states while keeping one cable body.",
@@ -671,7 +900,7 @@
       "review_status": "draft"
     },
     {
-      "shot_id": "connector-split-merge-proof-30s-s06",
+      "shot_id": "connector-split-merge-proof-30s-s09",
       "script_id": "connector-split-merge-proof-30s",
       "angle_id": "connector-split-merge-proof",
       "visual": "Breathing light effect or gradient light effect close-up on the soft pink cable without changing connector structure.",
@@ -679,19 +908,7 @@
       "fallback_source": "real_shot",
       "product_fidelity_required": "exact",
       "deformation_risk": "high",
-      "source_decision_reason": "Profile high-risk action matched: breathing light effect. AI can change connector count, connector type, split/merge state, cable count, or light state. Use real shot or high-risk verification and confirm connector count, connector type, cable count, split/merge state, and light effect.",
-      "review_status": "draft"
-    },
-    {
-      "shot_id": "connector-split-merge-proof-30s-s07",
-      "script_id": "connector-split-merge-proof-30s",
-      "angle_id": "connector-split-merge-proof",
-      "visual": "Creator reaction or background scene holding the cable package area out of focus; do not show detailed connector facts.",
-      "recommended_source": "real_shot",
-      "fallback_source": "real_shot",
-      "product_fidelity_required": "exact",
-      "deformation_risk": "high",
-      "source_decision_reason": "Shot shows connector, split/merge, plug-in, or light-state details from the fidelity profile. AI can change connector count, connector type, split/merge state, cable count, or light state. Use real shot or high-risk verification and confirm connector count, connector type, cable count, split/merge state, and light effect.",
+      "source_decision_reason": "Profile high-risk action matched: breathing light effect. AI can change connector count, connector type, split/merge state, cable count, or light state. Use real shot or high-risk verification and confirm connector count, connector type, cable count, split/merge state, and light effect. Confirm light location, light color, light pattern, no whole-cable neon effect, no fake device lighting, and no impossible charging state.",
       "review_status": "draft"
     }
   ],
@@ -721,7 +938,31 @@
       "review_status": "draft"
     },
     {
+      "shot_id": "one-cable-four-options-15s-s05",
+      "script_id": "one-cable-four-options-15s",
+      "angle_id": "one-cable-four-options",
+      "visual": "Static soft pink cable color and texture display in a travel pouch; cable ends stay out of frame.",
+      "recommended_source": "ai_trial",
+      "fallback_source": "real_shot",
+      "product_fidelity_required": "high",
+      "deformation_risk": "medium",
+      "source_decision_reason": "Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
+      "review_status": "draft"
+    },
+    {
       "shot_id": "one-cable-four-options-30s-s03",
+      "script_id": "one-cable-four-options-30s",
+      "angle_id": "one-cable-four-options",
+      "visual": "Static soft pink cable color and texture display on a clean desk; cable ends stay out of frame and no charging action is shown.",
+      "recommended_source": "ai_trial",
+      "fallback_source": "real_shot",
+      "product_fidelity_required": "high",
+      "deformation_risk": "medium",
+      "source_decision_reason": "Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
+      "review_status": "draft"
+    },
+    {
+      "shot_id": "one-cable-four-options-30s-s04",
       "script_id": "one-cable-four-options-30s",
       "angle_id": "one-cable-four-options",
       "visual": "Connector close-up of charger side: exactly two connector heads, USB-A and USB-C, on one end of the soft pink cable.",
@@ -733,7 +974,31 @@
       "review_status": "draft"
     },
     {
-      "shot_id": "one-cable-four-options-30s-s04",
+      "shot_id": "one-cable-four-options-30s-s05",
+      "script_id": "one-cable-four-options-30s",
+      "angle_id": "one-cable-four-options",
+      "visual": "Real action shot: plug the device-side cable head into a phone charging port, showing the hand movement and final inserted state.",
+      "recommended_source": "real_shot",
+      "fallback_source": "real_shot",
+      "product_fidelity_required": "exact",
+      "deformation_risk": "high",
+      "source_decision_reason": "Plugging into phone is a high-risk product action and must be filmed with the real cable.",
+      "review_status": "draft"
+    },
+    {
+      "shot_id": "one-cable-four-options-30s-s06",
+      "script_id": "one-cable-four-options-30s",
+      "angle_id": "one-cable-four-options",
+      "visual": "Real action shot: plug the charger-side cable head into a wall charger or charger block, showing the hand movement and final inserted state.",
+      "recommended_source": "real_shot",
+      "fallback_source": "real_shot",
+      "product_fidelity_required": "exact",
+      "deformation_risk": "high",
+      "source_decision_reason": "Plugging into charger is a high-risk product action and must be filmed with the real cable.",
+      "review_status": "draft"
+    },
+    {
+      "shot_id": "one-cable-four-options-30s-s07",
       "script_id": "one-cable-four-options-30s",
       "angle_id": "one-cable-four-options",
       "visual": "Connector close-up of device side: exactly two connector heads, USB-C and Lightning, on the other end of the soft pink cable.",
@@ -745,7 +1010,7 @@
       "review_status": "draft"
     },
     {
-      "shot_id": "one-cable-four-options-30s-s05",
+      "shot_id": "one-cable-four-options-30s-s08",
       "script_id": "one-cable-four-options-30s",
       "angle_id": "one-cable-four-options",
       "visual": "Hand manipulation showing connector split and connector merge states while keeping one cable body.",
@@ -757,7 +1022,7 @@
       "review_status": "draft"
     },
     {
-      "shot_id": "one-cable-four-options-30s-s06",
+      "shot_id": "one-cable-four-options-30s-s09",
       "script_id": "one-cable-four-options-30s",
       "angle_id": "one-cable-four-options",
       "visual": "Breathing light effect or gradient light effect close-up on the soft pink cable without changing connector structure.",
@@ -765,19 +1030,7 @@
       "fallback_source": "real_shot",
       "product_fidelity_required": "exact",
       "deformation_risk": "high",
-      "source_decision_reason": "Profile high-risk action matched: breathing light effect. AI can change connector count, connector type, split/merge state, cable count, or light state. Use real shot or high-risk verification and confirm connector count, connector type, cable count, split/merge state, and light effect.",
-      "review_status": "draft"
-    },
-    {
-      "shot_id": "one-cable-four-options-30s-s07",
-      "script_id": "one-cable-four-options-30s",
-      "angle_id": "one-cable-four-options",
-      "visual": "Creator reaction or background scene holding the cable package area out of focus; do not show detailed connector facts.",
-      "recommended_source": "real_shot",
-      "fallback_source": "real_shot",
-      "product_fidelity_required": "exact",
-      "deformation_risk": "high",
-      "source_decision_reason": "Shot shows connector, split/merge, plug-in, or light-state details from the fidelity profile. AI can change connector count, connector type, split/merge state, cable count, or light state. Use real shot or high-risk verification and confirm connector count, connector type, cable count, split/merge state, and light effect.",
+      "source_decision_reason": "Profile high-risk action matched: breathing light effect. AI can change connector count, connector type, split/merge state, cable count, or light state. Use real shot or high-risk verification and confirm connector count, connector type, cable count, split/merge state, and light effect. Confirm light location, light color, light pattern, no whole-cable neon effect, no fake device lighting, and no impossible charging state.",
       "review_status": "draft"
     },
     {
@@ -805,7 +1058,31 @@
       "review_status": "draft"
     },
     {
+      "shot_id": "travel-bag-cable-reset-15s-s05",
+      "script_id": "travel-bag-cable-reset-15s",
+      "angle_id": "travel-bag-cable-reset",
+      "visual": "Static soft pink cable color and texture display in a travel pouch; cable ends stay out of frame.",
+      "recommended_source": "ai_trial",
+      "fallback_source": "real_shot",
+      "product_fidelity_required": "high",
+      "deformation_risk": "medium",
+      "source_decision_reason": "Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
+      "review_status": "draft"
+    },
+    {
       "shot_id": "travel-bag-cable-reset-30s-s03",
+      "script_id": "travel-bag-cable-reset-30s",
+      "angle_id": "travel-bag-cable-reset",
+      "visual": "Static soft pink cable color and texture display on a clean desk; cable ends stay out of frame and no charging action is shown.",
+      "recommended_source": "ai_trial",
+      "fallback_source": "real_shot",
+      "product_fidelity_required": "high",
+      "deformation_risk": "medium",
+      "source_decision_reason": "Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
+      "review_status": "draft"
+    },
+    {
+      "shot_id": "travel-bag-cable-reset-30s-s04",
       "script_id": "travel-bag-cable-reset-30s",
       "angle_id": "travel-bag-cable-reset",
       "visual": "Connector close-up of charger side: exactly two connector heads, USB-A and USB-C, on one end of the soft pink cable.",
@@ -817,7 +1094,31 @@
       "review_status": "draft"
     },
     {
-      "shot_id": "travel-bag-cable-reset-30s-s04",
+      "shot_id": "travel-bag-cable-reset-30s-s05",
+      "script_id": "travel-bag-cable-reset-30s",
+      "angle_id": "travel-bag-cable-reset",
+      "visual": "Real action shot: plug the device-side cable head into a phone charging port, showing the hand movement and final inserted state.",
+      "recommended_source": "real_shot",
+      "fallback_source": "real_shot",
+      "product_fidelity_required": "exact",
+      "deformation_risk": "high",
+      "source_decision_reason": "Plugging into phone is a high-risk product action and must be filmed with the real cable.",
+      "review_status": "draft"
+    },
+    {
+      "shot_id": "travel-bag-cable-reset-30s-s06",
+      "script_id": "travel-bag-cable-reset-30s",
+      "angle_id": "travel-bag-cable-reset",
+      "visual": "Real action shot: plug the charger-side cable head into a wall charger or charger block, showing the hand movement and final inserted state.",
+      "recommended_source": "real_shot",
+      "fallback_source": "real_shot",
+      "product_fidelity_required": "exact",
+      "deformation_risk": "high",
+      "source_decision_reason": "Plugging into charger is a high-risk product action and must be filmed with the real cable.",
+      "review_status": "draft"
+    },
+    {
+      "shot_id": "travel-bag-cable-reset-30s-s07",
       "script_id": "travel-bag-cable-reset-30s",
       "angle_id": "travel-bag-cable-reset",
       "visual": "Connector close-up of device side: exactly two connector heads, USB-C and Lightning, on the other end of the soft pink cable.",
@@ -829,7 +1130,7 @@
       "review_status": "draft"
     },
     {
-      "shot_id": "travel-bag-cable-reset-30s-s05",
+      "shot_id": "travel-bag-cable-reset-30s-s08",
       "script_id": "travel-bag-cable-reset-30s",
       "angle_id": "travel-bag-cable-reset",
       "visual": "Hand manipulation showing connector split and connector merge states while keeping one cable body.",
@@ -841,7 +1142,7 @@
       "review_status": "draft"
     },
     {
-      "shot_id": "travel-bag-cable-reset-30s-s06",
+      "shot_id": "travel-bag-cable-reset-30s-s09",
       "script_id": "travel-bag-cable-reset-30s",
       "angle_id": "travel-bag-cable-reset",
       "visual": "Breathing light effect or gradient light effect close-up on the soft pink cable without changing connector structure.",
@@ -849,19 +1150,7 @@
       "fallback_source": "real_shot",
       "product_fidelity_required": "exact",
       "deformation_risk": "high",
-      "source_decision_reason": "Profile high-risk action matched: breathing light effect. AI can change connector count, connector type, split/merge state, cable count, or light state. Use real shot or high-risk verification and confirm connector count, connector type, cable count, split/merge state, and light effect.",
-      "review_status": "draft"
-    },
-    {
-      "shot_id": "travel-bag-cable-reset-30s-s07",
-      "script_id": "travel-bag-cable-reset-30s",
-      "angle_id": "travel-bag-cable-reset",
-      "visual": "Creator reaction or background scene holding the cable package area out of focus; do not show detailed connector facts.",
-      "recommended_source": "real_shot",
-      "fallback_source": "real_shot",
-      "product_fidelity_required": "exact",
-      "deformation_risk": "high",
-      "source_decision_reason": "Shot shows connector, split/merge, plug-in, or light-state details from the fidelity profile. AI can change connector count, connector type, split/merge state, cable count, or light state. Use real shot or high-risk verification and confirm connector count, connector type, cable count, split/merge state, and light effect.",
+      "source_decision_reason": "Profile high-risk action matched: breathing light effect. AI can change connector count, connector type, split/merge state, cable count, or light state. Use real shot or high-risk verification and confirm connector count, connector type, cable count, split/merge state, and light effect. Confirm light location, light color, light pattern, no whole-cable neon effect, no fake device lighting, and no impossible charging state.",
       "review_status": "draft"
     },
     {
@@ -889,7 +1178,31 @@
       "review_status": "draft"
     },
     {
+      "shot_id": "connector-split-merge-proof-15s-s05",
+      "script_id": "connector-split-merge-proof-15s",
+      "angle_id": "connector-split-merge-proof",
+      "visual": "Static soft pink cable color and texture display in a travel pouch; cable ends stay out of frame.",
+      "recommended_source": "ai_trial",
+      "fallback_source": "real_shot",
+      "product_fidelity_required": "high",
+      "deformation_risk": "medium",
+      "source_decision_reason": "Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
+      "review_status": "draft"
+    },
+    {
       "shot_id": "connector-split-merge-proof-30s-s03",
+      "script_id": "connector-split-merge-proof-30s",
+      "angle_id": "connector-split-merge-proof",
+      "visual": "Static soft pink cable color and texture display on a clean desk; cable ends stay out of frame and no charging action is shown.",
+      "recommended_source": "ai_trial",
+      "fallback_source": "real_shot",
+      "product_fidelity_required": "high",
+      "deformation_risk": "medium",
+      "source_decision_reason": "Static or simple non-action product shot can be tried with AI first, but human review must reject product shape, color, scale, or material changes and fall back to real shot if needed.",
+      "review_status": "draft"
+    },
+    {
+      "shot_id": "connector-split-merge-proof-30s-s04",
       "script_id": "connector-split-merge-proof-30s",
       "angle_id": "connector-split-merge-proof",
       "visual": "Connector close-up of charger side: exactly two connector heads, USB-A and USB-C, on one end of the soft pink cable.",
@@ -901,7 +1214,31 @@
       "review_status": "draft"
     },
     {
-      "shot_id": "connector-split-merge-proof-30s-s04",
+      "shot_id": "connector-split-merge-proof-30s-s05",
+      "script_id": "connector-split-merge-proof-30s",
+      "angle_id": "connector-split-merge-proof",
+      "visual": "Real action shot: plug the device-side cable head into a phone charging port, showing the hand movement and final inserted state.",
+      "recommended_source": "real_shot",
+      "fallback_source": "real_shot",
+      "product_fidelity_required": "exact",
+      "deformation_risk": "high",
+      "source_decision_reason": "Plugging into phone is a high-risk product action and must be filmed with the real cable.",
+      "review_status": "draft"
+    },
+    {
+      "shot_id": "connector-split-merge-proof-30s-s06",
+      "script_id": "connector-split-merge-proof-30s",
+      "angle_id": "connector-split-merge-proof",
+      "visual": "Real action shot: plug the charger-side cable head into a wall charger or charger block, showing the hand movement and final inserted state.",
+      "recommended_source": "real_shot",
+      "fallback_source": "real_shot",
+      "product_fidelity_required": "exact",
+      "deformation_risk": "high",
+      "source_decision_reason": "Plugging into charger is a high-risk product action and must be filmed with the real cable.",
+      "review_status": "draft"
+    },
+    {
+      "shot_id": "connector-split-merge-proof-30s-s07",
       "script_id": "connector-split-merge-proof-30s",
       "angle_id": "connector-split-merge-proof",
       "visual": "Connector close-up of device side: exactly two connector heads, USB-C and Lightning, on the other end of the soft pink cable.",
@@ -913,7 +1250,7 @@
       "review_status": "draft"
     },
     {
-      "shot_id": "connector-split-merge-proof-30s-s05",
+      "shot_id": "connector-split-merge-proof-30s-s08",
       "script_id": "connector-split-merge-proof-30s",
       "angle_id": "connector-split-merge-proof",
       "visual": "Hand manipulation showing connector split and connector merge states while keeping one cable body.",
@@ -925,7 +1262,7 @@
       "review_status": "draft"
     },
     {
-      "shot_id": "connector-split-merge-proof-30s-s06",
+      "shot_id": "connector-split-merge-proof-30s-s09",
       "script_id": "connector-split-merge-proof-30s",
       "angle_id": "connector-split-merge-proof",
       "visual": "Breathing light effect or gradient light effect close-up on the soft pink cable without changing connector structure.",
@@ -933,19 +1270,7 @@
       "fallback_source": "real_shot",
       "product_fidelity_required": "exact",
       "deformation_risk": "high",
-      "source_decision_reason": "Profile high-risk action matched: breathing light effect. AI can change connector count, connector type, split/merge state, cable count, or light state. Use real shot or high-risk verification and confirm connector count, connector type, cable count, split/merge state, and light effect.",
-      "review_status": "draft"
-    },
-    {
-      "shot_id": "connector-split-merge-proof-30s-s07",
-      "script_id": "connector-split-merge-proof-30s",
-      "angle_id": "connector-split-merge-proof",
-      "visual": "Creator reaction or background scene holding the cable package area out of focus; do not show detailed connector facts.",
-      "recommended_source": "real_shot",
-      "fallback_source": "real_shot",
-      "product_fidelity_required": "exact",
-      "deformation_risk": "high",
-      "source_decision_reason": "Shot shows connector, split/merge, plug-in, or light-state details from the fidelity profile. AI can change connector count, connector type, split/merge state, cable count, or light state. Use real shot or high-risk verification and confirm connector count, connector type, cable count, split/merge state, and light effect.",
+      "source_decision_reason": "Profile high-risk action matched: breathing light effect. AI can change connector count, connector type, split/merge state, cable count, or light state. Use real shot or high-risk verification and confirm connector count, connector type, cable count, split/merge state, and light effect. Confirm light location, light color, light pattern, no whole-cable neon effect, no fake device lighting, and no impossible charging state.",
       "review_status": "draft"
     }
   ],
@@ -963,18 +1288,6 @@
       "review_status": "draft"
     },
     {
-      "shot_id": "one-cable-four-options-15s-s05",
-      "script_id": "one-cable-four-options-15s",
-      "angle_id": "one-cable-four-options",
-      "visual": "Travel bag scene with one soft pink cable placed neatly in a pouch.",
-      "recommended_source": "ai_background_with_real_product",
-      "fallback_source": "product_photo_overlay",
-      "product_fidelity_required": "high",
-      "deformation_risk": "medium",
-      "source_decision_reason": "Profile allows AI lifestyle/background generation, but product structure should come from reference assets or product overlay.",
-      "review_status": "draft"
-    },
-    {
       "shot_id": "one-cable-four-options-30s-s02",
       "script_id": "one-cable-four-options-30s",
       "angle_id": "one-cable-four-options",
@@ -984,6 +1297,18 @@
       "product_fidelity_required": "high",
       "deformation_risk": "medium",
       "source_decision_reason": "Profile allows AI lifestyle/background generation, but product structure should come from reference assets or product overlay.",
+      "review_status": "draft"
+    },
+    {
+      "shot_id": "one-cable-four-options-30s-s10",
+      "script_id": "one-cable-four-options-30s",
+      "angle_id": "one-cable-four-options",
+      "visual": "Creator reaction or background scene with phone and desk; no detailed product structure is visible.",
+      "recommended_source": "ai_background_with_real_product",
+      "fallback_source": "product_photo_overlay",
+      "product_fidelity_required": "low",
+      "deformation_risk": "low",
+      "source_decision_reason": "Reaction/background shot does not show detailed product structure or connector facts; AI can generate mood or person while avoiding fake buyer claims.",
       "review_status": "draft"
     },
     {
@@ -999,18 +1324,6 @@
       "review_status": "draft"
     },
     {
-      "shot_id": "travel-bag-cable-reset-15s-s05",
-      "script_id": "travel-bag-cable-reset-15s",
-      "angle_id": "travel-bag-cable-reset",
-      "visual": "Travel bag scene with one soft pink cable placed neatly in a pouch.",
-      "recommended_source": "ai_background_with_real_product",
-      "fallback_source": "product_photo_overlay",
-      "product_fidelity_required": "high",
-      "deformation_risk": "medium",
-      "source_decision_reason": "Profile allows AI lifestyle/background generation, but product structure should come from reference assets or product overlay.",
-      "review_status": "draft"
-    },
-    {
       "shot_id": "travel-bag-cable-reset-30s-s02",
       "script_id": "travel-bag-cable-reset-30s",
       "angle_id": "travel-bag-cable-reset",
@@ -1020,6 +1333,18 @@
       "product_fidelity_required": "high",
       "deformation_risk": "medium",
       "source_decision_reason": "Profile allows AI lifestyle/background generation, but product structure should come from reference assets or product overlay.",
+      "review_status": "draft"
+    },
+    {
+      "shot_id": "travel-bag-cable-reset-30s-s10",
+      "script_id": "travel-bag-cable-reset-30s",
+      "angle_id": "travel-bag-cable-reset",
+      "visual": "Creator reaction or background scene with phone and desk; no detailed product structure is visible.",
+      "recommended_source": "ai_background_with_real_product",
+      "fallback_source": "product_photo_overlay",
+      "product_fidelity_required": "low",
+      "deformation_risk": "low",
+      "source_decision_reason": "Reaction/background shot does not show detailed product structure or connector facts; AI can generate mood or person while avoiding fake buyer claims.",
       "review_status": "draft"
     },
     {
@@ -1035,18 +1360,6 @@
       "review_status": "draft"
     },
     {
-      "shot_id": "connector-split-merge-proof-15s-s05",
-      "script_id": "connector-split-merge-proof-15s",
-      "angle_id": "connector-split-merge-proof",
-      "visual": "Travel bag scene with one soft pink cable placed neatly in a pouch.",
-      "recommended_source": "ai_background_with_real_product",
-      "fallback_source": "product_photo_overlay",
-      "product_fidelity_required": "high",
-      "deformation_risk": "medium",
-      "source_decision_reason": "Profile allows AI lifestyle/background generation, but product structure should come from reference assets or product overlay.",
-      "review_status": "draft"
-    },
-    {
       "shot_id": "connector-split-merge-proof-30s-s02",
       "script_id": "connector-split-merge-proof-30s",
       "angle_id": "connector-split-merge-proof",
@@ -1056,6 +1369,18 @@
       "product_fidelity_required": "high",
       "deformation_risk": "medium",
       "source_decision_reason": "Profile allows AI lifestyle/background generation, but product structure should come from reference assets or product overlay.",
+      "review_status": "draft"
+    },
+    {
+      "shot_id": "connector-split-merge-proof-30s-s10",
+      "script_id": "connector-split-merge-proof-30s",
+      "angle_id": "connector-split-merge-proof",
+      "visual": "Creator reaction or background scene with phone and desk; no detailed product structure is visible.",
+      "recommended_source": "ai_background_with_real_product",
+      "fallback_source": "product_photo_overlay",
+      "product_fidelity_required": "low",
+      "deformation_risk": "low",
+      "source_decision_reason": "Reaction/background shot does not show detailed product structure or connector facts; AI can generate mood or person while avoiding fake buyer claims.",
       "review_status": "draft"
     }
   ],

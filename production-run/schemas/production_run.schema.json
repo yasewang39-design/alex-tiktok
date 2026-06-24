@@ -415,6 +415,7 @@
           "why_ai_can_deform",
           "why_real_or_fallback_needed",
           "product_fact_to_confirm",
+          "suggested_shooting_requirements",
           "review_status"
         ],
         "properties": {
@@ -451,6 +452,38 @@
           },
           "product_fact_to_confirm": {
             "type": "string"
+          },
+          "suggested_shooting_requirements": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "camera_angle",
+              "framing",
+              "action_to_capture",
+              "must_show",
+              "avoid",
+              "notes"
+            ],
+            "properties": {
+              "camera_angle": {
+                "type": "string"
+              },
+              "framing": {
+                "type": "string"
+              },
+              "action_to_capture": {
+                "type": "string"
+              },
+              "must_show": {
+                "type": "string"
+              },
+              "avoid": {
+                "type": "string"
+              },
+              "notes": {
+                "type": "string"
+              }
+            }
           },
           "product_fidelity_required": {
             "$ref": "#/$defs/product_fidelity_required"

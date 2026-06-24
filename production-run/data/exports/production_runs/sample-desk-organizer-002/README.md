@@ -17,6 +17,13 @@ The core risk is not AI use itself. The core risk is product deformation: wrong 
 
 Every storyboard shot has a `source_strategy`. AI-trial shots must pass human review before use. High deformation risk shots must have a real-shot fallback or be real-shot primary.
 
+## Review Scope
+
+`human_review_sheet.csv` uses `review_scope` to reduce review noise.
+
+- `content_review`: angle, hook, and script rows. Review claim safety, platform risk, authenticity, and first-3-second strength.
+- `product_fidelity_review`: shot, ai_prompt, and real_shot_item rows. Review product shape, connector side mapping, cable count, color, material, motion, light effect, reference asset usage, and fallback decisions.
+
 ## What This Step Does Not Judge
 
 - It does not evaluate copy quality.
