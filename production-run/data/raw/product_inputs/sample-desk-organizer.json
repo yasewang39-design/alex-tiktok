@@ -1,0 +1,80 @@
+{
+  "schema_version": "product_input.v1",
+  "product": {
+    "id": "sample-desk-organizer",
+    "name": "Foldable Desk Organizer Tray",
+    "category": "Home office organization",
+    "positioning": "A compact clip-on tray that keeps remotes, charging cables, and small desk items off the work surface.",
+    "source": {
+      "supplier_reference": "sample-only",
+      "source_note": "Synthetic fixture for workflow testing; not a supplier recommendation."
+    }
+  },
+  "market": {
+    "channel": "tiktok_shop_us",
+    "region": "US",
+    "currency": "USD",
+    "target_customer": "Remote workers, students, and small apartment shoppers with limited desk space."
+  },
+  "economics": {
+    "landed_cost": 5.2,
+    "target_price": 19.99,
+    "fulfillment_cost": 4.35,
+    "referral_fee_rate": 0.08,
+    "sample_cost": 8.0
+  },
+  "content": {
+    "audience": "People with small desks who want a less cluttered workspace.",
+    "primary_pain_points": [
+      "Cables and small items get buried during the workday.",
+      "Tiny desks have no spare surface area.",
+      "Small accessories are easy to knock onto the floor."
+    ],
+    "proof_points": [
+      "Clips to the desk edge.",
+      "Folds flat when not in use.",
+      "Raised lip helps keep small items from sliding off."
+    ],
+    "content_angles": [
+      {
+        "id": "messy-desk-reset",
+        "hook": "Your desk is not too small. The loose stuff just needs a home.",
+        "promise": "Show a quick before/after reset for a crowded work surface."
+      },
+      {
+        "id": "tiny-apartment-workspace",
+        "hook": "No drawer space? Use the edge of the desk.",
+        "promise": "Demonstrate how the tray creates a landing zone without adding furniture."
+      }
+    ],
+    "claim_guardrails": [
+      "Do not claim a verified weight capacity until it is measured.",
+      "Do not show laptops, monitors, or heavy objects placed on the tray.",
+      "Treat dimensions, material, and weight capacity as pending manual verification."
+    ]
+  },
+  "production": {
+    "format": "vertical_9_16",
+    "resolution": "1080x1920",
+    "duration_seconds": 30,
+    "language": "en-US",
+    "required_outputs": [
+      "production_run",
+      "brief"
+    ],
+    "asset_requirements": [
+      "Front product photo",
+      "Desk-edge installation shot",
+      "Before/after clutter comparison",
+      "Close-up of folding action"
+    ]
+  },
+  "review": {
+    "manual_review_required": true,
+    "review_notes": [
+      "Verify supplier dimensions and material before scripting exact claims.",
+      "Check TikTok Shop category, listing policy, and packaging constraints before launch.",
+      "Confirm the product can be shown safely without overstating load-bearing performance."
+    ]
+  }
+}

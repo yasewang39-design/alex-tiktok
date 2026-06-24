@@ -1,0 +1,257 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.tiktok-workspace/schemas/product_input.schema.json",
+  "title": "ProductInput",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "product",
+    "market",
+    "economics",
+    "content",
+    "production",
+    "review"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "product_input.v1"
+    },
+    "product": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "category",
+        "positioning",
+        "source"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "category": {
+          "type": "string",
+          "minLength": 1
+        },
+        "positioning": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "supplier_reference",
+            "source_note"
+          ],
+          "properties": {
+            "supplier_reference": {
+              "type": "string"
+            },
+            "source_note": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "market": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "channel",
+        "region",
+        "currency",
+        "target_customer"
+      ],
+      "properties": {
+        "channel": {
+          "type": "string",
+          "minLength": 1
+        },
+        "region": {
+          "type": "string",
+          "minLength": 1
+        },
+        "currency": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 3
+        },
+        "target_customer": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "economics": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "landed_cost",
+        "target_price",
+        "fulfillment_cost",
+        "referral_fee_rate",
+        "sample_cost"
+      ],
+      "properties": {
+        "landed_cost": {
+          "type": "number",
+          "minimum": 0
+        },
+        "target_price": {
+          "type": "number",
+          "minimum": 0
+        },
+        "fulfillment_cost": {
+          "type": "number",
+          "minimum": 0
+        },
+        "referral_fee_rate": {
+          "type": "number",
+          "minimum": 0
+        },
+        "sample_cost": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    },
+    "content": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "audience",
+        "primary_pain_points",
+        "proof_points",
+        "content_angles",
+        "claim_guardrails"
+      ],
+      "properties": {
+        "audience": {
+          "type": "string",
+          "minLength": 1
+        },
+        "primary_pain_points": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "proof_points": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "content_angles": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "hook",
+              "promise"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "hook": {
+                "type": "string",
+                "minLength": 1
+              },
+              "promise": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "claim_guardrails": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "production": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "format",
+        "resolution",
+        "duration_seconds",
+        "language",
+        "required_outputs",
+        "asset_requirements"
+      ],
+      "properties": {
+        "format": {
+          "type": "string",
+          "minLength": 1
+        },
+        "resolution": {
+          "type": "string",
+          "minLength": 1
+        },
+        "duration_seconds": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "language": {
+          "type": "string",
+          "minLength": 2
+        },
+        "required_outputs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "asset_requirements": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "manual_review_required",
+        "review_notes"
+      ],
+      "properties": {
+        "manual_review_required": {
+          "type": "boolean"
+        },
+        "review_notes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  }
+}

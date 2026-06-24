@@ -1,0 +1,19 @@
+{
+  "run_id": "sample-desk-organizer-001",
+  "created_at": "2026-06-24T02:22:06Z",
+  "generator": "scripts/generate_production_run.py",
+  "files": [
+    "README.md",
+    "production_run.json",
+    "run_manifest.json",
+    "brief.md",
+    "input/product_input.json"
+  ],
+  "directories": [
+    "input",
+    "assets/source",
+    "work",
+    "review",
+    "exports"
+  ]
+}

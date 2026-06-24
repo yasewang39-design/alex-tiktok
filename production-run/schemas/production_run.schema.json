@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.tiktok-workspace/schemas/production_run.schema.json",
+  "title": "ProductionRun",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "run_id",
+    "created_at",
+    "status",
+    "source",
+    "product",
+    "market",
+    "economics",
+    "output_directory",
+    "production_brief",
+    "manual_review",
+    "non_goals",
+    "next_actions"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "production_run.v1"
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "review_ready",
+        "approved",
+        "blocked"
+      ]
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "product_input_path",
+        "input_sha256"
+      ],
+      "properties": {
+        "product_input_path": {
+          "type": "string"
+        },
+        "input_sha256": {
+          "type": "string"
+        }
+      }
+    },
+    "product": {
+      "type": "object"
+    },
+    "market": {
+      "type": "object"
+    },
+    "economics": {
+      "type": "object"
+    },
+    "output_directory": {
+      "type": "object"
+    },
+    "production_brief": {
+      "type": "object"
+    },
+    "manual_review": {
+      "type": "object"
+    },
+    "non_goals": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "next_actions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

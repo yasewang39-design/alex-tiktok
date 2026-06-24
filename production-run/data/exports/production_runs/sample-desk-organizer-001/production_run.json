@@ -1,0 +1,148 @@
+{
+  "schema_version": "production_run.v1",
+  "run_id": "sample-desk-organizer-001",
+  "created_at": "2026-06-24T02:22:06Z",
+  "status": "draft",
+  "source": {
+    "product_input_path": "data/raw/product_inputs/sample-desk-organizer.json",
+    "input_sha256": "8849ac6ea9e9912a9d887b730bcfe7b7916edc71607fb762cc6fa17c1e5f2b91"
+  },
+  "product": {
+    "id": "sample-desk-organizer",
+    "name": "Foldable Desk Organizer Tray",
+    "category": "Home office organization",
+    "positioning": "A compact clip-on tray that keeps remotes, charging cables, and small desk items off the work surface.",
+    "source": {
+      "supplier_reference": "sample-only",
+      "source_note": "Synthetic fixture for workflow testing; not a supplier recommendation."
+    }
+  },
+  "market": {
+    "channel": "tiktok_shop_us",
+    "region": "US",
+    "currency": "USD",
+    "target_customer": "Remote workers, students, and small apartment shoppers with limited desk space."
+  },
+  "economics": {
+    "currency": "USD",
+    "landed_cost": 5.2,
+    "target_price": 19.99,
+    "fulfillment_cost": 4.35,
+    "referral_fee_rate": 0.08,
+    "sample_cost": 8.0,
+    "unit_margin_estimate": 8.84,
+    "margin_estimate_note": "Directional only. Verify fees, shipping, coupons, returns, and platform rules before use.",
+    "referral_fee_estimate": 1.6
+  },
+  "output_directory": {
+    "root": "data/exports/production_runs/sample-desk-organizer-001",
+    "directories": [
+      {
+        "path": "data/exports/production_runs/sample-desk-organizer-001/input",
+        "purpose": "Immutable copy of the product_input for this run."
+      },
+      {
+        "path": "data/exports/production_runs/sample-desk-organizer-001/assets/source",
+        "purpose": "Manual source assets for later phases."
+      },
+      {
+        "path": "data/exports/production_runs/sample-desk-organizer-001/work",
+        "purpose": "Intermediate drafts, prompts, and notes for later phases."
+      },
+      {
+        "path": "data/exports/production_runs/sample-desk-organizer-001/review",
+        "purpose": "Human review notes and approval records."
+      },
+      {
+        "path": "data/exports/production_runs/sample-desk-organizer-001/exports",
+        "purpose": "Final shareable artifacts created by later phases."
+      }
+    ],
+    "files": [
+      {
+        "path": "data/exports/production_runs/sample-desk-organizer-001/README.md",
+        "status": "generated"
+      },
+      {
+        "path": "data/exports/production_runs/sample-desk-organizer-001/production_run.json",
+        "status": "generated"
+      },
+      {
+        "path": "data/exports/production_runs/sample-desk-organizer-001/run_manifest.json",
+        "status": "generated"
+      },
+      {
+        "path": "data/exports/production_runs/sample-desk-organizer-001/brief.md",
+        "status": "generated"
+      },
+      {
+        "path": "data/exports/production_runs/sample-desk-organizer-001/input/product_input.json",
+        "status": "generated"
+      }
+    ]
+  },
+  "production_brief": {
+    "objective": "Create a local production planning package for Foldable Desk Organizer Tray.",
+    "audience": "People with small desks who want a less cluttered workspace.",
+    "target_customer": "Remote workers, students, and small apartment shoppers with limited desk space.",
+    "format": {
+      "aspect_ratio": "vertical_9_16",
+      "resolution": "1080x1920",
+      "duration_seconds": 30,
+      "language": "en-US"
+    },
+    "primary_angle": {
+      "id": "messy-desk-reset",
+      "hook": "Your desk is not too small. The loose stuff just needs a home.",
+      "promise": "Show a quick before/after reset for a crowded work surface."
+    },
+    "supporting_angles": [
+      {
+        "id": "tiny-apartment-workspace",
+        "hook": "No drawer space? Use the edge of the desk.",
+        "promise": "Demonstrate how the tray creates a landing zone without adding furniture."
+      }
+    ],
+    "pain_points": [
+      "Cables and small items get buried during the workday.",
+      "Tiny desks have no spare surface area.",
+      "Small accessories are easy to knock onto the floor."
+    ],
+    "proof_points": [
+      "Clips to the desk edge.",
+      "Folds flat when not in use.",
+      "Raised lip helps keep small items from sliding off."
+    ],
+    "claim_guardrails": [
+      "Do not claim a verified weight capacity until it is measured.",
+      "Do not show laptops, monitors, or heavy objects placed on the tray.",
+      "Treat dimensions, material, and weight capacity as pending manual verification."
+    ],
+    "asset_requirements": [
+      "Front product photo",
+      "Desk-edge installation shot",
+      "Before/after clutter comparison",
+      "Close-up of folding action"
+    ]
+  },
+  "manual_review": {
+    "required": true,
+    "status": "pending",
+    "checklist": [
+      "Verify supplier dimensions and material before scripting exact claims.",
+      "Check TikTok Shop category, listing policy, and packaging constraints before launch.",
+      "Confirm the product can be shown safely without overstating load-bearing performance."
+    ]
+  },
+  "non_goals": [
+    "No UI is generated.",
+    "No external API is called.",
+    "No video or image media is generated.",
+    "No automatic publishing or account action is performed."
+  ],
+  "next_actions": [
+    "Add real source assets under assets/source when approved.",
+    "Complete manual review in the review folder before later production steps.",
+    "Only add script, media, or publishing phases after explicit approval."
+  ]
+}
