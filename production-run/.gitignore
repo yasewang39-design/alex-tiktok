@@ -1,6 +1,7 @@
 # Keep real operator inputs local unless explicitly approved for commit.
 data/raw/product_inputs/*
 !data/raw/product_inputs/sample-desk-organizer.json
+!data/raw/product_inputs/sample-4in1-charging-cable.json
 
 # Keep real generated runs local by default. The sample run is versioned so the
 # scaffold has an inspectable closed-loop example.
@@ -10,3 +11,5 @@ data/exports/production_runs/*
 !data/exports/production_runs/sample-desk-organizer-001/**
 !data/exports/production_runs/sample-desk-organizer-002/
 !data/exports/production_runs/sample-desk-organizer-002/**
+!data/exports/production_runs/sample-4in1-charging-cable-001/
+!data/exports/production_runs/sample-4in1-charging-cable-001/**

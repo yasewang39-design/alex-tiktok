@@ -36,6 +36,15 @@ python scripts\generate_production_run.py `
   --force
 ```
 
+For the Product Fidelity First real-product sample:
+
+```powershell
+python scripts\generate_production_run.py `
+  --input data\raw\product_inputs\sample-4in1-charging-cable.json `
+  --run-id sample-4in1-charging-cable-001 `
+  --force
+```
+
 Run checks:
 
 ```powershell
@@ -50,6 +59,18 @@ python -m unittest discover -s tests
 The generator performs minimal required-field validation with Python standard
 library code. The schema files are the human-readable contract for future tools
 and stricter validators.
+
+`product_input.product_fidelity_profile` is required. It carries product facts
+that AI must not deform: critical visual features, connector or part rules,
+movable or stateful parts, accurate states, high-risk actions, material, color,
+scale, lighting, packaging constraints, forbidden visual errors, AI generation
+policy, and reference asset placeholders.
+
+`reference_assets.file_path` may point to placeholder paths in this step. The
+generator writes those paths into the run for planning, but does not read those
+files and does not fail if they do not exist. Later phases can replace them with
+real product photos, connector close-ups, packaging photos, demo videos, or
+product diagrams.
 
 ## Output Directory Standard
 
@@ -158,19 +179,24 @@ For every AI-trial output, manually check:
 - invented or implied features
 - whether fallback to real shot is needed
 
-This second step does not evaluate copy quality and does not evaluate whether a
-video will go viral. It only validates:
+This third step does not evaluate copy quality and does not evaluate whether a
+script will go viral. It does not generate video. It validates:
 
 - output structure stability
 - every shot has `source_strategy`
-- AI-trial shots have product fidelity review requirements
-- high deformation risk shots have fallback coverage
-- the review sheet can guide humans to reject AI results that deform the product
+- `product_fidelity_profile` influences `source_strategy`
+- `product_fidelity_profile.forbidden_visual_errors` are injected into JSON and
+  Markdown AI prompts
+- high deformation risk shots have real-shot or fallback coverage
+- `real_shot_list` explains why high-risk shots need real-world verification
+- `human_review_sheet.csv` can guide humans to reject AI results that deform the
+  product
 
 ## TODO
 
 - Add stricter schema validation if a dependency policy is approved.
-- Add real product intake examples from approved non-private exports.
+- Replace placeholder reference assets with real product photos, connector
+  close-ups, packaging photos, demo videos, or product diagrams when available.
 - Add a controlled review-status updater after the manual workflow is defined.
 - Add later production steps only after explicit approval: script drafting,
   asset mapping, video rendering, publishing package, or platform handoff.

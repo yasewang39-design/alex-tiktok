@@ -168,7 +168,7 @@
       "fallback_source": "product_photo_overlay",
       "product_fidelity_required": "high",
       "deformation_risk": "medium",
-      "source_decision_reason": "Lifestyle background can be AI-generated, but product identity must be constrained.",
+      "source_decision_reason": "Profile allows AI lifestyle/background generation, but product structure should come from reference assets or product overlay.",
       "review_status": "draft"
     },
     {
@@ -192,7 +192,7 @@
       "fallback_source": "product_photo_overlay",
       "product_fidelity_required": "high",
       "deformation_risk": "medium",
-      "source_decision_reason": "Lifestyle background can be AI-generated, but product identity must be constrained.",
+      "source_decision_reason": "Profile allows AI lifestyle/background generation, but product structure should come from reference assets or product overlay.",
       "review_status": "draft"
     },
     {
@@ -216,7 +216,7 @@
       "fallback_source": "product_photo_overlay",
       "product_fidelity_required": "high",
       "deformation_risk": "medium",
-      "source_decision_reason": "Lifestyle background can be AI-generated, but product identity must be constrained.",
+      "source_decision_reason": "Profile allows AI lifestyle/background generation, but product structure should come from reference assets or product overlay.",
       "review_status": "draft"
     }
   ],
@@ -340,7 +340,7 @@
       "fallback_source": "product_photo_overlay",
       "product_fidelity_required": "high",
       "deformation_risk": "medium",
-      "source_decision_reason": "AI may help with lifestyle context, but the product must come from reference assets.",
+      "source_decision_reason": "Profile allows AI lifestyle/background generation, but product structure should come from reference assets or product overlay.",
       "review_status": "draft"
     },
     {
@@ -352,7 +352,7 @@
       "fallback_source": "product_photo_overlay",
       "product_fidelity_required": "high",
       "deformation_risk": "medium",
-      "source_decision_reason": "AI may help with lifestyle context, but the product must come from reference assets.",
+      "source_decision_reason": "Profile allows AI lifestyle/background generation, but product structure should come from reference assets or product overlay.",
       "review_status": "draft"
     },
     {
@@ -364,7 +364,7 @@
       "fallback_source": "product_photo_overlay",
       "product_fidelity_required": "high",
       "deformation_risk": "medium",
-      "source_decision_reason": "AI may help with lifestyle context, but the product must come from reference assets.",
+      "source_decision_reason": "Profile allows AI lifestyle/background generation, but product structure should come from reference assets or product overlay.",
       "review_status": "draft"
     }
   ],
@@ -672,7 +672,7 @@
       "fallback_source": "product_photo_overlay",
       "product_fidelity_required": "high",
       "deformation_risk": "medium",
-      "source_decision_reason": "AI may help with lifestyle context, but the product must come from reference assets.",
+      "source_decision_reason": "Profile allows AI lifestyle/background generation, but product structure should come from reference assets or product overlay.",
       "review_status": "draft"
     },
     {
@@ -696,7 +696,7 @@
       "fallback_source": "product_photo_overlay",
       "product_fidelity_required": "high",
       "deformation_risk": "medium",
-      "source_decision_reason": "Lifestyle background can be AI-generated, but product identity must be constrained.",
+      "source_decision_reason": "Profile allows AI lifestyle/background generation, but product structure should come from reference assets or product overlay.",
       "review_status": "draft"
     },
     {
@@ -708,7 +708,7 @@
       "fallback_source": "product_photo_overlay",
       "product_fidelity_required": "high",
       "deformation_risk": "medium",
-      "source_decision_reason": "AI may help with lifestyle context, but the product must come from reference assets.",
+      "source_decision_reason": "Profile allows AI lifestyle/background generation, but product structure should come from reference assets or product overlay.",
       "review_status": "draft"
     },
     {
@@ -732,7 +732,7 @@
       "fallback_source": "product_photo_overlay",
       "product_fidelity_required": "high",
       "deformation_risk": "medium",
-      "source_decision_reason": "Lifestyle background can be AI-generated, but product identity must be constrained.",
+      "source_decision_reason": "Profile allows AI lifestyle/background generation, but product structure should come from reference assets or product overlay.",
       "review_status": "draft"
     },
     {
@@ -744,7 +744,7 @@
       "fallback_source": "product_photo_overlay",
       "product_fidelity_required": "high",
       "deformation_risk": "medium",
-      "source_decision_reason": "AI may help with lifestyle context, but the product must come from reference assets.",
+      "source_decision_reason": "Profile allows AI lifestyle/background generation, but product structure should come from reference assets or product overlay.",
       "review_status": "draft"
     },
     {
@@ -768,7 +768,7 @@
       "fallback_source": "product_photo_overlay",
       "product_fidelity_required": "high",
       "deformation_risk": "medium",
-      "source_decision_reason": "Lifestyle background can be AI-generated, but product identity must be constrained.",
+      "source_decision_reason": "Profile allows AI lifestyle/background generation, but product structure should come from reference assets or product overlay.",
       "review_status": "draft"
     }
   ],

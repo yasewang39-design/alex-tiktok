@@ -1,0 +1,68 @@
+[
+  {
+    "script_id": "one-cable-four-options-15s",
+    "angle_id": "one-cable-four-options",
+    "duration_seconds": 15,
+    "opening": "Start with a cramped desk moment and one clear visual problem.",
+    "problem": "Carrying separate charging cables for different ports gets messy.",
+    "demo": "Show the tray placed at the desk edge, then show small items moved into it.",
+    "proof_or_reason": "Use only visible proof: cleaner surface, raised lip, and fold-flat storage if verified by real product reference.",
+    "cta": "Invite the viewer to check the product only after the visual use case is clear.",
+    "review_status": "draft"
+  },
+  {
+    "script_id": "one-cable-four-options-30s",
+    "angle_id": "one-cable-four-options",
+    "duration_seconds": 30,
+    "opening": "Start with a cramped desk moment and one clear visual problem.",
+    "problem": "Carrying separate charging cables for different ports gets messy.",
+    "demo": "Show the tray placed at the desk edge, then show small items moved into it.",
+    "proof_or_reason": "Use only visible proof: cleaner surface, raised lip, and fold-flat storage if verified by real product reference.",
+    "cta": "Invite the viewer to check the product only after the visual use case is clear.",
+    "review_status": "draft"
+  },
+  {
+    "script_id": "travel-bag-cable-reset-15s",
+    "angle_id": "travel-bag-cable-reset",
+    "duration_seconds": 15,
+    "opening": "Start with a cramped desk moment and one clear visual problem.",
+    "problem": "It is easy to grab the wrong cable when traveling.",
+    "demo": "Show the tray placed at the desk edge, then show small items moved into it.",
+    "proof_or_reason": "Use only visible proof: cleaner surface, raised lip, and fold-flat storage if verified by real product reference.",
+    "cta": "Invite the viewer to check the product only after the visual use case is clear.",
+    "review_status": "draft"
+  },
+  {
+    "script_id": "travel-bag-cable-reset-30s",
+    "angle_id": "travel-bag-cable-reset",
+    "duration_seconds": 30,
+    "opening": "Start with a cramped desk moment and one clear visual problem.",
+    "problem": "It is easy to grab the wrong cable when traveling.",
+    "demo": "Show the tray placed at the desk edge, then show small items moved into it.",
+    "proof_or_reason": "Use only visible proof: cleaner surface, raised lip, and fold-flat storage if verified by real product reference.",
+    "cta": "Invite the viewer to check the product only after the visual use case is clear.",
+    "review_status": "draft"
+  },
+  {
+    "script_id": "connector-split-merge-proof-15s",
+    "angle_id": "connector-split-merge-proof",
+    "duration_seconds": 15,
+    "opening": "Start with a cramped desk moment and one clear visual problem.",
+    "problem": "Cheap AI-looking product videos can make connector details look untrustworthy.",
+    "demo": "Show the tray placed at the desk edge, then show small items moved into it.",
+    "proof_or_reason": "Use only visible proof: cleaner surface, raised lip, and fold-flat storage if verified by real product reference.",
+    "cta": "Invite the viewer to check the product only after the visual use case is clear.",
+    "review_status": "draft"
+  },
+  {
+    "script_id": "connector-split-merge-proof-30s",
+    "angle_id": "connector-split-merge-proof",
+    "duration_seconds": 30,
+    "opening": "Start with a cramped desk moment and one clear visual problem.",
+    "problem": "Cheap AI-looking product videos can make connector details look untrustworthy.",
+    "demo": "Show the tray placed at the desk edge, then show small items moved into it.",
+    "proof_or_reason": "Use only visible proof: cleaner surface, raised lip, and fold-flat storage if verified by real product reference.",
+    "cta": "Invite the viewer to check the product only after the visual use case is clear.",
+    "review_status": "draft"
+  }
+]

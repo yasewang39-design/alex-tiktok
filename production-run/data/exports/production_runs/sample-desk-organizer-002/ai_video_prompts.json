@@ -5,7 +5,7 @@
     "script_id": "messy-desk-reset-15s",
     "angle_id": "messy-desk-reset",
     "recommended_source": "ai_generated_ok",
-    "subject": "Small desk clutter moment",
+    "subject": "TikTok UGC context moment without product detail",
     "scene": "Messy small desk with cables, remotes, and tiny items competing for space.",
     "camera": "Vertical 9:16 mobile UGC framing, natural handheld feel, product kept readable when visible.",
     "action": "Your desk may not be too small.",
@@ -15,9 +15,19 @@
       "Do not change the product shape, edge profile, proportions, connectors, parts, color, or material.",
       "Do not invent logos, packaging text, ratings, certifications, claims, or brand names.",
       "Do not show medical, financial, safety, or performance claims.",
-      "Do not imitate copyrighted styles or celebrity faces."
+      "Do not imitate copyrighted styles or celebrity faces.",
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
     ],
-    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation",
+    "forbidden_visual_errors": [
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
+    ],
+    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation, Do not change the tray into a drawer or shelf., Do not add extra compartments unless verified., Do not show heavy load-bearing use without evidence., Do not invent logos, certifications, or packaging claims.",
     "duration": 3,
     "product_fidelity_warning": "Requires none product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
     "must_match_reference_product": false,
@@ -27,9 +37,45 @@
     "human_review_required": true,
     "reference_assets": {
       "required_product_reference": false,
-      "preferred_reference_views": [],
+      "preferred_reference_views": [
+        "front",
+        "in_use"
+      ],
       "reference_notes": "No product reference is required because the shot does not carry product facts.",
-      "product_overlay_allowed": false
+      "product_overlay_allowed": false,
+      "matched_assets": [
+        {
+          "asset_id": "desk-organizer-front-placeholder",
+          "asset_type": "product_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-front.jpg",
+          "view": "front",
+          "shows": [
+            "tray body",
+            "raised lip"
+          ],
+          "use_for": [
+            "product close-up",
+            "product overlay",
+            "shape verification"
+          ],
+          "notes": "Placeholder path for future real front product photo."
+        },
+        {
+          "asset_id": "desk-organizer-in-use-placeholder",
+          "asset_type": "in_hand_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-in-use.jpg",
+          "view": "in_use",
+          "shows": [
+            "desk-edge placement",
+            "scale"
+          ],
+          "use_for": [
+            "in-use scene",
+            "scale verification"
+          ],
+          "notes": "Placeholder path for future real desk-edge usage photo."
+        }
+      ]
     },
     "ai_trial_review_checklist": [
       "Product shape matches the reference product.",
@@ -51,7 +97,7 @@
     "script_id": "messy-desk-reset-15s",
     "angle_id": "messy-desk-reset",
     "recommended_source": "ai_background_with_real_product",
-    "subject": "Foldable desk organizer tray and a small desk workspace",
+    "subject": "Foldable Desk Organizer Tray and a realistic TikTok UGC scene",
     "scene": "Clean lifestyle desk background with the real product reference kept as the visible desk-edge subject.",
     "camera": "Vertical 9:16 mobile UGC framing, natural handheld feel, product kept readable when visible.",
     "action": "The loose stuff just needs a place to land.",
@@ -61,9 +107,19 @@
       "Do not change the product shape, edge profile, proportions, connectors, parts, color, or material.",
       "Do not invent logos, packaging text, ratings, certifications, claims, or brand names.",
       "Do not show medical, financial, safety, or performance claims.",
-      "Do not imitate copyrighted styles or celebrity faces."
+      "Do not imitate copyrighted styles or celebrity faces.",
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
     ],
-    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation",
+    "forbidden_visual_errors": [
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
+    ],
+    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation, Do not change the tray into a drawer or shelf., Do not add extra compartments unless verified., Do not show heavy load-bearing use without evidence., Do not invent logos, certifications, or packaging claims.",
     "duration": 3,
     "product_fidelity_warning": "Requires high product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
     "must_match_reference_product": true,
@@ -78,7 +134,40 @@
         "in_use"
       ],
       "reference_notes": "Use real product reference assets to preserve product shape, parts, color, material, and scale.",
-      "product_overlay_allowed": true
+      "product_overlay_allowed": true,
+      "matched_assets": [
+        {
+          "asset_id": "desk-organizer-front-placeholder",
+          "asset_type": "product_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-front.jpg",
+          "view": "front",
+          "shows": [
+            "tray body",
+            "raised lip"
+          ],
+          "use_for": [
+            "product close-up",
+            "product overlay",
+            "shape verification"
+          ],
+          "notes": "Placeholder path for future real front product photo."
+        },
+        {
+          "asset_id": "desk-organizer-in-use-placeholder",
+          "asset_type": "in_hand_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-in-use.jpg",
+          "view": "in_use",
+          "shows": [
+            "desk-edge placement",
+            "scale"
+          ],
+          "use_for": [
+            "in-use scene",
+            "scale verification"
+          ],
+          "notes": "Placeholder path for future real desk-edge usage photo."
+        }
+      ]
     },
     "ai_trial_review_checklist": [
       "Product shape matches the reference product.",
@@ -100,7 +189,7 @@
     "script_id": "messy-desk-reset-15s",
     "angle_id": "messy-desk-reset",
     "recommended_source": "ai_trial",
-    "subject": "Foldable desk organizer tray and a small desk workspace",
+    "subject": "Foldable Desk Organizer Tray and a realistic TikTok UGC scene",
     "scene": "Static close-up of the raised lip and surface texture with no moving parts.",
     "camera": "Vertical 9:16 mobile UGC framing, natural handheld feel, product kept readable when visible.",
     "action": "The raised edge helps keep small items from sliding off.",
@@ -110,9 +199,19 @@
       "Do not change the product shape, edge profile, proportions, connectors, parts, color, or material.",
       "Do not invent logos, packaging text, ratings, certifications, claims, or brand names.",
       "Do not show medical, financial, safety, or performance claims.",
-      "Do not imitate copyrighted styles or celebrity faces."
+      "Do not imitate copyrighted styles or celebrity faces.",
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
     ],
-    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation",
+    "forbidden_visual_errors": [
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
+    ],
+    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation, Do not change the tray into a drawer or shelf., Do not add extra compartments unless verified., Do not show heavy load-bearing use without evidence., Do not invent logos, certifications, or packaging claims.",
     "duration": 3,
     "product_fidelity_warning": "Requires exact product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
     "must_match_reference_product": true,
@@ -129,7 +228,40 @@
         "in_use"
       ],
       "reference_notes": "Use real product reference assets to preserve product shape, parts, color, material, and scale.",
-      "product_overlay_allowed": false
+      "product_overlay_allowed": false,
+      "matched_assets": [
+        {
+          "asset_id": "desk-organizer-front-placeholder",
+          "asset_type": "product_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-front.jpg",
+          "view": "front",
+          "shows": [
+            "tray body",
+            "raised lip"
+          ],
+          "use_for": [
+            "product close-up",
+            "product overlay",
+            "shape verification"
+          ],
+          "notes": "Placeholder path for future real front product photo."
+        },
+        {
+          "asset_id": "desk-organizer-in-use-placeholder",
+          "asset_type": "in_hand_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-in-use.jpg",
+          "view": "in_use",
+          "shows": [
+            "desk-edge placement",
+            "scale"
+          ],
+          "use_for": [
+            "in-use scene",
+            "scale verification"
+          ],
+          "notes": "Placeholder path for future real desk-edge usage photo."
+        }
+      ]
     },
     "ai_trial_review_checklist": [
       "Product shape matches the reference product.",
@@ -151,7 +283,7 @@
     "script_id": "messy-desk-reset-15s",
     "angle_id": "messy-desk-reset",
     "recommended_source": "ai_background_with_real_product",
-    "subject": "Foldable desk organizer tray and a small desk workspace",
+    "subject": "Foldable Desk Organizer Tray and a realistic TikTok UGC scene",
     "scene": "Final clean desk with real product visible as the organizing tray.",
     "camera": "Vertical 9:16 mobile UGC framing, natural handheld feel, product kept readable when visible.",
     "action": "Use the edge space you already have.",
@@ -161,9 +293,19 @@
       "Do not change the product shape, edge profile, proportions, connectors, parts, color, or material.",
       "Do not invent logos, packaging text, ratings, certifications, claims, or brand names.",
       "Do not show medical, financial, safety, or performance claims.",
-      "Do not imitate copyrighted styles or celebrity faces."
+      "Do not imitate copyrighted styles or celebrity faces.",
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
     ],
-    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation",
+    "forbidden_visual_errors": [
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
+    ],
+    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation, Do not change the tray into a drawer or shelf., Do not add extra compartments unless verified., Do not show heavy load-bearing use without evidence., Do not invent logos, certifications, or packaging claims.",
     "duration": 2,
     "product_fidelity_warning": "Requires high product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
     "must_match_reference_product": true,
@@ -178,7 +320,40 @@
         "in_use"
       ],
       "reference_notes": "Use real product reference assets to preserve product shape, parts, color, material, and scale.",
-      "product_overlay_allowed": true
+      "product_overlay_allowed": true,
+      "matched_assets": [
+        {
+          "asset_id": "desk-organizer-front-placeholder",
+          "asset_type": "product_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-front.jpg",
+          "view": "front",
+          "shows": [
+            "tray body",
+            "raised lip"
+          ],
+          "use_for": [
+            "product close-up",
+            "product overlay",
+            "shape verification"
+          ],
+          "notes": "Placeholder path for future real front product photo."
+        },
+        {
+          "asset_id": "desk-organizer-in-use-placeholder",
+          "asset_type": "in_hand_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-in-use.jpg",
+          "view": "in_use",
+          "shows": [
+            "desk-edge placement",
+            "scale"
+          ],
+          "use_for": [
+            "in-use scene",
+            "scale verification"
+          ],
+          "notes": "Placeholder path for future real desk-edge usage photo."
+        }
+      ]
     },
     "ai_trial_review_checklist": [
       "Product shape matches the reference product.",
@@ -200,7 +375,7 @@
     "script_id": "messy-desk-reset-30s",
     "angle_id": "messy-desk-reset",
     "recommended_source": "ai_generated_ok",
-    "subject": "Small desk clutter moment",
+    "subject": "TikTok UGC context moment without product detail",
     "scene": "Fast sequence of cluttered desk moments before the product appears.",
     "camera": "Vertical 9:16 mobile UGC framing, natural handheld feel, product kept readable when visible.",
     "action": "This is what a tiny desk looks like after one busy morning.",
@@ -210,9 +385,19 @@
       "Do not change the product shape, edge profile, proportions, connectors, parts, color, or material.",
       "Do not invent logos, packaging text, ratings, certifications, claims, or brand names.",
       "Do not show medical, financial, safety, or performance claims.",
-      "Do not imitate copyrighted styles or celebrity faces."
+      "Do not imitate copyrighted styles or celebrity faces.",
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
     ],
-    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation",
+    "forbidden_visual_errors": [
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
+    ],
+    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation, Do not change the tray into a drawer or shelf., Do not add extra compartments unless verified., Do not show heavy load-bearing use without evidence., Do not invent logos, certifications, or packaging claims.",
     "duration": 3,
     "product_fidelity_warning": "Requires none product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
     "must_match_reference_product": false,
@@ -222,9 +407,45 @@
     "human_review_required": true,
     "reference_assets": {
       "required_product_reference": false,
-      "preferred_reference_views": [],
+      "preferred_reference_views": [
+        "front",
+        "in_use"
+      ],
       "reference_notes": "No product reference is required because the shot does not carry product facts.",
-      "product_overlay_allowed": false
+      "product_overlay_allowed": false,
+      "matched_assets": [
+        {
+          "asset_id": "desk-organizer-front-placeholder",
+          "asset_type": "product_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-front.jpg",
+          "view": "front",
+          "shows": [
+            "tray body",
+            "raised lip"
+          ],
+          "use_for": [
+            "product close-up",
+            "product overlay",
+            "shape verification"
+          ],
+          "notes": "Placeholder path for future real front product photo."
+        },
+        {
+          "asset_id": "desk-organizer-in-use-placeholder",
+          "asset_type": "in_hand_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-in-use.jpg",
+          "view": "in_use",
+          "shows": [
+            "desk-edge placement",
+            "scale"
+          ],
+          "use_for": [
+            "in-use scene",
+            "scale verification"
+          ],
+          "notes": "Placeholder path for future real desk-edge usage photo."
+        }
+      ]
     },
     "ai_trial_review_checklist": [
       "Product shape matches the reference product.",
@@ -246,7 +467,7 @@
     "script_id": "messy-desk-reset-30s",
     "angle_id": "messy-desk-reset",
     "recommended_source": "ai_generated_ok",
-    "subject": "Small desk clutter moment",
+    "subject": "TikTok UGC context moment without product detail",
     "scene": "User reaches for a cable or remote and bumps other small items on the crowded desk.",
     "camera": "Vertical 9:16 mobile UGC framing, natural handheld feel, product kept readable when visible.",
     "action": "The problem is not the laptop. It is all the tiny stuff with nowhere to go.",
@@ -256,9 +477,19 @@
       "Do not change the product shape, edge profile, proportions, connectors, parts, color, or material.",
       "Do not invent logos, packaging text, ratings, certifications, claims, or brand names.",
       "Do not show medical, financial, safety, or performance claims.",
-      "Do not imitate copyrighted styles or celebrity faces."
+      "Do not imitate copyrighted styles or celebrity faces.",
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
     ],
-    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation",
+    "forbidden_visual_errors": [
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
+    ],
+    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation, Do not change the tray into a drawer or shelf., Do not add extra compartments unless verified., Do not show heavy load-bearing use without evidence., Do not invent logos, certifications, or packaging claims.",
     "duration": 6,
     "product_fidelity_warning": "Requires none product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
     "must_match_reference_product": false,
@@ -268,9 +499,45 @@
     "human_review_required": true,
     "reference_assets": {
       "required_product_reference": false,
-      "preferred_reference_views": [],
+      "preferred_reference_views": [
+        "front",
+        "in_use"
+      ],
       "reference_notes": "No product reference is required because the shot does not carry product facts.",
-      "product_overlay_allowed": false
+      "product_overlay_allowed": false,
+      "matched_assets": [
+        {
+          "asset_id": "desk-organizer-front-placeholder",
+          "asset_type": "product_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-front.jpg",
+          "view": "front",
+          "shows": [
+            "tray body",
+            "raised lip"
+          ],
+          "use_for": [
+            "product close-up",
+            "product overlay",
+            "shape verification"
+          ],
+          "notes": "Placeholder path for future real front product photo."
+        },
+        {
+          "asset_id": "desk-organizer-in-use-placeholder",
+          "asset_type": "in_hand_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-in-use.jpg",
+          "view": "in_use",
+          "shows": [
+            "desk-edge placement",
+            "scale"
+          ],
+          "use_for": [
+            "in-use scene",
+            "scale verification"
+          ],
+          "notes": "Placeholder path for future real desk-edge usage photo."
+        }
+      ]
     },
     "ai_trial_review_checklist": [
       "Product shape matches the reference product.",
@@ -292,7 +559,7 @@
     "script_id": "messy-desk-reset-30s",
     "angle_id": "messy-desk-reset",
     "recommended_source": "ai_trial",
-    "subject": "Foldable desk organizer tray and a small desk workspace",
+    "subject": "Foldable Desk Organizer Tray and a realistic TikTok UGC scene",
     "scene": "Static front close-up, then close-up of raised lip and folded-flat profile if verified.",
     "camera": "Vertical 9:16 mobile UGC framing, natural handheld feel, product kept readable when visible.",
     "action": "Keep the visible proof simple: edge placement, raised lip, and compact storage.",
@@ -302,9 +569,19 @@
       "Do not change the product shape, edge profile, proportions, connectors, parts, color, or material.",
       "Do not invent logos, packaging text, ratings, certifications, claims, or brand names.",
       "Do not show medical, financial, safety, or performance claims.",
-      "Do not imitate copyrighted styles or celebrity faces."
+      "Do not imitate copyrighted styles or celebrity faces.",
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
     ],
-    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation",
+    "forbidden_visual_errors": [
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
+    ],
+    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation, Do not change the tray into a drawer or shelf., Do not add extra compartments unless verified., Do not show heavy load-bearing use without evidence., Do not invent logos, certifications, or packaging claims.",
     "duration": 8,
     "product_fidelity_warning": "Requires exact product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
     "must_match_reference_product": true,
@@ -321,7 +598,40 @@
         "in_use"
       ],
       "reference_notes": "Use real product reference assets to preserve product shape, parts, color, material, and scale.",
-      "product_overlay_allowed": false
+      "product_overlay_allowed": false,
+      "matched_assets": [
+        {
+          "asset_id": "desk-organizer-front-placeholder",
+          "asset_type": "product_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-front.jpg",
+          "view": "front",
+          "shows": [
+            "tray body",
+            "raised lip"
+          ],
+          "use_for": [
+            "product close-up",
+            "product overlay",
+            "shape verification"
+          ],
+          "notes": "Placeholder path for future real front product photo."
+        },
+        {
+          "asset_id": "desk-organizer-in-use-placeholder",
+          "asset_type": "in_hand_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-in-use.jpg",
+          "view": "in_use",
+          "shows": [
+            "desk-edge placement",
+            "scale"
+          ],
+          "use_for": [
+            "in-use scene",
+            "scale verification"
+          ],
+          "notes": "Placeholder path for future real desk-edge usage photo."
+        }
+      ]
     },
     "ai_trial_review_checklist": [
       "Product shape matches the reference product.",
@@ -343,7 +653,7 @@
     "script_id": "messy-desk-reset-30s",
     "angle_id": "messy-desk-reset",
     "recommended_source": "ai_background_with_real_product",
-    "subject": "Foldable desk organizer tray and a small desk workspace",
+    "subject": "Foldable Desk Organizer Tray and a realistic TikTok UGC scene",
     "scene": "Final clean desk lifestyle scene with the real product kept consistent as the visible tray.",
     "camera": "Vertical 9:16 mobile UGC framing, natural handheld feel, product kept readable when visible.",
     "action": "If your desk has no drawer space, use the edge you already have.",
@@ -353,9 +663,19 @@
       "Do not change the product shape, edge profile, proportions, connectors, parts, color, or material.",
       "Do not invent logos, packaging text, ratings, certifications, claims, or brand names.",
       "Do not show medical, financial, safety, or performance claims.",
-      "Do not imitate copyrighted styles or celebrity faces."
+      "Do not imitate copyrighted styles or celebrity faces.",
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
     ],
-    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation",
+    "forbidden_visual_errors": [
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
+    ],
+    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation, Do not change the tray into a drawer or shelf., Do not add extra compartments unless verified., Do not show heavy load-bearing use without evidence., Do not invent logos, certifications, or packaging claims.",
     "duration": 5,
     "product_fidelity_warning": "Requires high product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
     "must_match_reference_product": true,
@@ -370,7 +690,40 @@
         "in_use"
       ],
       "reference_notes": "Use real product reference assets to preserve product shape, parts, color, material, and scale.",
-      "product_overlay_allowed": true
+      "product_overlay_allowed": true,
+      "matched_assets": [
+        {
+          "asset_id": "desk-organizer-front-placeholder",
+          "asset_type": "product_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-front.jpg",
+          "view": "front",
+          "shows": [
+            "tray body",
+            "raised lip"
+          ],
+          "use_for": [
+            "product close-up",
+            "product overlay",
+            "shape verification"
+          ],
+          "notes": "Placeholder path for future real front product photo."
+        },
+        {
+          "asset_id": "desk-organizer-in-use-placeholder",
+          "asset_type": "in_hand_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-in-use.jpg",
+          "view": "in_use",
+          "shows": [
+            "desk-edge placement",
+            "scale"
+          ],
+          "use_for": [
+            "in-use scene",
+            "scale verification"
+          ],
+          "notes": "Placeholder path for future real desk-edge usage photo."
+        }
+      ]
     },
     "ai_trial_review_checklist": [
       "Product shape matches the reference product.",
@@ -392,7 +745,7 @@
     "script_id": "tiny-apartment-workspace-15s",
     "angle_id": "tiny-apartment-workspace",
     "recommended_source": "ai_generated_ok",
-    "subject": "Small desk clutter moment",
+    "subject": "TikTok UGC context moment without product detail",
     "scene": "Messy small desk with cables, remotes, and tiny items competing for space.",
     "camera": "Vertical 9:16 mobile UGC framing, natural handheld feel, product kept readable when visible.",
     "action": "Your desk may not be too small.",
@@ -402,9 +755,19 @@
       "Do not change the product shape, edge profile, proportions, connectors, parts, color, or material.",
       "Do not invent logos, packaging text, ratings, certifications, claims, or brand names.",
       "Do not show medical, financial, safety, or performance claims.",
-      "Do not imitate copyrighted styles or celebrity faces."
+      "Do not imitate copyrighted styles or celebrity faces.",
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
     ],
-    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation",
+    "forbidden_visual_errors": [
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
+    ],
+    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation, Do not change the tray into a drawer or shelf., Do not add extra compartments unless verified., Do not show heavy load-bearing use without evidence., Do not invent logos, certifications, or packaging claims.",
     "duration": 3,
     "product_fidelity_warning": "Requires none product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
     "must_match_reference_product": false,
@@ -414,9 +777,45 @@
     "human_review_required": true,
     "reference_assets": {
       "required_product_reference": false,
-      "preferred_reference_views": [],
+      "preferred_reference_views": [
+        "front",
+        "in_use"
+      ],
       "reference_notes": "No product reference is required because the shot does not carry product facts.",
-      "product_overlay_allowed": false
+      "product_overlay_allowed": false,
+      "matched_assets": [
+        {
+          "asset_id": "desk-organizer-front-placeholder",
+          "asset_type": "product_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-front.jpg",
+          "view": "front",
+          "shows": [
+            "tray body",
+            "raised lip"
+          ],
+          "use_for": [
+            "product close-up",
+            "product overlay",
+            "shape verification"
+          ],
+          "notes": "Placeholder path for future real front product photo."
+        },
+        {
+          "asset_id": "desk-organizer-in-use-placeholder",
+          "asset_type": "in_hand_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-in-use.jpg",
+          "view": "in_use",
+          "shows": [
+            "desk-edge placement",
+            "scale"
+          ],
+          "use_for": [
+            "in-use scene",
+            "scale verification"
+          ],
+          "notes": "Placeholder path for future real desk-edge usage photo."
+        }
+      ]
     },
     "ai_trial_review_checklist": [
       "Product shape matches the reference product.",
@@ -438,7 +837,7 @@
     "script_id": "tiny-apartment-workspace-15s",
     "angle_id": "tiny-apartment-workspace",
     "recommended_source": "ai_background_with_real_product",
-    "subject": "Foldable desk organizer tray and a small desk workspace",
+    "subject": "Foldable Desk Organizer Tray and a realistic TikTok UGC scene",
     "scene": "Clean lifestyle desk background with the real product reference kept as the visible desk-edge subject.",
     "camera": "Vertical 9:16 mobile UGC framing, natural handheld feel, product kept readable when visible.",
     "action": "The loose stuff just needs a place to land.",
@@ -448,9 +847,19 @@
       "Do not change the product shape, edge profile, proportions, connectors, parts, color, or material.",
       "Do not invent logos, packaging text, ratings, certifications, claims, or brand names.",
       "Do not show medical, financial, safety, or performance claims.",
-      "Do not imitate copyrighted styles or celebrity faces."
+      "Do not imitate copyrighted styles or celebrity faces.",
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
     ],
-    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation",
+    "forbidden_visual_errors": [
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
+    ],
+    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation, Do not change the tray into a drawer or shelf., Do not add extra compartments unless verified., Do not show heavy load-bearing use without evidence., Do not invent logos, certifications, or packaging claims.",
     "duration": 3,
     "product_fidelity_warning": "Requires high product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
     "must_match_reference_product": true,
@@ -465,7 +874,40 @@
         "in_use"
       ],
       "reference_notes": "Use real product reference assets to preserve product shape, parts, color, material, and scale.",
-      "product_overlay_allowed": true
+      "product_overlay_allowed": true,
+      "matched_assets": [
+        {
+          "asset_id": "desk-organizer-front-placeholder",
+          "asset_type": "product_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-front.jpg",
+          "view": "front",
+          "shows": [
+            "tray body",
+            "raised lip"
+          ],
+          "use_for": [
+            "product close-up",
+            "product overlay",
+            "shape verification"
+          ],
+          "notes": "Placeholder path for future real front product photo."
+        },
+        {
+          "asset_id": "desk-organizer-in-use-placeholder",
+          "asset_type": "in_hand_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-in-use.jpg",
+          "view": "in_use",
+          "shows": [
+            "desk-edge placement",
+            "scale"
+          ],
+          "use_for": [
+            "in-use scene",
+            "scale verification"
+          ],
+          "notes": "Placeholder path for future real desk-edge usage photo."
+        }
+      ]
     },
     "ai_trial_review_checklist": [
       "Product shape matches the reference product.",
@@ -487,7 +929,7 @@
     "script_id": "tiny-apartment-workspace-15s",
     "angle_id": "tiny-apartment-workspace",
     "recommended_source": "ai_trial",
-    "subject": "Foldable desk organizer tray and a small desk workspace",
+    "subject": "Foldable Desk Organizer Tray and a realistic TikTok UGC scene",
     "scene": "Static close-up of the raised lip and surface texture with no moving parts.",
     "camera": "Vertical 9:16 mobile UGC framing, natural handheld feel, product kept readable when visible.",
     "action": "The raised edge helps keep small items from sliding off.",
@@ -497,9 +939,19 @@
       "Do not change the product shape, edge profile, proportions, connectors, parts, color, or material.",
       "Do not invent logos, packaging text, ratings, certifications, claims, or brand names.",
       "Do not show medical, financial, safety, or performance claims.",
-      "Do not imitate copyrighted styles or celebrity faces."
+      "Do not imitate copyrighted styles or celebrity faces.",
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
     ],
-    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation",
+    "forbidden_visual_errors": [
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
+    ],
+    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation, Do not change the tray into a drawer or shelf., Do not add extra compartments unless verified., Do not show heavy load-bearing use without evidence., Do not invent logos, certifications, or packaging claims.",
     "duration": 3,
     "product_fidelity_warning": "Requires exact product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
     "must_match_reference_product": true,
@@ -516,7 +968,40 @@
         "in_use"
       ],
       "reference_notes": "Use real product reference assets to preserve product shape, parts, color, material, and scale.",
-      "product_overlay_allowed": false
+      "product_overlay_allowed": false,
+      "matched_assets": [
+        {
+          "asset_id": "desk-organizer-front-placeholder",
+          "asset_type": "product_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-front.jpg",
+          "view": "front",
+          "shows": [
+            "tray body",
+            "raised lip"
+          ],
+          "use_for": [
+            "product close-up",
+            "product overlay",
+            "shape verification"
+          ],
+          "notes": "Placeholder path for future real front product photo."
+        },
+        {
+          "asset_id": "desk-organizer-in-use-placeholder",
+          "asset_type": "in_hand_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-in-use.jpg",
+          "view": "in_use",
+          "shows": [
+            "desk-edge placement",
+            "scale"
+          ],
+          "use_for": [
+            "in-use scene",
+            "scale verification"
+          ],
+          "notes": "Placeholder path for future real desk-edge usage photo."
+        }
+      ]
     },
     "ai_trial_review_checklist": [
       "Product shape matches the reference product.",
@@ -538,7 +1023,7 @@
     "script_id": "tiny-apartment-workspace-15s",
     "angle_id": "tiny-apartment-workspace",
     "recommended_source": "ai_background_with_real_product",
-    "subject": "Foldable desk organizer tray and a small desk workspace",
+    "subject": "Foldable Desk Organizer Tray and a realistic TikTok UGC scene",
     "scene": "Final clean desk with real product visible as the organizing tray.",
     "camera": "Vertical 9:16 mobile UGC framing, natural handheld feel, product kept readable when visible.",
     "action": "Use the edge space you already have.",
@@ -548,9 +1033,19 @@
       "Do not change the product shape, edge profile, proportions, connectors, parts, color, or material.",
       "Do not invent logos, packaging text, ratings, certifications, claims, or brand names.",
       "Do not show medical, financial, safety, or performance claims.",
-      "Do not imitate copyrighted styles or celebrity faces."
+      "Do not imitate copyrighted styles or celebrity faces.",
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
     ],
-    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation",
+    "forbidden_visual_errors": [
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
+    ],
+    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation, Do not change the tray into a drawer or shelf., Do not add extra compartments unless verified., Do not show heavy load-bearing use without evidence., Do not invent logos, certifications, or packaging claims.",
     "duration": 2,
     "product_fidelity_warning": "Requires high product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
     "must_match_reference_product": true,
@@ -565,7 +1060,40 @@
         "in_use"
       ],
       "reference_notes": "Use real product reference assets to preserve product shape, parts, color, material, and scale.",
-      "product_overlay_allowed": true
+      "product_overlay_allowed": true,
+      "matched_assets": [
+        {
+          "asset_id": "desk-organizer-front-placeholder",
+          "asset_type": "product_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-front.jpg",
+          "view": "front",
+          "shows": [
+            "tray body",
+            "raised lip"
+          ],
+          "use_for": [
+            "product close-up",
+            "product overlay",
+            "shape verification"
+          ],
+          "notes": "Placeholder path for future real front product photo."
+        },
+        {
+          "asset_id": "desk-organizer-in-use-placeholder",
+          "asset_type": "in_hand_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-in-use.jpg",
+          "view": "in_use",
+          "shows": [
+            "desk-edge placement",
+            "scale"
+          ],
+          "use_for": [
+            "in-use scene",
+            "scale verification"
+          ],
+          "notes": "Placeholder path for future real desk-edge usage photo."
+        }
+      ]
     },
     "ai_trial_review_checklist": [
       "Product shape matches the reference product.",
@@ -587,7 +1115,7 @@
     "script_id": "tiny-apartment-workspace-30s",
     "angle_id": "tiny-apartment-workspace",
     "recommended_source": "ai_generated_ok",
-    "subject": "Small desk clutter moment",
+    "subject": "TikTok UGC context moment without product detail",
     "scene": "Fast sequence of cluttered desk moments before the product appears.",
     "camera": "Vertical 9:16 mobile UGC framing, natural handheld feel, product kept readable when visible.",
     "action": "This is what a tiny desk looks like after one busy morning.",
@@ -597,9 +1125,19 @@
       "Do not change the product shape, edge profile, proportions, connectors, parts, color, or material.",
       "Do not invent logos, packaging text, ratings, certifications, claims, or brand names.",
       "Do not show medical, financial, safety, or performance claims.",
-      "Do not imitate copyrighted styles or celebrity faces."
+      "Do not imitate copyrighted styles or celebrity faces.",
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
     ],
-    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation",
+    "forbidden_visual_errors": [
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
+    ],
+    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation, Do not change the tray into a drawer or shelf., Do not add extra compartments unless verified., Do not show heavy load-bearing use without evidence., Do not invent logos, certifications, or packaging claims.",
     "duration": 3,
     "product_fidelity_warning": "Requires none product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
     "must_match_reference_product": false,
@@ -609,9 +1147,45 @@
     "human_review_required": true,
     "reference_assets": {
       "required_product_reference": false,
-      "preferred_reference_views": [],
+      "preferred_reference_views": [
+        "front",
+        "in_use"
+      ],
       "reference_notes": "No product reference is required because the shot does not carry product facts.",
-      "product_overlay_allowed": false
+      "product_overlay_allowed": false,
+      "matched_assets": [
+        {
+          "asset_id": "desk-organizer-front-placeholder",
+          "asset_type": "product_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-front.jpg",
+          "view": "front",
+          "shows": [
+            "tray body",
+            "raised lip"
+          ],
+          "use_for": [
+            "product close-up",
+            "product overlay",
+            "shape verification"
+          ],
+          "notes": "Placeholder path for future real front product photo."
+        },
+        {
+          "asset_id": "desk-organizer-in-use-placeholder",
+          "asset_type": "in_hand_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-in-use.jpg",
+          "view": "in_use",
+          "shows": [
+            "desk-edge placement",
+            "scale"
+          ],
+          "use_for": [
+            "in-use scene",
+            "scale verification"
+          ],
+          "notes": "Placeholder path for future real desk-edge usage photo."
+        }
+      ]
     },
     "ai_trial_review_checklist": [
       "Product shape matches the reference product.",
@@ -633,7 +1207,7 @@
     "script_id": "tiny-apartment-workspace-30s",
     "angle_id": "tiny-apartment-workspace",
     "recommended_source": "ai_generated_ok",
-    "subject": "Small desk clutter moment",
+    "subject": "TikTok UGC context moment without product detail",
     "scene": "User reaches for a cable or remote and bumps other small items on the crowded desk.",
     "camera": "Vertical 9:16 mobile UGC framing, natural handheld feel, product kept readable when visible.",
     "action": "The problem is not the laptop. It is all the tiny stuff with nowhere to go.",
@@ -643,9 +1217,19 @@
       "Do not change the product shape, edge profile, proportions, connectors, parts, color, or material.",
       "Do not invent logos, packaging text, ratings, certifications, claims, or brand names.",
       "Do not show medical, financial, safety, or performance claims.",
-      "Do not imitate copyrighted styles or celebrity faces."
+      "Do not imitate copyrighted styles or celebrity faces.",
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
     ],
-    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation",
+    "forbidden_visual_errors": [
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
+    ],
+    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation, Do not change the tray into a drawer or shelf., Do not add extra compartments unless verified., Do not show heavy load-bearing use without evidence., Do not invent logos, certifications, or packaging claims.",
     "duration": 6,
     "product_fidelity_warning": "Requires none product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
     "must_match_reference_product": false,
@@ -655,9 +1239,45 @@
     "human_review_required": true,
     "reference_assets": {
       "required_product_reference": false,
-      "preferred_reference_views": [],
+      "preferred_reference_views": [
+        "front",
+        "in_use"
+      ],
       "reference_notes": "No product reference is required because the shot does not carry product facts.",
-      "product_overlay_allowed": false
+      "product_overlay_allowed": false,
+      "matched_assets": [
+        {
+          "asset_id": "desk-organizer-front-placeholder",
+          "asset_type": "product_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-front.jpg",
+          "view": "front",
+          "shows": [
+            "tray body",
+            "raised lip"
+          ],
+          "use_for": [
+            "product close-up",
+            "product overlay",
+            "shape verification"
+          ],
+          "notes": "Placeholder path for future real front product photo."
+        },
+        {
+          "asset_id": "desk-organizer-in-use-placeholder",
+          "asset_type": "in_hand_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-in-use.jpg",
+          "view": "in_use",
+          "shows": [
+            "desk-edge placement",
+            "scale"
+          ],
+          "use_for": [
+            "in-use scene",
+            "scale verification"
+          ],
+          "notes": "Placeholder path for future real desk-edge usage photo."
+        }
+      ]
     },
     "ai_trial_review_checklist": [
       "Product shape matches the reference product.",
@@ -679,7 +1299,7 @@
     "script_id": "tiny-apartment-workspace-30s",
     "angle_id": "tiny-apartment-workspace",
     "recommended_source": "ai_trial",
-    "subject": "Foldable desk organizer tray and a small desk workspace",
+    "subject": "Foldable Desk Organizer Tray and a realistic TikTok UGC scene",
     "scene": "Static front close-up, then close-up of raised lip and folded-flat profile if verified.",
     "camera": "Vertical 9:16 mobile UGC framing, natural handheld feel, product kept readable when visible.",
     "action": "Keep the visible proof simple: edge placement, raised lip, and compact storage.",
@@ -689,9 +1309,19 @@
       "Do not change the product shape, edge profile, proportions, connectors, parts, color, or material.",
       "Do not invent logos, packaging text, ratings, certifications, claims, or brand names.",
       "Do not show medical, financial, safety, or performance claims.",
-      "Do not imitate copyrighted styles or celebrity faces."
+      "Do not imitate copyrighted styles or celebrity faces.",
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
     ],
-    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation",
+    "forbidden_visual_errors": [
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
+    ],
+    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation, Do not change the tray into a drawer or shelf., Do not add extra compartments unless verified., Do not show heavy load-bearing use without evidence., Do not invent logos, certifications, or packaging claims.",
     "duration": 8,
     "product_fidelity_warning": "Requires exact product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
     "must_match_reference_product": true,
@@ -708,7 +1338,40 @@
         "in_use"
       ],
       "reference_notes": "Use real product reference assets to preserve product shape, parts, color, material, and scale.",
-      "product_overlay_allowed": false
+      "product_overlay_allowed": false,
+      "matched_assets": [
+        {
+          "asset_id": "desk-organizer-front-placeholder",
+          "asset_type": "product_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-front.jpg",
+          "view": "front",
+          "shows": [
+            "tray body",
+            "raised lip"
+          ],
+          "use_for": [
+            "product close-up",
+            "product overlay",
+            "shape verification"
+          ],
+          "notes": "Placeholder path for future real front product photo."
+        },
+        {
+          "asset_id": "desk-organizer-in-use-placeholder",
+          "asset_type": "in_hand_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-in-use.jpg",
+          "view": "in_use",
+          "shows": [
+            "desk-edge placement",
+            "scale"
+          ],
+          "use_for": [
+            "in-use scene",
+            "scale verification"
+          ],
+          "notes": "Placeholder path for future real desk-edge usage photo."
+        }
+      ]
     },
     "ai_trial_review_checklist": [
       "Product shape matches the reference product.",
@@ -730,7 +1393,7 @@
     "script_id": "tiny-apartment-workspace-30s",
     "angle_id": "tiny-apartment-workspace",
     "recommended_source": "ai_background_with_real_product",
-    "subject": "Foldable desk organizer tray and a small desk workspace",
+    "subject": "Foldable Desk Organizer Tray and a realistic TikTok UGC scene",
     "scene": "Final clean desk lifestyle scene with the real product kept consistent as the visible tray.",
     "camera": "Vertical 9:16 mobile UGC framing, natural handheld feel, product kept readable when visible.",
     "action": "If your desk has no drawer space, use the edge you already have.",
@@ -740,9 +1403,19 @@
       "Do not change the product shape, edge profile, proportions, connectors, parts, color, or material.",
       "Do not invent logos, packaging text, ratings, certifications, claims, or brand names.",
       "Do not show medical, financial, safety, or performance claims.",
-      "Do not imitate copyrighted styles or celebrity faces."
+      "Do not imitate copyrighted styles or celebrity faces.",
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
     ],
-    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation",
+    "forbidden_visual_errors": [
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
+    ],
+    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation, Do not change the tray into a drawer or shelf., Do not add extra compartments unless verified., Do not show heavy load-bearing use without evidence., Do not invent logos, certifications, or packaging claims.",
     "duration": 5,
     "product_fidelity_warning": "Requires high product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
     "must_match_reference_product": true,
@@ -757,7 +1430,40 @@
         "in_use"
       ],
       "reference_notes": "Use real product reference assets to preserve product shape, parts, color, material, and scale.",
-      "product_overlay_allowed": true
+      "product_overlay_allowed": true,
+      "matched_assets": [
+        {
+          "asset_id": "desk-organizer-front-placeholder",
+          "asset_type": "product_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-front.jpg",
+          "view": "front",
+          "shows": [
+            "tray body",
+            "raised lip"
+          ],
+          "use_for": [
+            "product close-up",
+            "product overlay",
+            "shape verification"
+          ],
+          "notes": "Placeholder path for future real front product photo."
+        },
+        {
+          "asset_id": "desk-organizer-in-use-placeholder",
+          "asset_type": "in_hand_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-in-use.jpg",
+          "view": "in_use",
+          "shows": [
+            "desk-edge placement",
+            "scale"
+          ],
+          "use_for": [
+            "in-use scene",
+            "scale verification"
+          ],
+          "notes": "Placeholder path for future real desk-edge usage photo."
+        }
+      ]
     },
     "ai_trial_review_checklist": [
       "Product shape matches the reference product.",
@@ -779,7 +1485,7 @@
     "script_id": "desk-clutter-reset-15s",
     "angle_id": "desk-clutter-reset",
     "recommended_source": "ai_generated_ok",
-    "subject": "Small desk clutter moment",
+    "subject": "TikTok UGC context moment without product detail",
     "scene": "Messy small desk with cables, remotes, and tiny items competing for space.",
     "camera": "Vertical 9:16 mobile UGC framing, natural handheld feel, product kept readable when visible.",
     "action": "Your desk may not be too small.",
@@ -789,9 +1495,19 @@
       "Do not change the product shape, edge profile, proportions, connectors, parts, color, or material.",
       "Do not invent logos, packaging text, ratings, certifications, claims, or brand names.",
       "Do not show medical, financial, safety, or performance claims.",
-      "Do not imitate copyrighted styles or celebrity faces."
+      "Do not imitate copyrighted styles or celebrity faces.",
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
     ],
-    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation",
+    "forbidden_visual_errors": [
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
+    ],
+    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation, Do not change the tray into a drawer or shelf., Do not add extra compartments unless verified., Do not show heavy load-bearing use without evidence., Do not invent logos, certifications, or packaging claims.",
     "duration": 3,
     "product_fidelity_warning": "Requires none product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
     "must_match_reference_product": false,
@@ -801,9 +1517,45 @@
     "human_review_required": true,
     "reference_assets": {
       "required_product_reference": false,
-      "preferred_reference_views": [],
+      "preferred_reference_views": [
+        "front",
+        "in_use"
+      ],
       "reference_notes": "No product reference is required because the shot does not carry product facts.",
-      "product_overlay_allowed": false
+      "product_overlay_allowed": false,
+      "matched_assets": [
+        {
+          "asset_id": "desk-organizer-front-placeholder",
+          "asset_type": "product_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-front.jpg",
+          "view": "front",
+          "shows": [
+            "tray body",
+            "raised lip"
+          ],
+          "use_for": [
+            "product close-up",
+            "product overlay",
+            "shape verification"
+          ],
+          "notes": "Placeholder path for future real front product photo."
+        },
+        {
+          "asset_id": "desk-organizer-in-use-placeholder",
+          "asset_type": "in_hand_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-in-use.jpg",
+          "view": "in_use",
+          "shows": [
+            "desk-edge placement",
+            "scale"
+          ],
+          "use_for": [
+            "in-use scene",
+            "scale verification"
+          ],
+          "notes": "Placeholder path for future real desk-edge usage photo."
+        }
+      ]
     },
     "ai_trial_review_checklist": [
       "Product shape matches the reference product.",
@@ -825,7 +1577,7 @@
     "script_id": "desk-clutter-reset-15s",
     "angle_id": "desk-clutter-reset",
     "recommended_source": "ai_background_with_real_product",
-    "subject": "Foldable desk organizer tray and a small desk workspace",
+    "subject": "Foldable Desk Organizer Tray and a realistic TikTok UGC scene",
     "scene": "Clean lifestyle desk background with the real product reference kept as the visible desk-edge subject.",
     "camera": "Vertical 9:16 mobile UGC framing, natural handheld feel, product kept readable when visible.",
     "action": "The loose stuff just needs a place to land.",
@@ -835,9 +1587,19 @@
       "Do not change the product shape, edge profile, proportions, connectors, parts, color, or material.",
       "Do not invent logos, packaging text, ratings, certifications, claims, or brand names.",
       "Do not show medical, financial, safety, or performance claims.",
-      "Do not imitate copyrighted styles or celebrity faces."
+      "Do not imitate copyrighted styles or celebrity faces.",
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
     ],
-    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation",
+    "forbidden_visual_errors": [
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
+    ],
+    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation, Do not change the tray into a drawer or shelf., Do not add extra compartments unless verified., Do not show heavy load-bearing use without evidence., Do not invent logos, certifications, or packaging claims.",
     "duration": 3,
     "product_fidelity_warning": "Requires high product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
     "must_match_reference_product": true,
@@ -852,7 +1614,40 @@
         "in_use"
       ],
       "reference_notes": "Use real product reference assets to preserve product shape, parts, color, material, and scale.",
-      "product_overlay_allowed": true
+      "product_overlay_allowed": true,
+      "matched_assets": [
+        {
+          "asset_id": "desk-organizer-front-placeholder",
+          "asset_type": "product_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-front.jpg",
+          "view": "front",
+          "shows": [
+            "tray body",
+            "raised lip"
+          ],
+          "use_for": [
+            "product close-up",
+            "product overlay",
+            "shape verification"
+          ],
+          "notes": "Placeholder path for future real front product photo."
+        },
+        {
+          "asset_id": "desk-organizer-in-use-placeholder",
+          "asset_type": "in_hand_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-in-use.jpg",
+          "view": "in_use",
+          "shows": [
+            "desk-edge placement",
+            "scale"
+          ],
+          "use_for": [
+            "in-use scene",
+            "scale verification"
+          ],
+          "notes": "Placeholder path for future real desk-edge usage photo."
+        }
+      ]
     },
     "ai_trial_review_checklist": [
       "Product shape matches the reference product.",
@@ -874,7 +1669,7 @@
     "script_id": "desk-clutter-reset-15s",
     "angle_id": "desk-clutter-reset",
     "recommended_source": "ai_trial",
-    "subject": "Foldable desk organizer tray and a small desk workspace",
+    "subject": "Foldable Desk Organizer Tray and a realistic TikTok UGC scene",
     "scene": "Static close-up of the raised lip and surface texture with no moving parts.",
     "camera": "Vertical 9:16 mobile UGC framing, natural handheld feel, product kept readable when visible.",
     "action": "The raised edge helps keep small items from sliding off.",
@@ -884,9 +1679,19 @@
       "Do not change the product shape, edge profile, proportions, connectors, parts, color, or material.",
       "Do not invent logos, packaging text, ratings, certifications, claims, or brand names.",
       "Do not show medical, financial, safety, or performance claims.",
-      "Do not imitate copyrighted styles or celebrity faces."
+      "Do not imitate copyrighted styles or celebrity faces.",
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
     ],
-    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation",
+    "forbidden_visual_errors": [
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
+    ],
+    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation, Do not change the tray into a drawer or shelf., Do not add extra compartments unless verified., Do not show heavy load-bearing use without evidence., Do not invent logos, certifications, or packaging claims.",
     "duration": 3,
     "product_fidelity_warning": "Requires exact product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
     "must_match_reference_product": true,
@@ -903,7 +1708,40 @@
         "in_use"
       ],
       "reference_notes": "Use real product reference assets to preserve product shape, parts, color, material, and scale.",
-      "product_overlay_allowed": false
+      "product_overlay_allowed": false,
+      "matched_assets": [
+        {
+          "asset_id": "desk-organizer-front-placeholder",
+          "asset_type": "product_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-front.jpg",
+          "view": "front",
+          "shows": [
+            "tray body",
+            "raised lip"
+          ],
+          "use_for": [
+            "product close-up",
+            "product overlay",
+            "shape verification"
+          ],
+          "notes": "Placeholder path for future real front product photo."
+        },
+        {
+          "asset_id": "desk-organizer-in-use-placeholder",
+          "asset_type": "in_hand_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-in-use.jpg",
+          "view": "in_use",
+          "shows": [
+            "desk-edge placement",
+            "scale"
+          ],
+          "use_for": [
+            "in-use scene",
+            "scale verification"
+          ],
+          "notes": "Placeholder path for future real desk-edge usage photo."
+        }
+      ]
     },
     "ai_trial_review_checklist": [
       "Product shape matches the reference product.",
@@ -925,7 +1763,7 @@
     "script_id": "desk-clutter-reset-15s",
     "angle_id": "desk-clutter-reset",
     "recommended_source": "ai_background_with_real_product",
-    "subject": "Foldable desk organizer tray and a small desk workspace",
+    "subject": "Foldable Desk Organizer Tray and a realistic TikTok UGC scene",
     "scene": "Final clean desk with real product visible as the organizing tray.",
     "camera": "Vertical 9:16 mobile UGC framing, natural handheld feel, product kept readable when visible.",
     "action": "Use the edge space you already have.",
@@ -935,9 +1773,19 @@
       "Do not change the product shape, edge profile, proportions, connectors, parts, color, or material.",
       "Do not invent logos, packaging text, ratings, certifications, claims, or brand names.",
       "Do not show medical, financial, safety, or performance claims.",
-      "Do not imitate copyrighted styles or celebrity faces."
+      "Do not imitate copyrighted styles or celebrity faces.",
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
     ],
-    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation",
+    "forbidden_visual_errors": [
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
+    ],
+    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation, Do not change the tray into a drawer or shelf., Do not add extra compartments unless verified., Do not show heavy load-bearing use without evidence., Do not invent logos, certifications, or packaging claims.",
     "duration": 2,
     "product_fidelity_warning": "Requires high product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
     "must_match_reference_product": true,
@@ -952,7 +1800,40 @@
         "in_use"
       ],
       "reference_notes": "Use real product reference assets to preserve product shape, parts, color, material, and scale.",
-      "product_overlay_allowed": true
+      "product_overlay_allowed": true,
+      "matched_assets": [
+        {
+          "asset_id": "desk-organizer-front-placeholder",
+          "asset_type": "product_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-front.jpg",
+          "view": "front",
+          "shows": [
+            "tray body",
+            "raised lip"
+          ],
+          "use_for": [
+            "product close-up",
+            "product overlay",
+            "shape verification"
+          ],
+          "notes": "Placeholder path for future real front product photo."
+        },
+        {
+          "asset_id": "desk-organizer-in-use-placeholder",
+          "asset_type": "in_hand_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-in-use.jpg",
+          "view": "in_use",
+          "shows": [
+            "desk-edge placement",
+            "scale"
+          ],
+          "use_for": [
+            "in-use scene",
+            "scale verification"
+          ],
+          "notes": "Placeholder path for future real desk-edge usage photo."
+        }
+      ]
     },
     "ai_trial_review_checklist": [
       "Product shape matches the reference product.",
@@ -974,7 +1855,7 @@
     "script_id": "desk-clutter-reset-30s",
     "angle_id": "desk-clutter-reset",
     "recommended_source": "ai_generated_ok",
-    "subject": "Small desk clutter moment",
+    "subject": "TikTok UGC context moment without product detail",
     "scene": "Fast sequence of cluttered desk moments before the product appears.",
     "camera": "Vertical 9:16 mobile UGC framing, natural handheld feel, product kept readable when visible.",
     "action": "This is what a tiny desk looks like after one busy morning.",
@@ -984,9 +1865,19 @@
       "Do not change the product shape, edge profile, proportions, connectors, parts, color, or material.",
       "Do not invent logos, packaging text, ratings, certifications, claims, or brand names.",
       "Do not show medical, financial, safety, or performance claims.",
-      "Do not imitate copyrighted styles or celebrity faces."
+      "Do not imitate copyrighted styles or celebrity faces.",
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
     ],
-    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation",
+    "forbidden_visual_errors": [
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
+    ],
+    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation, Do not change the tray into a drawer or shelf., Do not add extra compartments unless verified., Do not show heavy load-bearing use without evidence., Do not invent logos, certifications, or packaging claims.",
     "duration": 3,
     "product_fidelity_warning": "Requires none product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
     "must_match_reference_product": false,
@@ -996,9 +1887,45 @@
     "human_review_required": true,
     "reference_assets": {
       "required_product_reference": false,
-      "preferred_reference_views": [],
+      "preferred_reference_views": [
+        "front",
+        "in_use"
+      ],
       "reference_notes": "No product reference is required because the shot does not carry product facts.",
-      "product_overlay_allowed": false
+      "product_overlay_allowed": false,
+      "matched_assets": [
+        {
+          "asset_id": "desk-organizer-front-placeholder",
+          "asset_type": "product_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-front.jpg",
+          "view": "front",
+          "shows": [
+            "tray body",
+            "raised lip"
+          ],
+          "use_for": [
+            "product close-up",
+            "product overlay",
+            "shape verification"
+          ],
+          "notes": "Placeholder path for future real front product photo."
+        },
+        {
+          "asset_id": "desk-organizer-in-use-placeholder",
+          "asset_type": "in_hand_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-in-use.jpg",
+          "view": "in_use",
+          "shows": [
+            "desk-edge placement",
+            "scale"
+          ],
+          "use_for": [
+            "in-use scene",
+            "scale verification"
+          ],
+          "notes": "Placeholder path for future real desk-edge usage photo."
+        }
+      ]
     },
     "ai_trial_review_checklist": [
       "Product shape matches the reference product.",
@@ -1020,7 +1947,7 @@
     "script_id": "desk-clutter-reset-30s",
     "angle_id": "desk-clutter-reset",
     "recommended_source": "ai_generated_ok",
-    "subject": "Small desk clutter moment",
+    "subject": "TikTok UGC context moment without product detail",
     "scene": "User reaches for a cable or remote and bumps other small items on the crowded desk.",
     "camera": "Vertical 9:16 mobile UGC framing, natural handheld feel, product kept readable when visible.",
     "action": "The problem is not the laptop. It is all the tiny stuff with nowhere to go.",
@@ -1030,9 +1957,19 @@
       "Do not change the product shape, edge profile, proportions, connectors, parts, color, or material.",
       "Do not invent logos, packaging text, ratings, certifications, claims, or brand names.",
       "Do not show medical, financial, safety, or performance claims.",
-      "Do not imitate copyrighted styles or celebrity faces."
+      "Do not imitate copyrighted styles or celebrity faces.",
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
     ],
-    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation",
+    "forbidden_visual_errors": [
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
+    ],
+    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation, Do not change the tray into a drawer or shelf., Do not add extra compartments unless verified., Do not show heavy load-bearing use without evidence., Do not invent logos, certifications, or packaging claims.",
     "duration": 6,
     "product_fidelity_warning": "Requires none product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
     "must_match_reference_product": false,
@@ -1042,9 +1979,45 @@
     "human_review_required": true,
     "reference_assets": {
       "required_product_reference": false,
-      "preferred_reference_views": [],
+      "preferred_reference_views": [
+        "front",
+        "in_use"
+      ],
       "reference_notes": "No product reference is required because the shot does not carry product facts.",
-      "product_overlay_allowed": false
+      "product_overlay_allowed": false,
+      "matched_assets": [
+        {
+          "asset_id": "desk-organizer-front-placeholder",
+          "asset_type": "product_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-front.jpg",
+          "view": "front",
+          "shows": [
+            "tray body",
+            "raised lip"
+          ],
+          "use_for": [
+            "product close-up",
+            "product overlay",
+            "shape verification"
+          ],
+          "notes": "Placeholder path for future real front product photo."
+        },
+        {
+          "asset_id": "desk-organizer-in-use-placeholder",
+          "asset_type": "in_hand_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-in-use.jpg",
+          "view": "in_use",
+          "shows": [
+            "desk-edge placement",
+            "scale"
+          ],
+          "use_for": [
+            "in-use scene",
+            "scale verification"
+          ],
+          "notes": "Placeholder path for future real desk-edge usage photo."
+        }
+      ]
     },
     "ai_trial_review_checklist": [
       "Product shape matches the reference product.",
@@ -1066,7 +2039,7 @@
     "script_id": "desk-clutter-reset-30s",
     "angle_id": "desk-clutter-reset",
     "recommended_source": "ai_trial",
-    "subject": "Foldable desk organizer tray and a small desk workspace",
+    "subject": "Foldable Desk Organizer Tray and a realistic TikTok UGC scene",
     "scene": "Static front close-up, then close-up of raised lip and folded-flat profile if verified.",
     "camera": "Vertical 9:16 mobile UGC framing, natural handheld feel, product kept readable when visible.",
     "action": "Keep the visible proof simple: edge placement, raised lip, and compact storage.",
@@ -1076,9 +2049,19 @@
       "Do not change the product shape, edge profile, proportions, connectors, parts, color, or material.",
       "Do not invent logos, packaging text, ratings, certifications, claims, or brand names.",
       "Do not show medical, financial, safety, or performance claims.",
-      "Do not imitate copyrighted styles or celebrity faces."
+      "Do not imitate copyrighted styles or celebrity faces.",
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
     ],
-    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation",
+    "forbidden_visual_errors": [
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
+    ],
+    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation, Do not change the tray into a drawer or shelf., Do not add extra compartments unless verified., Do not show heavy load-bearing use without evidence., Do not invent logos, certifications, or packaging claims.",
     "duration": 8,
     "product_fidelity_warning": "Requires exact product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
     "must_match_reference_product": true,
@@ -1095,7 +2078,40 @@
         "in_use"
       ],
       "reference_notes": "Use real product reference assets to preserve product shape, parts, color, material, and scale.",
-      "product_overlay_allowed": false
+      "product_overlay_allowed": false,
+      "matched_assets": [
+        {
+          "asset_id": "desk-organizer-front-placeholder",
+          "asset_type": "product_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-front.jpg",
+          "view": "front",
+          "shows": [
+            "tray body",
+            "raised lip"
+          ],
+          "use_for": [
+            "product close-up",
+            "product overlay",
+            "shape verification"
+          ],
+          "notes": "Placeholder path for future real front product photo."
+        },
+        {
+          "asset_id": "desk-organizer-in-use-placeholder",
+          "asset_type": "in_hand_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-in-use.jpg",
+          "view": "in_use",
+          "shows": [
+            "desk-edge placement",
+            "scale"
+          ],
+          "use_for": [
+            "in-use scene",
+            "scale verification"
+          ],
+          "notes": "Placeholder path for future real desk-edge usage photo."
+        }
+      ]
     },
     "ai_trial_review_checklist": [
       "Product shape matches the reference product.",
@@ -1117,7 +2133,7 @@
     "script_id": "desk-clutter-reset-30s",
     "angle_id": "desk-clutter-reset",
     "recommended_source": "ai_background_with_real_product",
-    "subject": "Foldable desk organizer tray and a small desk workspace",
+    "subject": "Foldable Desk Organizer Tray and a realistic TikTok UGC scene",
     "scene": "Final clean desk lifestyle scene with the real product kept consistent as the visible tray.",
     "camera": "Vertical 9:16 mobile UGC framing, natural handheld feel, product kept readable when visible.",
     "action": "If your desk has no drawer space, use the edge you already have.",
@@ -1127,9 +2143,19 @@
       "Do not change the product shape, edge profile, proportions, connectors, parts, color, or material.",
       "Do not invent logos, packaging text, ratings, certifications, claims, or brand names.",
       "Do not show medical, financial, safety, or performance claims.",
-      "Do not imitate copyrighted styles or celebrity faces."
+      "Do not imitate copyrighted styles or celebrity faces.",
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
     ],
-    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation",
+    "forbidden_visual_errors": [
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
+    ],
+    "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation, Do not change the tray into a drawer or shelf., Do not add extra compartments unless verified., Do not show heavy load-bearing use without evidence., Do not invent logos, certifications, or packaging claims.",
     "duration": 5,
     "product_fidelity_warning": "Requires high product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
     "must_match_reference_product": true,
@@ -1144,7 +2170,40 @@
         "in_use"
       ],
       "reference_notes": "Use real product reference assets to preserve product shape, parts, color, material, and scale.",
-      "product_overlay_allowed": true
+      "product_overlay_allowed": true,
+      "matched_assets": [
+        {
+          "asset_id": "desk-organizer-front-placeholder",
+          "asset_type": "product_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-front.jpg",
+          "view": "front",
+          "shows": [
+            "tray body",
+            "raised lip"
+          ],
+          "use_for": [
+            "product close-up",
+            "product overlay",
+            "shape verification"
+          ],
+          "notes": "Placeholder path for future real front product photo."
+        },
+        {
+          "asset_id": "desk-organizer-in-use-placeholder",
+          "asset_type": "in_hand_photo",
+          "file_path": "assets/source/placeholder-desk-organizer-in-use.jpg",
+          "view": "in_use",
+          "shows": [
+            "desk-edge placement",
+            "scale"
+          ],
+          "use_for": [
+            "in-use scene",
+            "scale verification"
+          ],
+          "notes": "Placeholder path for future real desk-edge usage photo."
+        }
+      ]
     },
     "ai_trial_review_checklist": [
       "Product shape matches the reference product.",

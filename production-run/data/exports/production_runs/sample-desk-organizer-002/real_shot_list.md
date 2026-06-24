@@ -8,6 +8,9 @@
 - Product fidelity required: exact
 - Deformation risk: high
 - Reason: Recommended source is real_shot. Attachment and hand operation can change product understanding if AI deforms it.
+- Why AI can deform this: Attachment and hand operation can change product understanding if AI deforms it.
+- Why real/fallback/verification is needed: Recommended source is real_shot.
+- Product fact to confirm: product shape, part count, color, material, motion, and claim safety
 - Review status: draft
 
 ## messy-desk-reset-15s-s03-fallback_real_shot
@@ -18,6 +21,9 @@
 - Product fidelity required: exact
 - Deformation risk: high
 - Reason: Fallback source is real_shot if AI or simplification fails. Attachment and hand operation can change product understanding if AI deforms it.
+- Why AI can deform this: Attachment and hand operation can change product understanding if AI deforms it.
+- Why real/fallback/verification is needed: Fallback source is real_shot if AI or simplification fails.
+- Product fact to confirm: product shape, part count, color, material, motion, and claim safety
 - Review status: draft
 
 ## messy-desk-reset-15s-s03-high_risk_verification_shot
@@ -28,6 +34,9 @@
 - Product fidelity required: exact
 - Deformation risk: high
 - Reason: High deformation risk requires real-world verification. Attachment and hand operation can change product understanding if AI deforms it.
+- Why AI can deform this: Attachment and hand operation can change product understanding if AI deforms it.
+- Why real/fallback/verification is needed: High deformation risk requires real-world verification.
+- Product fact to confirm: product shape, part count, color, material, motion, and claim safety
 - Review status: draft
 
 ## messy-desk-reset-15s-s04-fallback_real_shot
@@ -38,6 +47,9 @@
 - Product fidelity required: exact
 - Deformation risk: medium
 - Reason: Fallback source is real_shot if AI or simplification fails. Static close-ups can be AI-tried, but product fidelity must be exact.
+- Why AI can deform this: Static close-ups can be AI-tried, but product fidelity must be exact.
+- Why real/fallback/verification is needed: Fallback source is real_shot if AI or simplification fails.
+- Product fact to confirm: product shape, part count, color, material, motion, and claim safety
 - Review status: draft
 
 ## messy-desk-reset-30s-s03-primary_real_shot
@@ -48,6 +60,9 @@
 - Product fidelity required: exact
 - Deformation risk: high
 - Reason: Recommended source is real_shot. Attachment and hand operation are product truth moments and must be real.
+- Why AI can deform this: Attachment and hand operation are product truth moments and must be real.
+- Why real/fallback/verification is needed: Recommended source is real_shot.
+- Product fact to confirm: product shape, part count, color, material, motion, and claim safety
 - Review status: draft
 
 ## messy-desk-reset-30s-s03-fallback_real_shot
@@ -58,6 +73,9 @@
 - Product fidelity required: exact
 - Deformation risk: high
 - Reason: Fallback source is real_shot if AI or simplification fails. Attachment and hand operation are product truth moments and must be real.
+- Why AI can deform this: Attachment and hand operation are product truth moments and must be real.
+- Why real/fallback/verification is needed: Fallback source is real_shot if AI or simplification fails.
+- Product fact to confirm: product shape, part count, color, material, motion, and claim safety
 - Review status: draft
 
 ## messy-desk-reset-30s-s03-high_risk_verification_shot
@@ -68,6 +86,9 @@
 - Product fidelity required: exact
 - Deformation risk: high
 - Reason: High deformation risk requires real-world verification. Attachment and hand operation are product truth moments and must be real.
+- Why AI can deform this: Attachment and hand operation are product truth moments and must be real.
+- Why real/fallback/verification is needed: High deformation risk requires real-world verification.
+- Product fact to confirm: product shape, part count, color, material, motion, and claim safety
 - Review status: draft
 
 ## messy-desk-reset-30s-s04-fallback_real_shot
@@ -78,6 +99,9 @@
 - Product fidelity required: exact
 - Deformation risk: medium
 - Reason: Fallback source is real_shot if AI or simplification fails. Static close-up can be tested with AI, but it must pass product fidelity review.
+- Why AI can deform this: Static close-up can be tested with AI, but it must pass product fidelity review.
+- Why real/fallback/verification is needed: Fallback source is real_shot if AI or simplification fails.
+- Product fact to confirm: product shape, part count, color, material, motion, and claim safety
 - Review status: draft
 
 ## tiny-apartment-workspace-15s-s03-primary_real_shot
@@ -88,6 +112,9 @@
 - Product fidelity required: exact
 - Deformation risk: high
 - Reason: Recommended source is real_shot. Attachment and hand operation can change product understanding if AI deforms it.
+- Why AI can deform this: Attachment and hand operation can change product understanding if AI deforms it.
+- Why real/fallback/verification is needed: Recommended source is real_shot.
+- Product fact to confirm: product shape, part count, color, material, motion, and claim safety
 - Review status: draft
 
 ## tiny-apartment-workspace-15s-s03-fallback_real_shot
@@ -98,6 +125,9 @@
 - Product fidelity required: exact
 - Deformation risk: high
 - Reason: Fallback source is real_shot if AI or simplification fails. Attachment and hand operation can change product understanding if AI deforms it.
+- Why AI can deform this: Attachment and hand operation can change product understanding if AI deforms it.
+- Why real/fallback/verification is needed: Fallback source is real_shot if AI or simplification fails.
+- Product fact to confirm: product shape, part count, color, material, motion, and claim safety
 - Review status: draft
 
 ## tiny-apartment-workspace-15s-s03-high_risk_verification_shot
@@ -108,6 +138,9 @@
 - Product fidelity required: exact
 - Deformation risk: high
 - Reason: High deformation risk requires real-world verification. Attachment and hand operation can change product understanding if AI deforms it.
+- Why AI can deform this: Attachment and hand operation can change product understanding if AI deforms it.
+- Why real/fallback/verification is needed: High deformation risk requires real-world verification.
+- Product fact to confirm: product shape, part count, color, material, motion, and claim safety
 - Review status: draft
 
 ## tiny-apartment-workspace-15s-s04-fallback_real_shot
@@ -118,6 +151,9 @@
 - Product fidelity required: exact
 - Deformation risk: medium
 - Reason: Fallback source is real_shot if AI or simplification fails. Static close-ups can be AI-tried, but product fidelity must be exact.
+- Why AI can deform this: Static close-ups can be AI-tried, but product fidelity must be exact.
+- Why real/fallback/verification is needed: Fallback source is real_shot if AI or simplification fails.
+- Product fact to confirm: product shape, part count, color, material, motion, and claim safety
 - Review status: draft
 
 ## tiny-apartment-workspace-30s-s03-primary_real_shot
@@ -128,6 +164,9 @@
 - Product fidelity required: exact
 - Deformation risk: high
 - Reason: Recommended source is real_shot. Attachment and hand operation are product truth moments and must be real.
+- Why AI can deform this: Attachment and hand operation are product truth moments and must be real.
+- Why real/fallback/verification is needed: Recommended source is real_shot.
+- Product fact to confirm: product shape, part count, color, material, motion, and claim safety
 - Review status: draft
 
 ## tiny-apartment-workspace-30s-s03-fallback_real_shot
@@ -138,6 +177,9 @@
 - Product fidelity required: exact
 - Deformation risk: high
 - Reason: Fallback source is real_shot if AI or simplification fails. Attachment and hand operation are product truth moments and must be real.
+- Why AI can deform this: Attachment and hand operation are product truth moments and must be real.
+- Why real/fallback/verification is needed: Fallback source is real_shot if AI or simplification fails.
+- Product fact to confirm: product shape, part count, color, material, motion, and claim safety
 - Review status: draft
 
 ## tiny-apartment-workspace-30s-s03-high_risk_verification_shot
@@ -148,6 +190,9 @@
 - Product fidelity required: exact
 - Deformation risk: high
 - Reason: High deformation risk requires real-world verification. Attachment and hand operation are product truth moments and must be real.
+- Why AI can deform this: Attachment and hand operation are product truth moments and must be real.
+- Why real/fallback/verification is needed: High deformation risk requires real-world verification.
+- Product fact to confirm: product shape, part count, color, material, motion, and claim safety
 - Review status: draft
 
 ## tiny-apartment-workspace-30s-s04-fallback_real_shot
@@ -158,6 +203,9 @@
 - Product fidelity required: exact
 - Deformation risk: medium
 - Reason: Fallback source is real_shot if AI or simplification fails. Static close-up can be tested with AI, but it must pass product fidelity review.
+- Why AI can deform this: Static close-up can be tested with AI, but it must pass product fidelity review.
+- Why real/fallback/verification is needed: Fallback source is real_shot if AI or simplification fails.
+- Product fact to confirm: product shape, part count, color, material, motion, and claim safety
 - Review status: draft
 
 ## desk-clutter-reset-15s-s03-primary_real_shot
@@ -168,6 +216,9 @@
 - Product fidelity required: exact
 - Deformation risk: high
 - Reason: Recommended source is real_shot. Attachment and hand operation can change product understanding if AI deforms it.
+- Why AI can deform this: Attachment and hand operation can change product understanding if AI deforms it.
+- Why real/fallback/verification is needed: Recommended source is real_shot.
+- Product fact to confirm: product shape, part count, color, material, motion, and claim safety
 - Review status: draft
 
 ## desk-clutter-reset-15s-s03-fallback_real_shot
@@ -178,6 +229,9 @@
 - Product fidelity required: exact
 - Deformation risk: high
 - Reason: Fallback source is real_shot if AI or simplification fails. Attachment and hand operation can change product understanding if AI deforms it.
+- Why AI can deform this: Attachment and hand operation can change product understanding if AI deforms it.
+- Why real/fallback/verification is needed: Fallback source is real_shot if AI or simplification fails.
+- Product fact to confirm: product shape, part count, color, material, motion, and claim safety
 - Review status: draft
 
 ## desk-clutter-reset-15s-s03-high_risk_verification_shot
@@ -188,6 +242,9 @@
 - Product fidelity required: exact
 - Deformation risk: high
 - Reason: High deformation risk requires real-world verification. Attachment and hand operation can change product understanding if AI deforms it.
+- Why AI can deform this: Attachment and hand operation can change product understanding if AI deforms it.
+- Why real/fallback/verification is needed: High deformation risk requires real-world verification.
+- Product fact to confirm: product shape, part count, color, material, motion, and claim safety
 - Review status: draft
 
 ## desk-clutter-reset-15s-s04-fallback_real_shot
@@ -198,6 +255,9 @@
 - Product fidelity required: exact
 - Deformation risk: medium
 - Reason: Fallback source is real_shot if AI or simplification fails. Static close-ups can be AI-tried, but product fidelity must be exact.
+- Why AI can deform this: Static close-ups can be AI-tried, but product fidelity must be exact.
+- Why real/fallback/verification is needed: Fallback source is real_shot if AI or simplification fails.
+- Product fact to confirm: product shape, part count, color, material, motion, and claim safety
 - Review status: draft
 
 ## desk-clutter-reset-30s-s03-primary_real_shot
@@ -208,6 +268,9 @@
 - Product fidelity required: exact
 - Deformation risk: high
 - Reason: Recommended source is real_shot. Attachment and hand operation are product truth moments and must be real.
+- Why AI can deform this: Attachment and hand operation are product truth moments and must be real.
+- Why real/fallback/verification is needed: Recommended source is real_shot.
+- Product fact to confirm: product shape, part count, color, material, motion, and claim safety
 - Review status: draft
 
 ## desk-clutter-reset-30s-s03-fallback_real_shot
@@ -218,6 +281,9 @@
 - Product fidelity required: exact
 - Deformation risk: high
 - Reason: Fallback source is real_shot if AI or simplification fails. Attachment and hand operation are product truth moments and must be real.
+- Why AI can deform this: Attachment and hand operation are product truth moments and must be real.
+- Why real/fallback/verification is needed: Fallback source is real_shot if AI or simplification fails.
+- Product fact to confirm: product shape, part count, color, material, motion, and claim safety
 - Review status: draft
 
 ## desk-clutter-reset-30s-s03-high_risk_verification_shot
@@ -228,6 +294,9 @@
 - Product fidelity required: exact
 - Deformation risk: high
 - Reason: High deformation risk requires real-world verification. Attachment and hand operation are product truth moments and must be real.
+- Why AI can deform this: Attachment and hand operation are product truth moments and must be real.
+- Why real/fallback/verification is needed: High deformation risk requires real-world verification.
+- Product fact to confirm: product shape, part count, color, material, motion, and claim safety
 - Review status: draft
 
 ## desk-clutter-reset-30s-s04-fallback_real_shot
@@ -238,4 +307,7 @@
 - Product fidelity required: exact
 - Deformation risk: medium
 - Reason: Fallback source is real_shot if AI or simplification fails. Static close-up can be tested with AI, but it must pass product fidelity review.
+- Why AI can deform this: Static close-up can be tested with AI, but it must pass product fidelity review.
+- Why real/fallback/verification is needed: Fallback source is real_shot if AI or simplification fails.
+- Product fact to confirm: product shape, part count, color, material, motion, and claim safety
 - Review status: draft

@@ -15,6 +15,7 @@
     "economics",
     "output_directory",
     "production_brief",
+    "product_fidelity_profile",
     "creative_angles",
     "hooks",
     "ugc_scripts",
@@ -73,6 +74,9 @@
       "type": "object"
     },
     "production_brief": {
+      "type": "object"
+    },
+    "product_fidelity_profile": {
       "type": "object"
     },
     "creative_angles": {
@@ -291,6 +295,7 @@
           "action",
           "lighting",
           "product_constraints",
+          "forbidden_visual_errors",
           "negative_prompt",
           "duration",
           "product_fidelity_warning",
@@ -339,6 +344,12 @@
             "type": "string"
           },
           "product_constraints": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "forbidden_visual_errors": {
             "type": "array",
             "items": {
               "type": "string"
@@ -401,6 +412,9 @@
           "product_fidelity_required",
           "deformation_risk",
           "source_decision_reason",
+          "why_ai_can_deform",
+          "why_real_or_fallback_needed",
+          "product_fact_to_confirm",
           "review_status"
         ],
         "properties": {
@@ -427,6 +441,15 @@
             "type": "string"
           },
           "source_decision_reason": {
+            "type": "string"
+          },
+          "why_ai_can_deform": {
+            "type": "string"
+          },
+          "why_real_or_fallback_needed": {
+            "type": "string"
+          },
+          "product_fact_to_confirm": {
             "type": "string"
           },
           "product_fidelity_required": {
@@ -589,6 +612,12 @@
         },
         "product_overlay_allowed": {
           "type": "boolean"
+        },
+        "matched_assets": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
         }
       }
     }

@@ -1,0 +1,293 @@
+{
+  "schema_version": "product_input.v1",
+  "product": {
+    "id": "sample-4in1-charging-cable",
+    "name": "4-in-1 Fast Charging Cable",
+    "category": "Mobile charging accessory",
+    "positioning": "A soft pink 4-in-1 charging cable with two connector heads on each end for common charger and device ports.",
+    "source": {
+      "supplier_reference": "sample-only",
+      "source_note": "Synthetic non-private fixture from user-provided product facts; not a supplier recommendation."
+    }
+  },
+  "market": {
+    "channel": "tiktok_shop_us",
+    "region": "US",
+    "currency": "USD",
+    "target_customer": "US TikTok shoppers who want one travel-friendly cable for multiple charger and device combinations."
+  },
+  "economics": {
+    "landed_cost": 3.4,
+    "target_price": 14.99,
+    "fulfillment_cost": 3.95,
+    "referral_fee_rate": 0.08,
+    "sample_cost": 6.0
+  },
+  "content": {
+    "audience": "People who carry multiple devices or chargers and want fewer loose cables in a bag, car, desk, or travel pouch.",
+    "primary_pain_points": [
+      "Carrying separate charging cables for different ports gets messy.",
+      "It is easy to grab the wrong cable when traveling.",
+      "Cheap AI-looking product videos can make connector details look untrustworthy."
+    ],
+    "proof_points": [
+      "One cable body with two connector heads on each end.",
+      "Charger side includes USB-A and USB-C.",
+      "Device side includes USB-C and Lightning.",
+      "Connector heads can merge together or split apart.",
+      "Soft pink cable with breathing or gradient light effect."
+    ],
+    "content_angles": [
+      {
+        "id": "one-cable-four-options",
+        "hook": "One cable, four connector options, but the connector details have to be shown correctly.",
+        "promise": "Show a clean overview of the 4-in-1 structure without inventing extra cables."
+      },
+      {
+        "id": "travel-bag-cable-reset",
+        "hook": "If your bag has three charging cables, this is the kind of cable you wanted to pack.",
+        "promise": "Show a travel setup where one cable replaces multiple loose cables."
+      },
+      {
+        "id": "connector-split-merge-proof",
+        "hook": "The important part is how the connector heads split and merge.",
+        "promise": "Show the high-risk connector action clearly with real-shot fallback."
+      }
+    ],
+    "claim_guardrails": [
+      "Do not exaggerate charging speed without verified wattage and device compatibility.",
+      "Do not claim universal compatibility beyond the visible USB-A, USB-C, and Lightning connector types.",
+      "Do not imply Apple certification, MFi approval, safety certification, or warranty unless verified.",
+      "Do not show impossible simultaneous charging states."
+    ]
+  },
+  "production": {
+    "format": "vertical_9_16",
+    "resolution": "1080x1920",
+    "duration_seconds": 30,
+    "language": "en-US",
+    "required_outputs": [
+      "production_run",
+      "brief",
+      "creative_angles",
+      "hooks",
+      "ugc_scripts",
+      "storyboard",
+      "ai_video_prompts",
+      "real_shot_list",
+      "hybrid_edit_plan",
+      "human_review_sheet"
+    ],
+    "asset_requirements": [
+      "Front product photo showing full pink cable",
+      "Connector close-up showing USB-A and USB-C charger side",
+      "Connector close-up showing USB-C and Lightning device side",
+      "In-hand photo showing split connector heads",
+      "Demo video showing split and merge action",
+      "Photo or video showing breathing light effect",
+      "Packaging photo if packaging appears"
+    ]
+  },
+  "review": {
+    "manual_review_required": true,
+    "review_notes": [
+      "Confirm the cable remains one cable, not four separate cables.",
+      "Confirm exactly two connector heads appear on each end.",
+      "Confirm USB-A, USB-C, USB-C, and Lightning connector types are preserved.",
+      "Reject any AI result with extra connectors, wrong connector type, wrong cable count, or unsupported fast-charging claims."
+    ]
+  },
+  "product_fidelity_profile": {
+    "product_structure_summary": "A single soft pink cable with two connector heads on each end. Charger side has USB-A and USB-C. Device side has USB-C and Lightning. Each end's two connector heads can merge together or split apart. The cable has a breathing or gradient light effect.",
+    "critical_visual_features": [
+      "Must remain one cable, not four separate cables.",
+      "Must show exactly two connector heads on each end.",
+      "Charger side connector types are USB-A and USB-C.",
+      "Device side connector types are USB-C and Lightning.",
+      "Soft pink cable color must be preserved.",
+      "Breathing or gradient light effect must not be invented into unrelated LEDs or wrong colors."
+    ],
+    "connectors_or_parts": [
+      "USB-A charger-side connector head",
+      "USB-C charger-side connector head",
+      "USB-C device-side connector head",
+      "Lightning device-side connector head",
+      "Two connector heads per cable end",
+      "Single soft pink cable body",
+      "Split/merge connector head mechanism",
+      "Breathing or gradient light area"
+    ],
+    "movable_or_stateful_parts": [
+      "Connector heads can merge together.",
+      "Connector heads can split apart.",
+      "Cable can be plugged into charger.",
+      "Cable can be plugged into phone.",
+      "Breathing or gradient light can be on or visible."
+    ],
+    "required_accurate_states": [
+      "Charger-side USB-A and USB-C connector heads visible as two heads.",
+      "Device-side USB-C and Lightning connector heads visible as two heads.",
+      "Split state shows two connector heads per end, not extra heads.",
+      "Merged state keeps each end's two connector heads correctly aligned.",
+      "Light effect is shown only as a cable light effect, not as impossible device behavior."
+    ],
+    "high_risk_actions": [
+      "connector close-up",
+      "connector split",
+      "connector merge",
+      "plugging into phone",
+      "plugging into charger",
+      "breathing light effect",
+      "hand manipulation of connector heads",
+      "showing all 4 connector types",
+      "simultaneous charging state"
+    ],
+    "material_and_texture": [
+      "Soft pink cable jacket.",
+      "Connector housings must not become bulky adapters unless reference shows them.",
+      "Do not invent braided, metallic, transparent, or glowing materials beyond the stated light effect."
+    ],
+    "color_constraints": [
+      "Cable remains soft pink.",
+      "Do not recolor the cable black, white, blue, rainbow, or metallic.",
+      "Light effect may be breathing or gradient only if it does not alter cable structure."
+    ],
+    "size_or_scale_constraints": [
+      "Keep one normal cable scale relative to hands and phone.",
+      "Do not enlarge connector heads into oversized adapters.",
+      "Do not shrink connectors until types become unreadable."
+    ],
+    "lighting_or_effects": [
+      "Breathing light or gradient light effect may be visible.",
+      "Do not show impossible charging states.",
+      "Do not make the entire cable a neon tube unless verified by reference."
+    ],
+    "packaging_or_label_constraints": [
+      "Do not invent brand names, certification logos, MFi claims, charging wattage, or packaging text.",
+      "Packaging may appear only if a real packaging reference is provided."
+    ],
+    "forbidden_visual_errors": [
+      "Do not turn the single cable into multiple cables.",
+      "Do not add extra connectors.",
+      "Keep exactly two connector heads on each end.",
+      "Preserve USB-A, USB-C, USB-C, and Lightning connector types.",
+      "Do not change Lightning into USB-C.",
+      "Do not change USB-A into USB-C.",
+      "Do not merge the two cable ends into one wrong adapter.",
+      "Do not alter the soft pink cable color.",
+      "Do not show impossible charging states.",
+      "Do not invent unsupported charging speed claims."
+    ],
+    "ai_generation_policy": {
+      "ai_trial_allowed_for_product_closeups": true,
+      "ai_trial_allowed_for_handheld": false,
+      "ai_trial_allowed_for_in_use_scene": true,
+      "real_shot_required_for_actions": true,
+      "product_overlay_preferred": true,
+      "human_review_required_for_all_product_shots": true
+    },
+    "reference_assets": [
+      {
+        "asset_id": "cable-full-product-placeholder",
+        "asset_type": "product_photo",
+        "file_path": "assets/source/placeholder-4in1-cable-front-product.jpg",
+        "view": "front",
+        "shows": [
+          "single pink cable",
+          "full cable structure",
+          "two connector heads on each end"
+        ],
+        "use_for": [
+          "product overview",
+          "product overlay",
+          "cable count verification",
+          "color verification"
+        ],
+        "notes": "Placeholder path; replace later with real full product photo."
+      },
+      {
+        "asset_id": "charger-side-connectors-placeholder",
+        "asset_type": "connector_closeup",
+        "file_path": "assets/source/placeholder-charger-side-usba-usbc-closeup.jpg",
+        "view": "connector",
+        "shows": [
+          "USB-A charger-side connector",
+          "USB-C charger-side connector",
+          "two connector heads on charger side"
+        ],
+        "use_for": [
+          "connector close-up",
+          "connector type verification",
+          "AI prompt reference"
+        ],
+        "notes": "Placeholder path; replace later with real USB-A and USB-C charger-side close-up."
+      },
+      {
+        "asset_id": "device-side-connectors-placeholder",
+        "asset_type": "connector_closeup",
+        "file_path": "assets/source/placeholder-device-side-usbc-lightning-closeup.jpg",
+        "view": "connector",
+        "shows": [
+          "USB-C device-side connector",
+          "Lightning device-side connector",
+          "two connector heads on device side"
+        ],
+        "use_for": [
+          "connector close-up",
+          "connector type verification",
+          "AI prompt reference"
+        ],
+        "notes": "Placeholder path; replace later with real USB-C and Lightning device-side close-up."
+      },
+      {
+        "asset_id": "split-merge-demo-placeholder",
+        "asset_type": "demo_video",
+        "file_path": "assets/source/placeholder-split-merge-demo-video.mp4",
+        "view": "in_use",
+        "shows": [
+          "connector split state",
+          "connector merge state",
+          "hand manipulation of connector heads"
+        ],
+        "use_for": [
+          "split merge verification",
+          "real shot fallback",
+          "motion reference"
+        ],
+        "notes": "Placeholder path; replace later with real demo video showing split and merge action."
+      },
+      {
+        "asset_id": "breathing-light-placeholder",
+        "asset_type": "demo_video",
+        "file_path": "assets/source/placeholder-breathing-light-demo-video.mp4",
+        "view": "close_up",
+        "shows": [
+          "breathing light effect",
+          "gradient light effect",
+          "soft pink cable color"
+        ],
+        "use_for": [
+          "light effect verification",
+          "AI prompt reference",
+          "real shot fallback"
+        ],
+        "notes": "Placeholder path; replace later with real light effect video or close-up."
+      },
+      {
+        "asset_id": "packaging-placeholder",
+        "asset_type": "packaging_photo",
+        "file_path": "assets/source/placeholder-4in1-cable-packaging.jpg",
+        "view": "packaging",
+        "shows": [
+          "packaging layout",
+          "packaging text if used"
+        ],
+        "use_for": [
+          "packaging verification",
+          "label text verification"
+        ],
+        "notes": "Placeholder path; avoid packaging shots until real package photo is supplied."
+      }
+    ]
+  }
+}

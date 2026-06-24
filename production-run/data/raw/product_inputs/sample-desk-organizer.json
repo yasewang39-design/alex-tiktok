@@ -76,5 +76,95 @@
       "Check TikTok Shop category, listing policy, and packaging constraints before launch.",
       "Confirm the product can be shown safely without overstating load-bearing performance."
     ]
+  },
+  "product_fidelity_profile": {
+    "product_structure_summary": "A compact clip-on desk tray with a raised lip and fold-flat behavior that must not be overstated without real product proof.",
+    "critical_visual_features": [
+      "Single tray body",
+      "Raised edge or lip",
+      "Desk-edge placement",
+      "Fold-flat profile only if reference asset confirms it"
+    ],
+    "connectors_or_parts": [
+      "Tray body",
+      "Desk-edge clip or support area",
+      "Raised lip"
+    ],
+    "movable_or_stateful_parts": [
+      "Fold-flat state if verified by reference asset"
+    ],
+    "required_accurate_states": [
+      "Placed on desk edge",
+      "Static close-up of raised lip",
+      "Folded state only if verified"
+    ],
+    "high_risk_actions": [
+      "Attaching the tray to the desk edge",
+      "Folding or unfolding the tray",
+      "Showing heavy objects on the tray"
+    ],
+    "material_and_texture": [
+      "Material is unverified; avoid inventing wood, metal, silicone, or premium finish claims."
+    ],
+    "color_constraints": [
+      "Do not invent exact color unless reference assets confirm it."
+    ],
+    "size_or_scale_constraints": [
+      "Do not imply load capacity or large object support without measurement.",
+      "Do not show laptops, monitors, or heavy objects placed on the tray."
+    ],
+    "lighting_or_effects": [
+      "No product lighting effects are known."
+    ],
+    "packaging_or_label_constraints": [
+      "Do not invent packaging text, logos, ratings, or certifications."
+    ],
+    "forbidden_visual_errors": [
+      "Do not change the tray into a drawer or shelf.",
+      "Do not add extra compartments unless verified.",
+      "Do not show heavy load-bearing use without evidence.",
+      "Do not invent logos, certifications, or packaging claims."
+    ],
+    "ai_generation_policy": {
+      "ai_trial_allowed_for_product_closeups": true,
+      "ai_trial_allowed_for_handheld": true,
+      "ai_trial_allowed_for_in_use_scene": true,
+      "real_shot_required_for_actions": true,
+      "product_overlay_preferred": true,
+      "human_review_required_for_all_product_shots": true
+    },
+    "reference_assets": [
+      {
+        "asset_id": "desk-organizer-front-placeholder",
+        "asset_type": "product_photo",
+        "file_path": "assets/source/placeholder-desk-organizer-front.jpg",
+        "view": "front",
+        "shows": [
+          "tray body",
+          "raised lip"
+        ],
+        "use_for": [
+          "product close-up",
+          "product overlay",
+          "shape verification"
+        ],
+        "notes": "Placeholder path for future real front product photo."
+      },
+      {
+        "asset_id": "desk-organizer-in-use-placeholder",
+        "asset_type": "in_hand_photo",
+        "file_path": "assets/source/placeholder-desk-organizer-in-use.jpg",
+        "view": "in_use",
+        "shows": [
+          "desk-edge placement",
+          "scale"
+        ],
+        "use_for": [
+          "in-use scene",
+          "scale verification"
+        ],
+        "notes": "Placeholder path for future real desk-edge usage photo."
+      }
+    ]
   }
 }

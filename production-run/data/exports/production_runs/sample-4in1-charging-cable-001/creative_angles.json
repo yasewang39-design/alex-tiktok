@@ -1,0 +1,29 @@
+[
+  {
+    "angle_id": "one-cable-four-options",
+    "angle_name": "One Cable Four Options",
+    "target_pain": "Carrying separate charging cables for different ports gets messy.",
+    "promise": "Show a clean overview of the 4-in-1 structure without inventing extra cables.",
+    "seed_hook": "One cable, four connector options, but the connector details have to be shown correctly.",
+    "risk_notes": "Keep claims limited to visible organization use; verify exact specs before stating them.",
+    "review_status": "draft"
+  },
+  {
+    "angle_id": "travel-bag-cable-reset",
+    "angle_name": "Travel Bag Cable Reset",
+    "target_pain": "It is easy to grab the wrong cable when traveling.",
+    "promise": "Show a travel setup where one cable replaces multiple loose cables.",
+    "seed_hook": "If your bag has three charging cables, this is the kind of cable you wanted to pack.",
+    "risk_notes": "Keep claims limited to visible organization use; verify exact specs before stating them.",
+    "review_status": "draft"
+  },
+  {
+    "angle_id": "connector-split-merge-proof",
+    "angle_name": "Connector Split Merge Proof",
+    "target_pain": "Cheap AI-looking product videos can make connector details look untrustworthy.",
+    "promise": "Show the high-risk connector action clearly with real-shot fallback.",
+    "seed_hook": "The important part is how the connector heads split and merge.",
+    "risk_notes": "Keep claims limited to visible organization use; verify exact specs before stating them.",
+    "review_status": "draft"
+  }
+]

@@ -11,7 +11,8 @@
     "economics",
     "content",
     "production",
-    "review"
+    "review",
+    "product_fidelity_profile"
   ],
   "properties": {
     "schema_version": {
@@ -249,6 +250,195 @@
           "items": {
             "type": "string",
             "minLength": 1
+          }
+        }
+      }
+    },
+    "product_fidelity_profile": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "product_structure_summary",
+        "critical_visual_features",
+        "connectors_or_parts",
+        "movable_or_stateful_parts",
+        "required_accurate_states",
+        "high_risk_actions",
+        "material_and_texture",
+        "color_constraints",
+        "size_or_scale_constraints",
+        "lighting_or_effects",
+        "packaging_or_label_constraints",
+        "forbidden_visual_errors",
+        "ai_generation_policy",
+        "reference_assets"
+      ],
+      "properties": {
+        "product_structure_summary": {
+          "type": "string",
+          "minLength": 1
+        },
+        "critical_visual_features": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "connectors_or_parts": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "movable_or_stateful_parts": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required_accurate_states": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "high_risk_actions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "material_and_texture": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "color_constraints": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "size_or_scale_constraints": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "lighting_or_effects": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "packaging_or_label_constraints": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "forbidden_visual_errors": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "ai_generation_policy": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "ai_trial_allowed_for_product_closeups",
+            "ai_trial_allowed_for_handheld",
+            "ai_trial_allowed_for_in_use_scene",
+            "real_shot_required_for_actions",
+            "product_overlay_preferred",
+            "human_review_required_for_all_product_shots"
+          ],
+          "properties": {
+            "ai_trial_allowed_for_product_closeups": {
+              "type": "boolean"
+            },
+            "ai_trial_allowed_for_handheld": {
+              "type": "boolean"
+            },
+            "ai_trial_allowed_for_in_use_scene": {
+              "type": "boolean"
+            },
+            "real_shot_required_for_actions": {
+              "type": "boolean"
+            },
+            "product_overlay_preferred": {
+              "type": "boolean"
+            },
+            "human_review_required_for_all_product_shots": {
+              "type": "boolean"
+            }
+          }
+        },
+        "reference_assets": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "asset_id",
+              "asset_type",
+              "file_path",
+              "view",
+              "shows",
+              "use_for",
+              "notes"
+            ],
+            "properties": {
+              "asset_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "asset_type": {
+                "enum": [
+                  "product_photo",
+                  "packaging_photo",
+                  "connector_closeup",
+                  "in_hand_photo",
+                  "demo_video",
+                  "product_diagram",
+                  "other"
+                ]
+              },
+              "file_path": {
+                "type": "string"
+              },
+              "view": {
+                "type": "string"
+              },
+              "shows": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "use_for": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "notes": {
+                "type": "string"
+              }
+            }
           }
         }
       }

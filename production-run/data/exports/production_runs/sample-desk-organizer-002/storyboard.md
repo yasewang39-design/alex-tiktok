@@ -39,7 +39,7 @@
 - AI trial allowed: True
 - Product fidelity required: high
 - Deformation risk: medium
-- Source decision reason: AI may help with lifestyle context, but the product must come from reference assets.
+- Source decision reason: Profile allows AI lifestyle/background generation, but product structure should come from reference assets or product overlay.
 - Review status: draft
 
 ## messy-desk-reset-15s-s03
@@ -207,7 +207,7 @@
 - AI trial allowed: True
 - Product fidelity required: high
 - Deformation risk: medium
-- Source decision reason: Lifestyle background can be AI-generated, but product identity must be constrained.
+- Source decision reason: Profile allows AI lifestyle/background generation, but product structure should come from reference assets or product overlay.
 - Review status: draft
 
 ## tiny-apartment-workspace-15s-s01
@@ -249,7 +249,7 @@
 - AI trial allowed: True
 - Product fidelity required: high
 - Deformation risk: medium
-- Source decision reason: AI may help with lifestyle context, but the product must come from reference assets.
+- Source decision reason: Profile allows AI lifestyle/background generation, but product structure should come from reference assets or product overlay.
 - Review status: draft
 
 ## tiny-apartment-workspace-15s-s03
@@ -417,7 +417,7 @@
 - AI trial allowed: True
 - Product fidelity required: high
 - Deformation risk: medium
-- Source decision reason: Lifestyle background can be AI-generated, but product identity must be constrained.
+- Source decision reason: Profile allows AI lifestyle/background generation, but product structure should come from reference assets or product overlay.
 - Review status: draft
 
 ## desk-clutter-reset-15s-s01
@@ -459,7 +459,7 @@
 - AI trial allowed: True
 - Product fidelity required: high
 - Deformation risk: medium
-- Source decision reason: AI may help with lifestyle context, but the product must come from reference assets.
+- Source decision reason: Profile allows AI lifestyle/background generation, but product structure should come from reference assets or product overlay.
 - Review status: draft
 
 ## desk-clutter-reset-15s-s03
@@ -627,5 +627,5 @@
 - AI trial allowed: True
 - Product fidelity required: high
 - Deformation risk: medium
-- Source decision reason: Lifestyle background can be AI-generated, but product identity must be constrained.
+- Source decision reason: Profile allows AI lifestyle/background generation, but product structure should come from reference assets or product overlay.
 - Review status: draft

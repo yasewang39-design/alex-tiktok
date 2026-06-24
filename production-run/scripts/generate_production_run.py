@@ -113,7 +113,6 @@ CSV_FIELDS = [
     "first_3s_strength",
     "product_visibility",
     "needs_edit_reason",
-    "reviewer_notes",
     "recommended_source",
     "fallback_source",
     "ai_trial_allowed",
@@ -130,7 +129,16 @@ CSV_FIELDS = [
     "ai_trial_passed",
     "fallback_needed",
     "reference_assets_ready",
+    "critical_features_match",
+    "connector_count_correct",
+    "connector_type_correct",
+    "cable_count_correct",
+    "split_merge_state_correct",
+    "light_effect_correct",
+    "unsupported_claim_present",
+    "product_overlay_needed",
     "fallback_decision",
+    "reviewer_notes",
 ]
 
 
@@ -206,6 +214,9 @@ def validate_product_input(data: dict[str, Any]) -> list[str]:
         "production.language",
         "review.manual_review_required",
     ]
+
+    if "product_fidelity_profile" not in data or not isinstance(data.get("product_fidelity_profile"), dict):
+        errors.append("missing required product_fidelity_profile")
 
     for field in required_fields:
         value = get_path(data, field)
@@ -331,10 +342,219 @@ def output_directory_contract(run_id: str) -> dict[str, Any]:
     }
 
 
+def get_product_fidelity_profile(product_input: dict[str, Any]) -> dict[str, Any]:
+    profile = product_input.get("product_fidelity_profile")
+    if isinstance(profile, dict):
+        return profile
+    return {}
+
+
+def profile_list(profile: dict[str, Any], key: str) -> list[str]:
+    value = profile.get(key)
+    if not isinstance(value, list):
+        return []
+    return [str(item) for item in value if str(item).strip()]
+
+
+def profile_forbidden_errors(profile: dict[str, Any]) -> list[str]:
+    return profile_list(profile, "forbidden_visual_errors")
+
+
+def profile_text(profile: dict[str, Any]) -> str:
+    pieces = [str(profile.get("product_structure_summary", ""))]
+    for key in (
+        "critical_visual_features",
+        "connectors_or_parts",
+        "movable_or_stateful_parts",
+        "required_accurate_states",
+        "high_risk_actions",
+        "lighting_or_effects",
+        "forbidden_visual_errors",
+    ):
+        pieces.extend(profile_list(profile, key))
+    return " ".join(pieces).lower()
+
+
+def is_charging_cable_profile(profile: dict[str, Any]) -> bool:
+    text = profile_text(profile)
+    return "usb-a" in text and "lightning" in text and "single cable" in text
+
+
+def action_terms_for_profile(profile: dict[str, Any]) -> list[str]:
+    terms: list[str] = []
+    for item in profile_list(profile, "high_risk_actions"):
+        terms.extend([part.strip().lower() for part in re.split(r"[/,;]", item) if part.strip()])
+    return terms
+
+
+def risk_reason_from_profile(shot: dict[str, Any], profile: dict[str, Any]) -> str:
+    visual_text = " ".join(
+        str(shot.get(key, "")) for key in ("visual", "voiceover", "on_screen_text", "ai_generation_notes", "risk_notes")
+    ).lower()
+    matched = [term for term in action_terms_for_profile(profile) if term and term in visual_text]
+    if matched:
+        return f"Profile high-risk action matched: {', '.join(sorted(set(matched)))}."
+    if any(term in visual_text for term in ("connector", "usb", "lightning", "split", "merge", "plug", "breathing light")):
+        return "Shot shows connector, split/merge, plug-in, or light-state details from the fidelity profile."
+    return "Shot does not match a high-risk product action from the fidelity profile."
+
+
+def apply_profile_source_strategy(shot: dict[str, Any], profile: dict[str, Any]) -> None:
+    if not profile:
+        return
+    visual_text = " ".join(
+        str(shot.get(key, "")) for key in ("visual", "voiceover", "on_screen_text", "ai_generation_notes", "risk_notes")
+    ).lower()
+    visible_product_text = " ".join(str(shot.get(key, "")) for key in ("visual", "props")).lower()
+    strategy = shot["source_strategy"]
+    policy = profile.get("ai_generation_policy", {}) if isinstance(profile.get("ai_generation_policy"), dict) else {}
+    connector_or_state = any(
+        term in visible_product_text
+        for term in (
+            "connector",
+            "usb-a",
+            "usb-c",
+            "lightning",
+            "split",
+            "merge",
+            "breathing light",
+            "gradient light",
+            "all 4 connector",
+        )
+    )
+    plug_action = any(term in visible_product_text for term in ("plugging into", "plugged into", "plug-in action", "plug into"))
+    if "no visible plug-in action" in visible_product_text:
+        plug_action = False
+    connector_or_state = connector_or_state or plug_action
+    lifestyle_context = any(
+        term in visible_product_text
+        for term in ("lifestyle", "desk setup", "messy", "travel bag", "bag", "background", "creator reaction")
+    )
+    reason = risk_reason_from_profile(shot, profile)
+
+    if connector_or_state:
+        if policy.get("real_shot_required_for_actions", False):
+            strategy.update(
+                {
+                    "recommended_source": "real_shot",
+                    "fallback_source": "real_shot",
+                    "ai_trial_allowed": False,
+                    "product_fidelity_required": "exact",
+                    "deformation_risk": "high",
+                    "product_fact_risk": "high",
+                    "trust_risk": "high",
+                    "source_decision_reason": (
+                        f"{reason} AI can change connector count, connector type, split/merge state, cable count, or light state. "
+                        "Use real shot or high-risk verification and confirm connector count, connector type, cable count, split/merge state, and light effect."
+                    ),
+                }
+            )
+        else:
+            strategy.update(
+                {
+                    "recommended_source": "ai_trial",
+                    "fallback_source": "real_shot",
+                    "ai_trial_allowed": True,
+                    "product_fidelity_required": "exact",
+                    "deformation_risk": "medium",
+                    "product_fact_risk": "high",
+                    "trust_risk": "medium",
+                    "source_decision_reason": f"{reason} AI trial is allowed, but exact product fidelity review is required.",
+                }
+            )
+        return
+
+    if lifestyle_context and shot.get("product_visibility") != "none" and policy.get("product_overlay_preferred", False):
+        strategy.update(
+            {
+                "recommended_source": "ai_background_with_real_product",
+                "fallback_source": "product_photo_overlay",
+                "ai_trial_allowed": True,
+                "product_fidelity_required": "high" if shot.get("product_visibility") != "none" else "low",
+                "deformation_risk": "medium" if shot.get("product_visibility") != "none" else "low",
+                "product_fact_risk": "medium" if shot.get("product_visibility") != "none" else "low",
+                "trust_risk": "medium",
+                "source_decision_reason": (
+                    "Profile allows AI lifestyle/background generation, but product structure should come from reference assets or product overlay."
+                ),
+            }
+        )
+
+
+def profile_reference_assets_for_shot(shot: dict[str, Any], profile: dict[str, Any]) -> list[dict[str, Any]]:
+    assets = profile.get("reference_assets")
+    if not isinstance(assets, list):
+        return []
+    visual_text = " ".join(
+        str(shot.get(key, "")) for key in ("visual", "voiceover", "on_screen_text", "ai_generation_notes", "risk_notes")
+    ).lower()
+    selected: list[dict[str, Any]] = []
+    for asset in assets:
+        if not isinstance(asset, dict):
+            continue
+        haystack = " ".join(
+            [
+                str(asset.get("asset_type", "")),
+                str(asset.get("view", "")),
+                " ".join(str(item) for item in asset.get("shows", []) if isinstance(asset.get("shows"), list)),
+                " ".join(str(item) for item in asset.get("use_for", []) if isinstance(asset.get("use_for"), list)),
+            ]
+        ).lower()
+        if any(term in visual_text for term in ("connector", "usb", "lightning", "split", "merge", "plug")) and any(
+            term in haystack for term in ("connector", "usb", "lightning", "split", "merge", "demo")
+        ):
+            selected.append(asset)
+        elif any(term in visual_text for term in ("light", "breathing", "gradient")) and "light" in haystack:
+            selected.append(asset)
+        elif any(term in visual_text for term in ("packaging", "label")) and "packaging" in haystack:
+            selected.append(asset)
+        elif shot.get("product_visibility") in {"medium", "high"} and any(
+            term in haystack for term in ("front", "product", "in_hand", "in_use", "color")
+        ):
+            selected.append(asset)
+    if selected:
+        return selected[:4]
+    return [asset for asset in assets if isinstance(asset, dict)][:2]
+
+
+def use_cases_for_profile(profile: dict[str, Any]) -> list[str]:
+    if is_charging_cable_profile(profile):
+        return [
+            "Travel pouch charging setup",
+            "Desk charging setup with fewer loose cables",
+            "Car, bag, and everyday carry charging context",
+            "Connector fit check before use",
+        ]
+    return [
+        "Small desk work setup",
+        "Remote work cable and accessory organization",
+        "Dorm or apartment desk reset",
+    ]
+
+
+def evidence_gaps_for_profile(profile: dict[str, Any]) -> list[str]:
+    if is_charging_cable_profile(profile):
+        return [
+            "Real full-product photo showing one soft pink cable",
+            "Connector close-ups for USB-A, USB-C, USB-C, and Lightning",
+            "Real split/merge demo video",
+            "Real breathing or gradient light footage",
+            "Verified charging wattage, compatibility, certifications, and packaging claims",
+        ]
+    return [
+        "Verified dimensions",
+        "Verified material",
+        "Verified load capacity",
+        "Real product photos from front, close-up, in-hand, and in-use views",
+        "Packaging reference if packaging will appear",
+    ]
+
+
 def build_brief(product_input: dict[str, Any]) -> dict[str, Any]:
     content = product_input["content"]
     product = product_input["product"]
     production = product_input["production"]
+    profile = get_product_fidelity_profile(product_input)
     return {
         "product_summary": {
             "name": product["name"],
@@ -342,11 +562,7 @@ def build_brief(product_input: dict[str, Any]) -> dict[str, Any]:
             "positioning": product["positioning"],
         },
         "target_audience": content["audience"],
-        "use_cases": [
-            "Small desk work setup",
-            "Remote work cable and accessory organization",
-            "Dorm or apartment desk reset",
-        ],
+        "use_cases": use_cases_for_profile(profile),
         "core_selling_points": content.get("proof_points", []),
         "risky_claims": content.get("claim_guardrails", []),
         "banned_claims": [
@@ -354,13 +570,8 @@ def build_brief(product_input: dict[str, Any]) -> dict[str, Any]:
             "Do not make medical, financial, safety, or performance claims that are not supported.",
             "Do not claim measured capacity, dimensions, or material unless verified.",
         ],
-        "evidence_gaps": [
-            "Verified dimensions",
-            "Verified material",
-            "Verified load capacity",
-            "Real product photos from front, close-up, in-hand, and in-use views",
-            "Packaging reference if packaging will appear",
-        ],
+        "evidence_gaps": evidence_gaps_for_profile(profile),
+        "product_fidelity_profile": profile,
         "format": {
             "aspect_ratio": production["format"],
             "resolution": production["resolution"],
@@ -711,37 +922,316 @@ def shot_templates(duration: int) -> list[dict[str, Any]]:
     ]
 
 
-def build_storyboard(scripts: list[dict[str, Any]]) -> list[dict[str, Any]]:
+def cable_shot_templates(duration: int) -> list[dict[str, Any]]:
+    if duration == 15:
+        return [
+            {
+                "beat": "opening",
+                "duration_seconds": 3,
+                "shot_category": "attention_emotion",
+                "visual": "Messy cable pain point on a desk or travel pouch before the product appears.",
+                "voiceover": "If your bag has too many charging cables, start here.",
+                "on_screen_text": "Too many cables?",
+                "product_visibility": "none",
+                "props": ["desk", "travel pouch", "generic cables"],
+                "ai_generation_notes": "AI can generate this pain point because it does not show product facts.",
+                "risk_notes": "Do not imply this is a verified customer experience.",
+                "source_strategy": source_strategy(
+                    "ai_generated_ok",
+                    "stock_or_broll",
+                    True,
+                    "none",
+                    "low",
+                    "low",
+                    "low",
+                    "No product facts are shown; this only visualizes the messy cable pain point.",
+                ),
+            },
+            {
+                "beat": "demo",
+                "duration_seconds": 4,
+                "shot_category": "product_truth",
+                "visual": "Connector close-up showing one soft pink cable with exactly two connector heads on each end and all 4 connector types: USB-A, USB-C, USB-C, and Lightning.",
+                "voiceover": "The key detail is the connector layout: two heads on each end.",
+                "on_screen_text": "One cable. Two heads per end.",
+                "product_visibility": "high",
+                "props": ["real product", "connector close-up", "phone", "charger"],
+                "ai_generation_notes": "Use real shot or high-risk verification; AI often changes connector count or connector type.",
+                "risk_notes": "High deformation risk: connector count and connector type must be correct.",
+                "source_strategy": source_strategy(
+                    "real_shot",
+                    "real_shot",
+                    False,
+                    "exact",
+                    "high",
+                    "high",
+                    "high",
+                    "Connector close-up and all 4 connector types are product truth details that AI can easily deform.",
+                ),
+            },
+            {
+                "beat": "proof_or_reason",
+                "duration_seconds": 4,
+                "shot_category": "product_truth",
+                "visual": "Hand manipulation of connector heads showing split and merge state without adding extra connectors.",
+                "voiceover": "The heads split and merge, but the cable stays one cable.",
+                "on_screen_text": "Split / merge check",
+                "product_visibility": "high",
+                "props": ["real product", "hands", "connector heads"],
+                "ai_generation_notes": "Use real demo video for split and merge action.",
+                "risk_notes": "High deformation risk: AI may add connectors, merge the wrong ends, or invent an adapter.",
+                "source_strategy": source_strategy(
+                    "real_shot",
+                    "real_shot",
+                    False,
+                    "exact",
+                    "high",
+                    "high",
+                    "high",
+                    "Split/merge and hand manipulation can change product structure and must be verified with real shot.",
+                ),
+            },
+            {
+                "beat": "problem",
+                "duration_seconds": 2,
+                "shot_category": "lifestyle_background",
+                "visual": "Phone charging context on a desk with the real product overlaid; no visible plug-in action.",
+                "voiceover": "Use the right connector without packing extra cables.",
+                "on_screen_text": "Use product overlay",
+                "product_visibility": "medium",
+                "props": ["phone", "desk", "real product overlay"],
+                "ai_generation_notes": "AI can generate the desk and phone context; preserve the real product with overlay or reference.",
+                "risk_notes": "Avoid impossible charging state or wrong connector type.",
+                "source_strategy": source_strategy(
+                    "ai_background_with_real_product",
+                    "product_photo_overlay",
+                    True,
+                    "high",
+                    "medium",
+                    "medium",
+                    "medium",
+                    "Lifestyle background is AI-friendly if the visible cable comes from reference assets.",
+                ),
+            },
+            {
+                "beat": "cta",
+                "duration_seconds": 2,
+                "shot_category": "trust_building",
+                "visual": "Travel bag scene with one soft pink cable placed neatly in a pouch.",
+                "voiceover": "Pack one cable, then verify the connector match.",
+                "on_screen_text": "Check connector fit",
+                "product_visibility": "medium",
+                "props": ["travel pouch", "phone", "real product reference"],
+                "ai_generation_notes": "AI can generate the bag scene; use real product reference or overlay for the cable.",
+                "risk_notes": "Do not imply universal compatibility beyond the stated connector types.",
+                "source_strategy": source_strategy(
+                    "ai_background_with_real_product",
+                    "product_photo_overlay",
+                    True,
+                    "high",
+                    "medium",
+                    "medium",
+                    "medium",
+                    "Travel lifestyle context can be AI-generated if product identity is preserved.",
+                ),
+            },
+        ]
+
+    return [
+        {
+            "beat": "opening",
+            "duration_seconds": 3,
+            "shot_category": "attention_emotion",
+            "visual": "Messy cable pain point with multiple generic cables on a desk before the 4-in-1 cable appears.",
+            "voiceover": "This is the moment you realize you packed the wrong cable.",
+            "on_screen_text": "Wrong cable again?",
+            "product_visibility": "none",
+            "props": ["desk", "generic cables", "phone"],
+            "ai_generation_notes": "AI can generate this generic pain point; no product facts shown.",
+            "risk_notes": "Do not imply a verified buyer experience.",
+            "source_strategy": source_strategy(
+                "ai_generated_ok",
+                "stock_or_broll",
+                True,
+                "none",
+                "low",
+                "low",
+                "low",
+                "No product facts are shown; product fidelity is not at risk.",
+            ),
+        },
+        {
+            "beat": "problem",
+            "duration_seconds": 5,
+            "shot_category": "lifestyle_background",
+            "visual": "Travel bag scene with the real soft pink cable product overlaid, showing one cable instead of a tangle.",
+            "voiceover": "The goal is fewer loose cables, not fake connector details.",
+            "on_screen_text": "One cable setup",
+            "product_visibility": "medium",
+            "props": ["travel pouch", "phone", "charger", "real product overlay"],
+            "ai_generation_notes": "AI can generate bag and lifestyle background; use real product overlay for cable.",
+            "risk_notes": "The cable must remain one soft pink cable.",
+            "source_strategy": source_strategy(
+                "ai_background_with_real_product",
+                "product_photo_overlay",
+                True,
+                "high",
+                "medium",
+                "medium",
+                "medium",
+                "Lifestyle background can be AI-generated, but cable shape and color must come from product reference.",
+            ),
+        },
+        {
+            "beat": "demo",
+            "duration_seconds": 6,
+            "shot_category": "product_truth",
+            "visual": "Connector close-up of charger side: exactly two connector heads, USB-A and USB-C, on one end of the soft pink cable.",
+            "voiceover": "On the charger side, show USB-A and USB-C clearly.",
+            "on_screen_text": "USB-A + USB-C",
+            "product_visibility": "high",
+            "props": ["real product", "charger side connector close-up"],
+            "ai_generation_notes": "Use real connector close-up or high-risk verification.",
+            "risk_notes": "High deformation risk: AI may change USB-A into USB-C or add extra connectors.",
+            "source_strategy": source_strategy(
+                "real_shot",
+                "real_shot",
+                False,
+                "exact",
+                "high",
+                "high",
+                "high",
+                "Connector type and count are product facts; AI can deform them.",
+            ),
+        },
+        {
+            "beat": "demo",
+            "duration_seconds": 6,
+            "shot_category": "product_truth",
+            "visual": "Connector close-up of device side: exactly two connector heads, USB-C and Lightning, on the other end of the soft pink cable.",
+            "voiceover": "On the device side, show USB-C and Lightning clearly.",
+            "on_screen_text": "USB-C + Lightning",
+            "product_visibility": "high",
+            "props": ["real product", "device side connector close-up", "phone"],
+            "ai_generation_notes": "Use real connector close-up or high-risk verification.",
+            "risk_notes": "High deformation risk: AI may turn Lightning into USB-C or invent a third connector.",
+            "source_strategy": source_strategy(
+                "real_shot",
+                "real_shot",
+                False,
+                "exact",
+                "high",
+                "high",
+                "high",
+                "Device-side connector types are product facts and need real-shot verification.",
+            ),
+        },
+        {
+            "beat": "proof_or_reason",
+            "duration_seconds": 5,
+            "shot_category": "product_truth",
+            "visual": "Hand manipulation showing connector split and connector merge states while keeping one cable body.",
+            "voiceover": "Show the split and merge motion only if it matches the real product.",
+            "on_screen_text": "Split / merge must be real",
+            "product_visibility": "high",
+            "props": ["real product", "hands", "connector heads"],
+            "ai_generation_notes": "Use real demo video for this movement.",
+            "risk_notes": "High deformation risk: AI can create impossible split/merge states.",
+            "source_strategy": source_strategy(
+                "real_shot",
+                "real_shot",
+                False,
+                "exact",
+                "high",
+                "high",
+                "high",
+                "Split/merge state changes product structure and must be filmed or verified.",
+            ),
+        },
+        {
+            "beat": "proof_or_reason",
+            "duration_seconds": 5,
+            "shot_category": "product_truth",
+            "visual": "Breathing light effect or gradient light effect close-up on the soft pink cable without changing connector structure.",
+            "voiceover": "If the light effect is shown, keep it exactly as the real product shows it.",
+            "on_screen_text": "Verify light effect",
+            "product_visibility": "high",
+            "props": ["real product", "light effect close-up"],
+            "ai_generation_notes": "Use real light-effect footage or high-risk verification.",
+            "risk_notes": "High deformation risk: AI may invent LED locations, colors, or impossible charging states.",
+            "source_strategy": source_strategy(
+                "real_shot",
+                "real_shot",
+                False,
+                "exact",
+                "high",
+                "high",
+                "high",
+                "Lighting state is a product fact and can be misrepresented by AI.",
+            ),
+        },
+        {
+            "beat": "cta",
+            "duration_seconds": 5,
+            "shot_category": "trust_building",
+            "visual": "Creator reaction or background scene holding the cable package area out of focus; do not show detailed connector facts.",
+            "voiceover": "Before using the shot, verify the connectors match your device.",
+            "on_screen_text": "Verify connector fit",
+            "product_visibility": "low",
+            "props": ["creator hand", "desk background", "phone"],
+            "ai_generation_notes": "AI can generate the reaction or background scene; do not present it as a real buyer testimonial.",
+            "risk_notes": "Do not show packaging claims, fake ratings, or unsupported fast charging claims.",
+            "source_strategy": source_strategy(
+                "ai_generated_ok",
+                "stock_or_broll",
+                True,
+                "low",
+                "low",
+                "medium",
+                "medium",
+                "The shot carries attention and context, not product connector facts.",
+            ),
+        },
+    ]
+
+
+def build_storyboard(scripts: list[dict[str, Any]], product_input: dict[str, Any]) -> list[dict[str, Any]]:
+    profile = get_product_fidelity_profile(product_input)
+    template_builder = cable_shot_templates if is_charging_cable_profile(profile) else shot_templates
     shots: list[dict[str, Any]] = []
     for script in scripts:
-        for index, template in enumerate(shot_templates(script["duration_seconds"]), start=1):
+        for index, template in enumerate(template_builder(script["duration_seconds"]), start=1):
+            source = dict(template["source_strategy"])
+            shot = {
+                "shot_id": f"{script['script_id']}-s{index:02d}",
+                "script_id": script["script_id"],
+                "angle_id": script["angle_id"],
+                "shot_number": index,
+                "beat": template["beat"],
+                "shot_category": template["shot_category"],
+                "duration_seconds": template["duration_seconds"],
+                "visual": template["visual"],
+                "voiceover": template["voiceover"],
+                "on_screen_text": template["on_screen_text"],
+                "product_visibility": template["product_visibility"],
+                "props": template["props"],
+                "ai_generation_notes": template["ai_generation_notes"],
+                "risk_notes": template["risk_notes"],
+                "source_strategy": source,
+                "review_status": "draft",
+            }
+            apply_profile_source_strategy(shot, profile)
             shots.append(
-                {
-                    "shot_id": f"{script['script_id']}-s{index:02d}",
-                    "script_id": script["script_id"],
-                    "angle_id": script["angle_id"],
-                    "shot_number": index,
-                    "beat": template["beat"],
-                    "shot_category": template["shot_category"],
-                    "duration_seconds": template["duration_seconds"],
-                    "visual": template["visual"],
-                    "voiceover": template["voiceover"],
-                    "on_screen_text": template["on_screen_text"],
-                    "product_visibility": template["product_visibility"],
-                    "props": template["props"],
-                    "ai_generation_notes": template["ai_generation_notes"],
-                    "risk_notes": template["risk_notes"],
-                    "source_strategy": template["source_strategy"],
-                    "review_status": "draft",
-                }
+                shot
             )
     return shots
 
 
-def reference_assets_for_shot(shot: dict[str, Any]) -> dict[str, Any]:
+def reference_assets_for_shot(shot: dict[str, Any], profile: dict[str, Any]) -> dict[str, Any]:
     source = shot["source_strategy"]["recommended_source"]
     visibility = shot["product_visibility"]
     requires_reference = source in {"ai_trial", "ai_background_with_real_product"} or visibility in {"medium", "high"}
+    matched_assets = profile_reference_assets_for_shot(shot, profile)
     views: list[str]
     if visibility == "high":
         views = ["front", "close_up", "in_hand", "in_use"]
@@ -753,6 +1243,10 @@ def reference_assets_for_shot(shot: dict[str, Any]) -> dict[str, Any]:
         views.append("packaging")
     if "attach" in shot["visual"].lower() or "clip" in shot["visual"].lower():
         views.append("connector")
+    for asset in matched_assets:
+        view = str(asset.get("view", "")).strip()
+        if view and view not in views:
+            views.append(view)
     return {
         "required_product_reference": bool(requires_reference),
         "preferred_reference_views": sorted(set(views), key=views.index) if views else [],
@@ -760,10 +1254,13 @@ def reference_assets_for_shot(shot: dict[str, Any]) -> dict[str, Any]:
         if requires_reference
         else "No product reference is required because the shot does not carry product facts.",
         "product_overlay_allowed": source == "ai_background_with_real_product" or shot["source_strategy"]["fallback_source"] == "product_photo_overlay",
+        "matched_assets": matched_assets,
     }
 
 
-def build_ai_video_prompts(storyboard: list[dict[str, Any]]) -> list[dict[str, Any]]:
+def build_ai_video_prompts(storyboard: list[dict[str, Any]], product_input: dict[str, Any]) -> list[dict[str, Any]]:
+    profile = get_product_fidelity_profile(product_input)
+    forbidden_errors = profile_forbidden_errors(profile)
     prompts: list[dict[str, Any]] = []
     for shot in storyboard:
         source = shot["source_strategy"]["recommended_source"]
@@ -777,6 +1274,7 @@ def build_ai_video_prompts(storyboard: list[dict[str, Any]]) -> list[dict[str, A
             "Do not show medical, financial, safety, or performance claims.",
             "Do not imitate copyrighted styles or celebrity faces.",
         ]
+        product_constraints.extend(forbidden_errors)
         prompts.append(
             {
                 "prompt_id": f"{shot['shot_id']}-prompt",
@@ -784,13 +1282,17 @@ def build_ai_video_prompts(storyboard: list[dict[str, Any]]) -> list[dict[str, A
                 "script_id": shot["script_id"],
                 "angle_id": shot["angle_id"],
                 "recommended_source": source,
-                "subject": "Foldable desk organizer tray and a small desk workspace" if shot["product_visibility"] != "none" else "Small desk clutter moment",
+                "subject": f"{product_input['product']['name']} and a realistic TikTok UGC scene"
+                if shot["product_visibility"] != "none"
+                else "TikTok UGC context moment without product detail",
                 "scene": shot["visual"],
                 "camera": "Vertical 9:16 mobile UGC framing, natural handheld feel, product kept readable when visible.",
                 "action": shot["voiceover"],
                 "lighting": "Soft natural room light, no dramatic product-altering reflections.",
                 "product_constraints": product_constraints,
-                "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation",
+                "forbidden_visual_errors": forbidden_errors,
+                "negative_prompt": "no fake brand, no fake logo, no garbled packaging text, no changed connectors, no changed parts, no warped product, no extra features, no medical claim, no financial claim, no celebrity face, no copyrighted style imitation, "
+                + ", ".join(forbidden_errors),
                 "duration": shot["duration_seconds"],
                 "product_fidelity_warning": f"Requires {fidelity} product fidelity; reject the result if the product changes shape, parts, color, material, connector placement, or implied function.",
                 "must_match_reference_product": shot["product_visibility"] != "none",
@@ -798,7 +1300,7 @@ def build_ai_video_prompts(storyboard: list[dict[str, Any]]) -> list[dict[str, A
                 "do_not_change_connectors_or_parts": True,
                 "do_not_invent_brand_or_claims": True,
                 "human_review_required": True,
-                "reference_assets": reference_assets_for_shot(shot),
+                "reference_assets": reference_assets_for_shot(shot, profile),
                 "ai_trial_review_checklist": AI_TRIAL_REVIEW_CHECKLIST,
                 "review_status": "draft",
             }
@@ -810,6 +1312,14 @@ def build_real_shot_list(storyboard: list[dict[str, Any]]) -> list[dict[str, Any
     items: list[dict[str, Any]] = []
     for shot in storyboard:
         strategy = shot["source_strategy"]
+        product_fact_to_confirm = "product shape, part count, color, material, motion, and claim safety"
+        visual_text = " ".join(str(shot.get(key, "")) for key in ("visual", "risk_notes", "ai_generation_notes")).lower()
+        if any(term in visual_text for term in ("split", "merge")):
+            product_fact_to_confirm = "split/merge state, connector count, connector alignment, and one-cable structure"
+        elif any(term in visual_text for term in ("connector", "usb", "lightning")):
+            product_fact_to_confirm = "connector count, connector type, cable count, and visible product structure"
+        elif any(term in visual_text for term in ("breathing light", "gradient light", "light effect")):
+            product_fact_to_confirm = "real light effect, cable color, cable structure, and absence of impossible charging state"
         roles: list[tuple[str, str]] = []
         if strategy["recommended_source"] == "real_shot":
             roles.append(("primary_real_shot", "Recommended source is real_shot."))
@@ -827,6 +1337,9 @@ def build_real_shot_list(storyboard: list[dict[str, Any]]) -> list[dict[str, Any
                     "real_shot_role": role,
                     "visual": shot["visual"],
                     "source_decision_reason": f"{reason} {strategy['source_decision_reason']}",
+                    "why_ai_can_deform": strategy["source_decision_reason"],
+                    "why_real_or_fallback_needed": reason,
+                    "product_fact_to_confirm": product_fact_to_confirm,
                     "product_fidelity_required": strategy["product_fidelity_required"],
                     "deformation_risk": strategy["deformation_risk"],
                     "review_status": "draft",
@@ -912,7 +1425,6 @@ def base_review_row(item_type: str, item_id: str, parent_id: str = "") -> dict[s
         "first_3s_strength": "",
         "product_visibility": "",
         "needs_edit_reason": "",
-        "reviewer_notes": "",
         "recommended_source": "",
         "fallback_source": "",
         "ai_trial_allowed": "",
@@ -929,7 +1441,16 @@ def base_review_row(item_type: str, item_id: str, parent_id: str = "") -> dict[s
         "ai_trial_passed": "",
         "fallback_needed": "",
         "reference_assets_ready": "",
+        "critical_features_match": "",
+        "connector_count_correct": "",
+        "connector_type_correct": "",
+        "cable_count_correct": "",
+        "split_merge_state_correct": "",
+        "light_effect_correct": "",
+        "unsupported_claim_present": "",
+        "product_overlay_needed": "",
         "fallback_decision": "",
+        "reviewer_notes": "",
     }
 
 
@@ -967,6 +1488,7 @@ def build_review_items(
                 "product_fact_risk": strategy["product_fact_risk"],
                 "trust_risk": strategy["trust_risk"],
                 "reference_assets_ready": "false" if strategy["recommended_source"] in AI_PROMPT_SOURCES else "",
+                "product_overlay_needed": "true" if strategy["recommended_source"] == "ai_background_with_real_product" or strategy["fallback_source"] == "product_photo_overlay" else "",
                 "fallback_decision": fallback_decision_for_strategy(strategy),
             }
         )
@@ -984,6 +1506,7 @@ def build_review_items(
                 "product_fact_risk": "high" if matching_reference else "low",
                 "trust_risk": "medium",
                 "reference_assets_ready": "false" if matching_reference else "true",
+                "product_overlay_needed": "true" if prompt["reference_assets"]["product_overlay_allowed"] else "",
                 "fallback_decision": "regenerate_ai" if prompt["recommended_source"] == "ai_generated_ok" else "use_product_photo_overlay",
             }
         )
@@ -1000,8 +1523,8 @@ def build_production_run(product_input: dict[str, Any], input_path: Path, run_id
     angles = build_creative_angles(product_input)
     hooks = build_hooks(angles)
     scripts = build_ugc_scripts(angles)
-    storyboard = build_storyboard(scripts)
-    prompts = build_ai_video_prompts(storyboard)
+    storyboard = build_storyboard(scripts, product_input)
+    prompts = build_ai_video_prompts(storyboard, product_input)
     real_shot_list = build_real_shot_list(storyboard)
     hybrid_edit_plan = build_hybrid_edit_plan(storyboard)
     review_items = build_review_items(angles, hooks, scripts, storyboard, prompts)
@@ -1035,6 +1558,7 @@ def build_production_run(product_input: dict[str, Any], input_path: Path, run_id
             },
             **brief,
         },
+        "product_fidelity_profile": get_product_fidelity_profile(product_input),
         "creative_angles": angles,
         "hooks": hooks,
         "ugc_scripts": scripts,
@@ -1222,8 +1746,10 @@ def render_ai_prompts(prompts: list[dict[str, Any]]) -> str:
                 f"- Preferred reference views: {', '.join(reference['preferred_reference_views']) if reference['preferred_reference_views'] else 'none'}",
                 f"- Product overlay allowed: {reference['product_overlay_allowed']}",
                 f"- Reference notes: {reference['reference_notes']}",
+                f"- Matched reference assets: {', '.join(asset.get('asset_id', '') for asset in reference.get('matched_assets', [])) if reference.get('matched_assets') else 'none'}",
                 f"- Human review required: {prompt['human_review_required']}",
                 f"- Product fidelity warning: {prompt['product_fidelity_warning']}",
+                f"- Forbidden visual errors: {' '.join(prompt.get('forbidden_visual_errors', [])) if prompt.get('forbidden_visual_errors') else 'none'}",
                 "",
                 "Prompt:",
                 "",
@@ -1233,6 +1759,7 @@ def render_ai_prompts(prompts: list[dict[str, Any]]) -> str:
                 f"Action: {prompt['action']}",
                 f"Lighting: {prompt['lighting']}",
                 f"Product constraints: {' '.join(prompt['product_constraints'])}",
+                f"Forbidden visual errors: {' '.join(prompt.get('forbidden_visual_errors', [])) if prompt.get('forbidden_visual_errors') else 'none'}",
                 f"Negative prompt: {prompt['negative_prompt']}",
                 "",
             ]
@@ -1253,6 +1780,9 @@ def render_real_shot_list(items: list[dict[str, Any]]) -> str:
                 f"- Product fidelity required: {item['product_fidelity_required']}",
                 f"- Deformation risk: {item['deformation_risk']}",
                 f"- Reason: {item['source_decision_reason']}",
+                f"- Why AI can deform this: {item['why_ai_can_deform']}",
+                f"- Why real/fallback/verification is needed: {item['why_real_or_fallback_needed']}",
+                f"- Product fact to confirm: {item['product_fact_to_confirm']}",
                 f"- Review status: {item['review_status']}",
                 "",
             ]
@@ -1301,6 +1831,7 @@ def render_run_readme(run: dict[str, Any]) -> str:
             "3. Use `human_review_sheet.csv` to mark product fidelity, claim safety, source strategy, and fallback decisions.",
             "4. Copy prompts from `ai_video_prompts.md` or `ai_video_prompts.json` into Seedance/Jimeng only when the listed reference assets are ready.",
             "5. Use `real_shot_list.md` and `hybrid_edit_plan.md` to decide what must be filmed, what can be AI-tried, and what can use real product overlay.",
+            "6. Replace placeholder `reference_assets.file_path` values with real product photos, connector close-ups, packaging photos, demo videos, or diagrams when available; this step does not check whether those placeholder files exist.",
             "",
             "## Product Fidelity First",
             "",
@@ -1320,8 +1851,9 @@ def render_run_readme(run: dict[str, Any]) -> str:
             "",
             "- Output structure is stable.",
             "- Every shot has source_strategy.",
+            "- product_fidelity_profile influences source_strategy, ai_video_prompts, real_shot_list, and human_review_sheet.",
             "- AI-trial shots have product fidelity review requirements.",
-            "- High deformation risk shots have fallback coverage.",
+            "- High deformation risk shots have fallback coverage and real-world verification reasons.",
             "- The review sheet can guide humans to reject AI outputs that deform the product.",
             "",
         ]
