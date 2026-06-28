@@ -72,44 +72,81 @@ class GenerateProductionRunTests(unittest.TestCase):
             run_dir = self.generate_run(Path(temp_dir))
             expected_files = [
                 "README.md",
-                "production_run.json",
-                "run_manifest.json",
-                "brief.md",
-                "creative_angles.json",
-                "creative_angles.md",
-                "hooks.json",
-                "hooks.md",
-                "ugc_scripts.json",
-                "ugc_scripts.md",
-                "storyboard.json",
-                "storyboard.md",
-                "ai_video_prompts.json",
-                "ai_video_prompts.md",
-                "real_shot_list.json",
-                "real_shot_list.md",
-                "hybrid_edit_plan.json",
-                "hybrid_edit_plan.md",
-                "human_review_sheet.csv",
                 "input/product_input.json",
-                "assets/source/.gitkeep",
-                "work/.gitkeep",
-                "review/.gitkeep",
-                "exports/.gitkeep",
+                "team_handoff/00_team_production_brief.md",
+                "team_handoff/01_15s_pilot_script.md",
+                "team_handoff/02_shooting_list.csv",
+                "team_handoff/03_ai_prompt_queue.md",
+                "team_handoff/04_asset_classification.csv",
+                "team_handoff/05_review_checklist.csv",
+                "team_handoff/06_claim_guardrails.md",
+                "machine_artifacts/production_run.json",
+                "machine_artifacts/run_manifest.json",
+                "machine_artifacts/creative_angles.json",
+                "machine_artifacts/hooks.json",
+                "machine_artifacts/ugc_scripts.json",
+                "machine_artifacts/storyboard.json",
+                "machine_artifacts/ai_video_prompts.json",
+                "machine_artifacts/real_shot_list.json",
+                "machine_artifacts/hybrid_edit_plan.json",
+                "machine_artifacts/human_review_sheet.csv",
             ]
             for relative_path in expected_files:
                 self.assertTrue((run_dir / relative_path).exists(), relative_path)
 
-            run = json.loads((run_dir / "production_run.json").read_text(encoding="utf-8"))
+            root_entries = {path.name for path in run_dir.iterdir()}
+            self.assertEqual(root_entries, {"README.md", "input", "team_handoff", "machine_artifacts"})
+
+            run = json.loads((run_dir / "machine_artifacts" / "production_run.json").read_text(encoding="utf-8"))
             self.assertEqual(run["schema_version"], "production_run.v1")
             self.assertEqual(run["run_id"], "unit-test-run")
             self.assertEqual(run["status"], "draft")
             self.assertEqual(run["product"]["id"], "sample-desk-organizer")
             self.assertIn("No external API is called.", run["non_goals"])
+            readme = (run_dir / "README.md").read_text(encoding="utf-8")
+            self.assertIn("team_handoff", readme)
+            self.assertIn("中国团队", readme)
+
+    def test_force_archives_existing_run_without_root_clutter(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            output_root = Path(temp_dir) / "runs"
+            run_id = "archive-check"
+            run_dir = self.generate_run(output_root, run_id, CABLE_SAMPLE_INPUT)
+            sentinel = run_dir / "assets" / "source" / "owned-asset.txt"
+            sentinel.parent.mkdir(parents=True, exist_ok=True)
+            sentinel.write_text("keep this asset", encoding="utf-8")
+
+            result = subprocess.run(
+                [
+                    sys.executable,
+                    str(SCRIPT),
+                    "--input",
+                    str(CABLE_SAMPLE_INPUT),
+                    "--output-root",
+                    str(output_root),
+                    "--run-id",
+                    run_id,
+                    "--force",
+                ],
+                text=True,
+                capture_output=True,
+                check=False,
+            )
+            self.assertEqual(result.returncode, 0, result.stderr)
+
+            root_entries = {path.name for path in run_dir.iterdir()}
+            self.assertEqual(root_entries, {"README.md", "input", "team_handoff", "machine_artifacts"})
+
+            legacy_dirs = list((run_dir / "machine_artifacts").glob("_legacy_before_team_minimal*"))
+            self.assertTrue(legacy_dirs)
+            archived_sentinels = list(legacy_dirs[0].rglob("owned-asset.txt"))
+            self.assertEqual(len(archived_sentinels), 1)
+            self.assertEqual(archived_sentinels[0].read_text(encoding="utf-8"), "keep this asset")
 
     def test_production_run_contains_core_structures(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:
             run_dir = self.generate_run(Path(temp_dir))
-            run = json.loads((run_dir / "production_run.json").read_text(encoding="utf-8"))
+            run = json.loads((run_dir / "machine_artifacts" / "production_run.json").read_text(encoding="utf-8"))
 
             for key in (
                 "creative_angles",
@@ -138,7 +175,7 @@ class GenerateProductionRunTests(unittest.TestCase):
     def test_review_status_and_source_strategy_enums_are_valid(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:
             run_dir = self.generate_run(Path(temp_dir))
-            run = json.loads((run_dir / "production_run.json").read_text(encoding="utf-8"))
+            run = json.loads((run_dir / "machine_artifacts" / "production_run.json").read_text(encoding="utf-8"))
 
             statuses: list[str] = []
 
@@ -173,7 +210,7 @@ class GenerateProductionRunTests(unittest.TestCase):
     def test_high_deformation_risk_has_real_fallback_or_explanation(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:
             run_dir = self.generate_run(Path(temp_dir))
-            run = json.loads((run_dir / "production_run.json").read_text(encoding="utf-8"))
+            run = json.loads((run_dir / "machine_artifacts" / "production_run.json").read_text(encoding="utf-8"))
 
             for shot in run["storyboard"]:
                 strategy = shot["source_strategy"]
@@ -189,7 +226,7 @@ class GenerateProductionRunTests(unittest.TestCase):
     def test_ai_prompts_trace_to_storyboard_and_include_fidelity_constraints(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:
             run_dir = self.generate_run(Path(temp_dir))
-            run = json.loads((run_dir / "production_run.json").read_text(encoding="utf-8"))
+            run = json.loads((run_dir / "machine_artifacts" / "production_run.json").read_text(encoding="utf-8"))
             shot_ids = {shot["shot_id"] for shot in run["storyboard"]}
 
             for prompt in run["ai_video_prompts"]:
@@ -209,7 +246,7 @@ class GenerateProductionRunTests(unittest.TestCase):
     def test_real_shot_list_covers_required_categories(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:
             run_dir = self.generate_run(Path(temp_dir))
-            run = json.loads((run_dir / "production_run.json").read_text(encoding="utf-8"))
+            run = json.loads((run_dir / "machine_artifacts" / "production_run.json").read_text(encoding="utf-8"))
             real_items = run["real_shot_list"]
             covered = {(item["shot_id"], item["real_shot_role"]) for item in real_items}
             roles = {item["real_shot_role"] for item in real_items}
@@ -227,7 +264,7 @@ class GenerateProductionRunTests(unittest.TestCase):
     def test_human_review_sheet_is_excel_friendly_and_has_product_fidelity_fields(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:
             run_dir = self.generate_run(Path(temp_dir))
-            csv_path = run_dir / "human_review_sheet.csv"
+            csv_path = run_dir / "machine_artifacts" / "human_review_sheet.csv"
             with csv_path.open("r", encoding="utf-8-sig", newline="") as handle:
                 reader = csv.DictReader(handle)
                 rows = list(reader)
@@ -297,7 +334,7 @@ class GenerateProductionRunTests(unittest.TestCase):
     def test_cable_sample_generates_complete_production_run(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:
             run_dir = self.generate_run(Path(temp_dir), "cable-unit-test-run", CABLE_SAMPLE_INPUT)
-            run = json.loads((run_dir / "production_run.json").read_text(encoding="utf-8"))
+            run = json.loads((run_dir / "machine_artifacts" / "production_run.json").read_text(encoding="utf-8"))
 
             self.assertEqual(run["product"]["id"], "sample-4in1-charging-cable")
             self.assertIn("product_fidelity_profile", run)
@@ -317,7 +354,7 @@ class GenerateProductionRunTests(unittest.TestCase):
     def test_cable_profile_drives_source_strategy_risk(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:
             run_dir = self.generate_run(Path(temp_dir), "cable-unit-test-run", CABLE_SAMPLE_INPUT)
-            run = json.loads((run_dir / "production_run.json").read_text(encoding="utf-8"))
+            run = json.loads((run_dir / "machine_artifacts" / "production_run.json").read_text(encoding="utf-8"))
 
             fidelity_terms = ("connector", "usb-a", "usb-c", "lightning", "split", "merge", "plug", "breathing light")
             matched: list[str] = []
@@ -339,7 +376,7 @@ class GenerateProductionRunTests(unittest.TestCase):
     def test_cable_ai_prompts_include_forbidden_errors_and_reference_assets(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:
             run_dir = self.generate_run(Path(temp_dir), "cable-unit-test-run", CABLE_SAMPLE_INPUT)
-            run = json.loads((run_dir / "production_run.json").read_text(encoding="utf-8"))
+            run = json.loads((run_dir / "machine_artifacts" / "production_run.json").read_text(encoding="utf-8"))
             forbidden_errors = run["product_fidelity_profile"]["forbidden_visual_errors"]
 
             self.assertTrue(forbidden_errors)
@@ -355,7 +392,7 @@ class GenerateProductionRunTests(unittest.TestCase):
                 self.assertIn("product_overlay_allowed", reference_assets)
                 self.assertIn("matched_assets", reference_assets)
 
-            prompts_md = (run_dir / "ai_video_prompts.md").read_text(encoding="utf-8")
+            prompts_md = (run_dir / "team_handoff" / "03_ai_prompt_queue.md").read_text(encoding="utf-8")
             self.assertIn("Do not turn the single cable into multiple cables.", prompts_md)
             self.assertIn("Do not add extra connectors.", prompts_md)
             self.assertIn("Keep exactly two connector heads on each end.", prompts_md)
@@ -363,7 +400,7 @@ class GenerateProductionRunTests(unittest.TestCase):
     def test_cable_real_shot_list_covers_high_risk_shots_with_reasons(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:
             run_dir = self.generate_run(Path(temp_dir), "cable-unit-test-run", CABLE_SAMPLE_INPUT)
-            run = json.loads((run_dir / "production_run.json").read_text(encoding="utf-8"))
+            run = json.loads((run_dir / "machine_artifacts" / "production_run.json").read_text(encoding="utf-8"))
 
             high_risk_shots = {
                 shot["shot_id"]
@@ -387,7 +424,7 @@ class GenerateProductionRunTests(unittest.TestCase):
     def test_cable_human_review_sheet_contains_product_consistency_fields(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:
             run_dir = self.generate_run(Path(temp_dir), "cable-unit-test-run", CABLE_SAMPLE_INPUT)
-            csv_path = run_dir / "human_review_sheet.csv"
+            csv_path = run_dir / "machine_artifacts" / "human_review_sheet.csv"
             with csv_path.open("r", encoding="utf-8-sig", newline="") as handle:
                 reader = csv.DictReader(handle)
                 fieldnames = reader.fieldnames or []
@@ -419,7 +456,7 @@ class GenerateProductionRunTests(unittest.TestCase):
     def test_cable_generates_reasonable_ai_trial_prompt(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:
             run_dir = self.generate_run(Path(temp_dir), "cable-unit-test-run", CABLE_SAMPLE_INPUT)
-            run = json.loads((run_dir / "production_run.json").read_text(encoding="utf-8"))
+            run = json.loads((run_dir / "machine_artifacts" / "production_run.json").read_text(encoding="utf-8"))
             ai_trial_prompts = [
                 prompt for prompt in run["ai_video_prompts"] if prompt["recommended_source"] == "ai_trial"
             ]
@@ -439,7 +476,7 @@ class GenerateProductionRunTests(unittest.TestCase):
     def test_creator_reaction_background_is_not_high_risk_real_shot(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:
             run_dir = self.generate_run(Path(temp_dir), "cable-unit-test-run", CABLE_SAMPLE_INPUT)
-            run = json.loads((run_dir / "production_run.json").read_text(encoding="utf-8"))
+            run = json.loads((run_dir / "machine_artifacts" / "production_run.json").read_text(encoding="utf-8"))
             reaction_shots = [
                 shot for shot in run["storyboard"] if "creator reaction" in shot["visual"].lower()
             ]
@@ -453,7 +490,7 @@ class GenerateProductionRunTests(unittest.TestCase):
     def test_cable_storyboard_contains_real_plugging_action_shots(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:
             run_dir = self.generate_run(Path(temp_dir), "cable-unit-test-run", CABLE_SAMPLE_INPUT)
-            run = json.loads((run_dir / "production_run.json").read_text(encoding="utf-8"))
+            run = json.loads((run_dir / "machine_artifacts" / "production_run.json").read_text(encoding="utf-8"))
 
             action_terms = {
                 "phone": "plug the device-side cable head into a phone charging port",
@@ -475,7 +512,7 @@ class GenerateProductionRunTests(unittest.TestCase):
     def test_background_prompts_without_reference_do_not_match_product_assets(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:
             run_dir = self.generate_run(Path(temp_dir), "cable-unit-test-run", CABLE_SAMPLE_INPUT)
-            run = json.loads((run_dir / "production_run.json").read_text(encoding="utf-8"))
+            run = json.loads((run_dir / "machine_artifacts" / "production_run.json").read_text(encoding="utf-8"))
 
             prompts = [
                 prompt
@@ -490,7 +527,7 @@ class GenerateProductionRunTests(unittest.TestCase):
     def test_breathing_light_review_constraints_are_specific(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:
             run_dir = self.generate_run(Path(temp_dir), "cable-unit-test-run", CABLE_SAMPLE_INPUT)
-            run = json.loads((run_dir / "production_run.json").read_text(encoding="utf-8"))
+            run = json.loads((run_dir / "machine_artifacts" / "production_run.json").read_text(encoding="utf-8"))
             light_shots = [shot for shot in run["storyboard"] if "light effect" in shot["visual"].lower()]
 
             self.assertTrue(light_shots)
@@ -519,13 +556,86 @@ class GenerateProductionRunTests(unittest.TestCase):
     def test_real_shot_list_contains_structured_shooting_requirements(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:
             run_dir = self.generate_run(Path(temp_dir), "cable-unit-test-run", CABLE_SAMPLE_INPUT)
-            run = json.loads((run_dir / "production_run.json").read_text(encoding="utf-8"))
+            run = json.loads((run_dir / "machine_artifacts" / "production_run.json").read_text(encoding="utf-8"))
 
             for item in run["real_shot_list"]:
                 requirements = item["suggested_shooting_requirements"]
                 for field in ("camera_angle", "framing", "action_to_capture", "must_show", "avoid", "notes"):
                     self.assertIn(field, requirements)
                     self.assertTrue(requirements[field])
+
+    def test_debug_markdown_artifacts_are_opt_in(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            output_root = Path(temp_dir) / "runs"
+            normal_run = self.generate_run(output_root, "normal-debug-check", CABLE_SAMPLE_INPUT)
+            self.assertFalse((normal_run / "machine_artifacts" / "debug_markdown").exists())
+
+            debug_run_id = "debug-check"
+            result = subprocess.run(
+                [
+                    sys.executable,
+                    str(SCRIPT),
+                    "--input",
+                    str(CABLE_SAMPLE_INPUT),
+                    "--output-root",
+                    str(output_root),
+                    "--run-id",
+                    debug_run_id,
+                    "--keep-debug-artifacts",
+                ],
+                text=True,
+                capture_output=True,
+                check=False,
+            )
+            self.assertEqual(result.returncode, 0, result.stderr)
+            debug_dir = output_root / debug_run_id / "machine_artifacts" / "debug_markdown"
+            self.assertTrue((debug_dir / "storyboard.md").exists())
+            self.assertTrue((debug_dir / "ai_video_prompts.md").exists())
+
+    def test_team_handoff_csv_notes_are_chinese_first(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            run_dir = self.generate_run(Path(temp_dir), "cable-unit-test-run", CABLE_SAMPLE_INPUT)
+
+            with (run_dir / "team_handoff" / "02_shooting_list.csv").open(
+                "r", encoding="utf-8-sig", newline=""
+            ) as handle:
+                shooting_rows = list(csv.DictReader(handle))
+            shooting_text = "\n".join(row["审核重点"] for row in shooting_rows)
+            for internal_name in (
+                "light_location_correct",
+                "connector_count_correct",
+                "product_shape_ok",
+                "claim_safe",
+            ):
+                self.assertNotIn(internal_name, shooting_text)
+            self.assertIn("灯效位置正确", shooting_text)
+
+            with (run_dir / "team_handoff" / "04_asset_classification.csv").open(
+                "r", encoding="utf-8-sig", newline=""
+            ) as handle:
+                asset_rows = list(csv.DictReader(handle))
+            asset_text = "\n".join(
+                " ".join(row[field] for field in ("分类", "最适合用途", "执行备注")) for row in asset_rows
+            )
+            for english_team_note in (
+                "Primary overview reference",
+                "Listing claim text",
+                "connector mapping verification",
+                "High-resolution SKU reference",
+                "AI trial reference",
+                "AI prompt reference",
+                "real shot fallback",
+                "connector type verification",
+                "split merge verification",
+                "light effect verification",
+                "packaging verification",
+                "testimonial",
+                "product_photo",
+            ):
+                self.assertNotIn(english_team_note, asset_text)
+            self.assertIn("产品图", asset_text)
+            self.assertIn("接口类型核对", asset_text)
+            self.assertIn("灯效核对", asset_text)
 
     def test_invalid_input_returns_error(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:

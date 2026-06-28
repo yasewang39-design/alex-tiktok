@@ -2,7 +2,8 @@
 
 This project turns one local `product_input` JSON file into one local
 `production_run` folder. The current scope is a deterministic TikTok UGC
-Director MVP scaffold with Product Fidelity First source planning.
+Director MVP scaffold with Product Fidelity First source planning and a
+Chinese-first team handoff package.
 
 ## Scope
 
@@ -11,7 +12,9 @@ Included:
 - Data contracts for `product_input` and `production_run`.
 - A project-local output directory standard.
 - A standard-library Python generator.
-- Stable UGC planning outputs for angles, hooks, scripts, storyboard, AI prompt
+- A stable Chinese team execution package for what to shoot, what AI may
+  generate, and what human reviewers must block.
+- Machine-readable artifacts for angles, hooks, scripts, storyboard, AI prompt
   candidates, real-shot fallback, hybrid edit planning, and human review.
 - Sample `product_input` fixtures and generated sample runs.
 
@@ -85,48 +88,55 @@ Each run folder uses this structure:
 ```text
 <run_id>\
   README.md
-  production_run.json
-  run_manifest.json
-  brief.md
-  creative_angles.json
-  creative_angles.md
-  hooks.json
-  hooks.md
-  ugc_scripts.json
-  ugc_scripts.md
-  storyboard.json
-  storyboard.md
-  ai_video_prompts.json
-  ai_video_prompts.md
-  real_shot_list.json
-  real_shot_list.md
-  hybrid_edit_plan.json
-  hybrid_edit_plan.md
-  human_review_sheet.csv
+  team_handoff\
+    00_team_production_brief.md
+    01_15s_pilot_script.md
+    02_shooting_list.csv
+    03_ai_prompt_queue.md
+    04_asset_classification.csv
+    05_review_checklist.csv
+    06_claim_guardrails.md
+  machine_artifacts\
+    production_run.json
+    run_manifest.json
+    creative_angles.json
+    hooks.json
+    ugc_scripts.json
+    storyboard.json
+    ai_video_prompts.json
+    real_shot_list.json
+    hybrid_edit_plan.json
+    human_review_sheet.csv
   input\
     product_input.json
-  assets\
-    source\
-      .gitkeep
-  work\
-    .gitkeep
-  review\
-    .gitkeep
-  exports\
-    .gitkeep
 ```
 
 Directory meanings:
 
+- `team_handoff`: Chinese-first files for the production team. This is the
+  default place teammates should open first.
+- `machine_artifacts`: complete program-readable JSON and CSV artifacts for
+  traceability, tests, and future tools. Teammates usually should not start here.
 - `input`: immutable copy of the source `product_input` used for this run.
-- `assets/source`: manually supplied product photos, clips, screenshots, or
-  source references for later phases.
-- `work`: intermediate scripts, prompts, notes, or drafts for later phases.
-- `review`: human review notes and approval records for later phases.
-- `exports`: final shareable artifacts created by later phases.
 
 The current generator creates text, JSON, and CSV planning files only. It does
 not generate media.
+
+Default configuration:
+
+- `language`: `zh-CN`
+- `output_profile`: `team_minimal`
+- `keep_debug_artifacts`: `false`
+
+Use `--keep-debug-artifacts` only when you need full Markdown debug mirrors under
+`machine_artifacts\debug_markdown`.
+
+When `--force` is used on an existing run, the generator rebuilds the team
+minimal structure non-destructively. Existing root-level files and folders are
+archived under `machine_artifacts\_legacy_before_team_minimal*` before the new
+`README.md`, `team_handoff`, `machine_artifacts`, and `input` structure is
+written. This keeps old assets, review files, and generated artifacts available
+without cluttering the run root.
 
 ## Product Fidelity First
 
@@ -167,18 +177,20 @@ human product-fidelity review and fallback if the result changes the product.
 
 ## Human Review
 
-Start review from:
+Start review from `team_handoff`:
 
-- `brief.md`: product facts, risky claims, banned claims, and evidence gaps.
-- `storyboard.md`: source strategy for every shot.
-- `ai_video_prompts.md`: prompts that can be copied into Seedance/Jimeng when
-  required reference assets are ready.
-- `real_shot_list.md`: shots that are primary real shots, fallback real shots,
-  or high-risk verification shots.
-- `hybrid_edit_plan.md`: what can be AI-tried, what must be shot real, and what
-  can use real product overlay.
-- `human_review_sheet.csv`: Excel-friendly review sheet for product fidelity and
-  fallback decisions.
+- `00_team_production_brief.md`: product facts, team roles, risky claims, and
+  the current pilot scope.
+- `01_15s_pilot_script.md`: the first executable 15-second pilot.
+- `02_shooting_list.csv`: real product proof shots for the shooting team.
+- `03_ai_prompt_queue.md`: Chinese instructions plus English prompt text for
+  Seedance/Jimeng-style tools.
+- `04_asset_classification.csv`: reference asset roles and usage notes.
+- `05_review_checklist.csv`: what reviewers must block before editing.
+- `06_claim_guardrails.md`: safe wording and banned claims.
+
+Full traceability remains in `machine_artifacts\human_review_sheet.csv` and
+`machine_artifacts\production_run.json`.
 
 `human_review_sheet.csv` uses `review_scope` to reduce review noise:
 
